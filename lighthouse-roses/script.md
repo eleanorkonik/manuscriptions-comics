@@ -800,7 +800,7 @@ Aden's hand stops on the butter dish.
 
 ADEN<br />Stay out of my library.
 
-ELLIE<br />I only asked if you had any.
+ELLIE<br />So you do have one.
 
 ### PANEL 4
 
