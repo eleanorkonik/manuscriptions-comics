@@ -4,6 +4,8 @@ This is a supporting continuity check; [the canonical script](script.md) contain
 
 ## Keep the mystery fair
 
+- **Navigation:** Normal merchant vessels stand well offshore in the navigable channel around the lighthouse headland. Show shoals, submerged rocks and breakers near the cliffs rather than ships dangerously close to shore. Harbor loading and Tommaso's damaged ship deliberately steered into a cove are distinct scenes, not exceptions permitting ordinary traffic beside the cliffs. Corvara's sea connects to the open ocean, never a sealed lake.
+
 - Ellie has no magical training before admitting her talent after Papa's death. Opening storybook, coastal chart, ordinary packed reading, vocabulary notes and Aden's primer reading list replace the early personal magic-paper subplot. Aden's own journals and the later taught working remain. Bianca says “Thank the spirits great and small!” on page 5, rather than a modern-world invocation. Tommaso's return must be wan, bruised, dirty and exhausted, not triumphant.
 
 - The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
