@@ -1992,6 +1992,10 @@ Inside the bowing air-circle, the pressure eases a fraction. One of the stone ba
 
 ## PAGE 37
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Continue dawn storm: Ellie gold, outside clay circle, fingers bloodied by thorns; Aden sea green inside chalk circle, right hand trembling, left almost locked in rock. Pink graft remains bound; white second, with its own matching green layers and wet linen. The blue pulse meets gold, grey-green drains to sea, then the dome fractures. Yellow is still unseated when Ellie sees the dark scar. Keep the scar closed and visually distinct from the third stock. The temptation is hers; Aden calls her eyes to him without explaining what to think. No visible Ansa or ghost of Papa.
+
 ### PANEL 1
 
 EXT. COASTAL CLIFF EDGE - DAWN
@@ -2031,6 +2035,10 @@ Through the rain and fracturing wind-dome, Aden meets Ellie's eyes. The last str
 ADEN<br />Ellie! Look at me. I'm still here.
 
 ## PAGE 38
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Yellow third; all three grafts tied with wet linen in pink-white-yellow order. Ellie follows the yellow stem down into roots, keeping her father's dark scar closed; her two lines come before Aden releases the anchor. Aden stays inside until release; the bridge is unbroken blue-and-gold light, then the grey-green curse drains through living roots and exposed cliff fissures into surf. Show the action sequentially: no extra caption proclaiming success, no instantly healed plant and no human Ansa form. End on exhausted Ellie and the upright flowers.
 
 ### PANEL 1
 
@@ -2072,6 +2080,10 @@ The gale drops to an ordinary coastal wind. Ellie slumps back onto her heels in 
 
 ## PAGE 39
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Silent. Same gate, two circles, bench, wet clay. Ansa is only fading shimmer/breeze. Show the dome relax, stone/bark bands break around his boots, flakes fall away from his human face, then left fingers spread. Aden's face and hands keep the scars along the old seams; sea-green clothing remains. Only after the bare fingers does he test the boundary and step through onto the road. No dialogue, caption, glow announcing freedom, or visible Ansa.
+
 ### PANEL 1
 
 EXT. LIGHTHOUSE GATE - MORNING
@@ -2105,6 +2117,10 @@ EXT. COASTAL CLIFF EDGE - MORNING
 Aden steps cleanly over the boundary stones onto the open coastal road. Nothing stops him.
 
 ## PAGE 40
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie 22 in soaked gold cloak, clay-streaked and with scratched frost-burned hands. Aden 32 clean-shaven, fully human, same sea-green cloak and visible residual scars. She rises before throwing her arms around his neck; he lifts her safely with both feet clear, then sets her down before kissing her knuckles. Keep hand injuries consistent. Corvara is distant across the bay, a full day's ride/two days' walk. The return through the arch is unimpeded, with exactly two saddled mounts for them and the courier's separate horse waiting. No new caption.
 
 ### PANEL 1
 
@@ -2143,6 +2159,10 @@ EXT. LIGHTHOUSE GATE - MORNING
 Hand in hand, Aden and Ellie walk back through the stone archway toward the open tower door. A warm yellow lamp glows in the kitchen window. Two saddled horses wait beside the gate with the port courier. His own horse stands tethered nearby.
 
 ## PAGE 41
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Next morning (day fourteen after notice), after a mounted journey from the lighthouse. Ellie gold wool with neatly bandaged hands; Aden clean-shaven human, tailored dark sea-green wool doublet, Warden seal and residual face/hand scars. Clara 19 white, blonde/gold ribbon; Bianca 17 pink, shortest, brown-haired. Bellini's gavel, bond and register distinct; keep his interruption and the clerk's acceptance in order. The bond is secured on Aden's district lands; no sale of silk or seizure at this meeting. Spring panel: show Clara actually dancing with Ferri before the lower-right callback, and Bianca on her mare with tooled reins. End with bright yellow silk and family promise; no lighthouse visible from townhouse.
 
 ### PANEL 1
 
@@ -2206,6 +2226,10 @@ ADEN<br />He made me promise to look after all three of you. He was smiling when
 
 ## PAGE 42
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** No characters appear, including the recalled grave visit. One year later. Warm inhabited lighthouse with repaired iron gate and kitchen smoke, not the cold ruined look. The three mature flowering grafts stand where the winter working took place outside the boundary, pink-white-yellow in order. Aden and Ellie's remembered words are caption boxes, not speech tails. Library's port ledgers, road plan, signed estimates, botanical journals, two familiar marginal hands and Tommaso's battered tin whistle show ongoing stewardship. The scene is distant from Corvara, not a visible tower from town.
+
 ### PANEL 1
 
 EXT. LIGHTHOUSE HEADLAND - LATE AFTERNOON
@@ -2235,6 +2259,10 @@ INT. LIGHTHOUSE LIBRARY - LATE AFTERNOON
 In the sunlit circular library, port ledgers stand beside botanical journals and well-used books of magic. On the desk lie the Warden's signed dredging estimates and a plan for repairing the road from the alum pits. Tommaso's worn tin whistle hangs from a hook beside the desk. An open primer bears two familiar hands in its margins, Aden's slanted ink and Ellie's charcoal.
 
 ## PAGE 43
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Three years after settlement: Ellie 25, gold shawl, dark long waves; Aden 35 in sea-green shirtsleeves, clean-shaven, human and still scarred on face/hands. Newborn in yellow wool, sleeping, then lowered into carved cradle. Keep warm hearth, table, cradle and lantern beam spatially consistent. Their dialogue is affectionate and mutual, not teasing at her expense. Show the carved rattle resting on the blanket clear of baby's hands, then it rises with no hand, cradle gently rocking. Ansa is invisible; shimmer only. Put final caption after the reader sees this, no magical diagnosis of the baby or extra text.
 
 ### PANEL 1
 
