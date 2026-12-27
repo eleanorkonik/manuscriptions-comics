@@ -6,6 +6,10 @@
 
 [script.md](script.md) is the only canonical illustrator script, for humans and image models. Use the current main revision and attach the approved cast/style references (asset 01 is the original style reference; do not use a page being replaced as a character reference). Copy the complete `## PAGE` section for an ordinary page, or one `### SHEET` section for a split page. Each copy unit contains its own format, lettering, continuity and panel instructions; do not assemble another prompt or add unapproved text. The continuity guide is a supporting check, not a second script. Any change to a page's dialogue or staging belongs in script.md first.
 
+## Behind the story
+
+[Companion essay plan](companion-plan.md) tracks page-linked historical, scientific and personal background articles separately from the illustrator script. Drafts are 500–1,500 words, keyed by stable script sheet ID. [Issue #30](https://github.com/eleanorkonik/manuscriptions-comics/issues/30) covers the reader integration; initial article tasks are #31–35. Do not publish a personal anecdote or unreviewed draft.
+
 ## Which page?
 
 Use the **script heading** in claims and draft names. The numbered script runs 1–43 with 12A, 14A, 17A and 19A inserted. Some scenes need two sheets. Reader position, script heading and asset filename can all differ.
