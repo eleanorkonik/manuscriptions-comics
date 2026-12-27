@@ -222,7 +222,7 @@ ELLIE<br />Then ask me again. Not before.
 
 Last box at lower right, below Ellie's final reply.
 
-CAPTION: Ellie liked Vedast. His father had inherited a fortune and, by dint of hard work, still had it.
+CAPTION: Ellie liked Vedast. She thought rather less of his father's business sense. His father had inherited his fortune and barely improved upon it.
 
 ## PAGE 5
 
