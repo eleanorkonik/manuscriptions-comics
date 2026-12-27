@@ -11,4 +11,6 @@ Every unfinished production task must have an open issue in this repository. Thi
 
 ## The Lighthouse Rose
 
+The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
+
 Follow the [production guide](lighthouse-roses/README.md). Claim one script page at a time on the [production board](https://github.com/eleanorkonik/manuscriptions-comics/issues/1) and link its issue. Keep the board current when claiming, releasing or handing off work. Use script page IDs, since reader positions and asset numbers can differ.

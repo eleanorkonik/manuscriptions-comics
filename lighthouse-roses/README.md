@@ -10,6 +10,8 @@ Use the **script heading** in claims and draft names. The numbered script runs 1
 
 ## For contributors
 
+The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
+
 1. Check current claims and pull requests. Comment on issue 1 with the script page, commit and expected handoff. Release the claim when done.
 2. Read the adjacent pages. Use script.md on main, never a timestamped export. Preserve exact dialogue. Flag conflicts before generating.
 3. Generate the entire portrait page in one pass, with original asset 01 as the style reference and a different page for faces. Never condition on the page being replaced. Use fine ink, muted gouache, period detail, narrow black uppercase lettering, slim white gutters and fully tiled panels.

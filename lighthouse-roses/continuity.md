@@ -4,6 +4,8 @@ Read against the December 26 script ending 221000. The entries below cover 1–1
 
 ## Keep the mystery fair
 
+- The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
+
 - 1–3. Keep the open diagram, whistle, tin-whistle boast, Moretti's oath and Tommaso's odd decision to stay. The oath must reach us before the prophecy echoes it on 27. Never add a prophecy caption here. At sea show a broken mainmast and intact foremast.
 - 4–5. Vedast makes his offer before the dry aside about his father. The reader should already have watched Ellie secure time on her own. Let the creak precede the full view of Papa and the three scratches. The green cord is a separate luminous line at his ribs, never an extension of his coat.
 - 6–8. Address Clara by name when Papa discusses the two younger girls' dowries. Give Vedast his own silent exit after Ellie's dare. Leave the keys with Clara in place of explaining the decision twice. No voice-over above the note.
