@@ -1202,7 +1202,7 @@ ADEN<br />Yes.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Continue the gallery: Aden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for Aden's one complete answer, including the script's exact wording. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption, no journal reveal yet.
+**Continuity and composition:** Continue the gallery: Aden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for Aden's one complete answer, including the script's exact wording. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption. Corvara and all other villas/houses are out of sight; beyond the remote headland show only desolate shoals and open sea. The garden belongs to the lighthouse, not a surrounding settlement.
 
 ### PANEL 1
 
@@ -1220,7 +1220,7 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Wide across the bay. Leave open sky above Aden for his answer. He turns to face her.
 
-ADEN<br />Because you had a cat that could read ledgers, and your father is already tied to the garden. Either he sent you, or you figured out how to get here in your own. Either way I owed you the chance to try. I never meant for your father to get caught up in the leviathan's death curse
+ADEN<br />Because you had a cat that could read ledgers, and your father is already tied to the garden. Either he sent you, or you figured out how to get here on your own. Either way I owed you the chance to try. I never meant for your father to get caught up in the leviathan's death curse
 
 ### PANEL 3
 
@@ -1228,49 +1228,11 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Ellie looks down over the rail at the garden. Her fingers have gone slack in his. He opens his hand.
 
-## PAGE 20
-
-**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
-
-**Continuity and composition:** Silent discovery, Ellie 22 in gold. These are Aden's bound journals and experiments, not Ellie's early magic papers. Show the journal ink drawing and Aden's two exact entries as legible handwriting, with the crossed-out planned date a non-modern reckoning. Grounding is the dated event, not a guessed absolute count. Transition from journal to lantern-lit garden. Show three broken canes over three split stones with the established carved marks (chevron, Y, X left-to-right); match thorn spacing to Tommaso's three right-hand scars. Do not explain the curse yet.
-
-### PANEL 1
-
-INT. LIGHTHOUSE LIBRARY - NIGHT
-
-COLOR: Ellie gold.
-
-Late at night. Ellie is back at the reading desk, surrounded by Aden's own bound journals rather than the primers. She flips through pages of neat botanical sketches and geometric chalk patterns.
-
-### PANEL 2
-
-INT. LIGHTHOUSE LIBRARY - NIGHT
-
-Close on an open journal page. An ink drawing shows the rose roots winding around the buried ward-stones. Lines run from a figure inside the lighthouse boundary into the roots. In Aden's slanted hand, <i>Living vessel, Year 3. Draw the binding out of my body into the living roses. Leave every bloom on its stem until the seal closes.</i>
-
-### PANEL 3
-
-INT. LIGHTHOUSE LIBRARY - NIGHT
-
-Ellie stares at the map, her face draining of color. Below the diagram, Aden has crossed out the planned date of the seal. Beside it is an entry in the same hand, dated the morning the brig came ashore, <i>Merchant brig aground in the cove this morning. Three stems broken. Seal interrupted.</i>
-
-### PANEL 4
-
-EXT. LIGHTHOUSE YARD - NIGHT
-
-Ellie hurries out into the moonlit courtyard in her yellow dress, carrying a hooded lantern, heading straight for the wild, overgrown rose thickets climbing the south terrace wall.
-
-### PANEL 5
-
-EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
-
-Ellie kneels beside three ward-stones split straight through the carved runes. Above them, three rose canes end in broken tips. A cluster of hooked thorns beside the breaks matches the spacing of the three scars on her father's hand.
-
 ## PAGE 21
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Continue the same moonlit south terrace, Ellie adult gold with lantern, Aden sea green without cloak, human face and stone/bark plates. Match the three broken stems and marked ward-stones already seen; the limestone basin holds exactly three cut roses left-to-right pink, white, yellow. One cord from the hearth crack divides into three strands, one to each stem. Show intact petals and splintered matches, her finger touching water, frost on fingers as she recoils, then Aden's shadow and his single line. No other dialogue or explanation.
+**Continuity and composition:** Later that same night after the gallery conversation (script 20 retired), Ellie adult gold with lantern goes to the garden because Aden said her father was tied to it. Aden sea green without cloak, human face and stone/bark plates. The limestone basin holds exactly three cut roses left-to-right pink, white, yellow. One cord from the hearth crack divides into three strands, one to each stem. Plants grow in soil; no carved stones, symbols, diary, or prior explanation. No city or villas visible. Let the three familiar colors, cut stems and cord establish her inference; her finger touches water, frost on fingers as she recoils, then Aden's shadow and his single line.
 
 ### PANEL 1
 
@@ -1278,7 +1240,7 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 
 COLOR: Ellie gold; Aden sea green.
 
-Ellie lifts her lantern and follows the terrace wall to a sheltered stone niche beneath a climbing rose arch. Dozens of pale pink, white, and yellow roses sway overhead in the sea breeze.
+Later that night, Ellie lifts her lantern and follows the illness cord along the south terrace wall to a sheltered stone niche beneath a climbing rose arch rooted in ordinary garden soil. Dozens of pale pink, white, and yellow roses sway overhead in the sea breeze. There are no symbols or carved ward-stones; the remote coast beyond is dark and uninhabited.
 
 ### PANEL 2
 
@@ -1290,7 +1252,7 @@ Inside the stone niche sits a shallow limestone basin filled with rainwater. Thr
 
 EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 
-Close on the three cut roses. Their petals are still unbruised. The splintered ends of the stalks match the broken tips on the three canes. Green-grey threads wind through them in the same knots Ellie saw beneath her father's skin. Ellie's forefinger just touches the water.
+Close on the three cut roses. Their petals are still unbruised; thorns on the cut stems are visible. Green-grey threads wind through them in the same knots Ellie saw beneath her father's skin. Ellie recognizes the three colors and how they might have come to be picked. Ellie's forefinger just touches the water.
 
 ### PANEL 4
 
@@ -1314,7 +1276,7 @@ ADEN<br />Ellie. Step back from the basin.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie gold, hurt and angry; Aden human face and stone/bark plating in sea-green shirt, guilt plainly visible; Tommaso 45, clean-shaven, emerald and exhausted in the flashback. Keep current basin, rose order and three marked stones. The accusation follows physical discovery. The flashbacks are separate in time: bluish rescue-current over reefs with the snapped mainmast and intact foremast; picking the three roses pink, white, yellow, exactly three right-hand thorn scratches and cord catching at his ribs. Aden narrates flashbacks in caption boxes distinct from present-day speech. Finish on his admission without extra narration.
+**Continuity and composition:** Ellie gold, hurt and angry; Aden human face and stone/bark plating in sea-green shirt, guilt plainly visible; Tommaso 45, clean-shaven, emerald and exhausted in the flashback. Keep current basin and rose order; no ward-stones or carved symbols. The accusation follows Ellie's own inference from the three floating roses and their cord, not a diary or prior explanation. The flashbacks are separate in time: bluish rescue-current over reefs with the snapped mainmast and intact foremast; picking the three roses pink, white, yellow, exactly three right-hand thorn scratches and cord catching at his ribs. Aden narrates flashbacks in caption boxes distinct from present-day speech. Finish on his admission without extra narration.
 
 ### PANEL 1
 
@@ -1324,7 +1286,7 @@ COLOR: Ellie gold; Aden sea green; Tommaso emerald green.
 
 Ellie spins on him, lantern shaking slightly in her hand, anger and hurt cutting clean through the warmth of the past week.
 
-ELLIE<br />One pink, one white, one yellow. One for Bianca, one for Clara, and one for me. Papa picked them. That's how he scratched his hand. You let me spend ten days hunting through your books. You knew all along which page I needed!
+ELLIE<br />One pink, one white, one yellow. One for Bianca, one for Clara, and one for me. Papa picked them. That's how he scratched his hand. You let me spend ten days hunting through your books. You knew all along what had happened to him!
 
 ### PANEL 2
 
@@ -1346,7 +1308,7 @@ ELLIE<br />Was that your doing too? Did you bring his ship into this cove so he'
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-Aden 32, human face with stone/bark plates and sea-green clothes; Tommaso 45, clean-shaven and weathered, emerald coat. The first two panels are flashbacks: rain/current rescue with broken mainmast and whole foremast, then the three roses (pink, white, yellow), three split rune-stones, thorns on the back of his right hand and single cord at ribs. Place Aden's quoted recollections in caption boxes. Last panel returns to moonlit garden and Aden's guilt; his sole line has a single tail.
+Aden 32, human face with stone/bark plates and sea-green clothes; Tommaso 45, clean-shaven and weathered, emerald coat. The first two panels are flashbacks: rain/current rescue with broken mainmast and whole foremast, then the three roses (pink, white, yellow), living canes rooted in garden soil, thorns on the back of his right hand and single cord at ribs. No rune-stones. Place Aden's quoted recollections in caption boxes. Last panel returns to moonlit garden and Aden's guilt; his sole line has a single tail.
 
 ### PANEL 4
 
@@ -1360,7 +1322,7 @@ ADEN (CAPTION)<br />My magic was on the ship when the mast went. Through it I co
 
 EXT. LIGHTHOUSE GARDEN TERRACE - MORNING (FLASHBACK)
 
-Tommaso, soaked and exhausted after six days alone aboard the brig, stands beside the south terrace wall. The empty courtyard and broken gate are behind him. He holds a freshly picked pink rose and a white one. As he breaks the yellow rose from its stem, three moss-covered ward-stones split beneath his boots. Thorns rake the back of his hand. A green cord catches at his ribs.
+Tommaso, soaked and exhausted after six days alone aboard the brig, stands beside the south terrace wall. The empty courtyard and broken gate are behind him. He holds a freshly picked pink rose and a white one. As he breaks the yellow rose from its living stem, the green-grey magic in the rose canes flashes and the incomplete working recoils into him. Thorns rake the back of his right hand. A green cord catches at his ribs. The roses are rooted in soil, not stone; no carved symbols or split ward-stones.
 
 ADEN (CAPTION)<br />I'd spent three years growing those roses to draw the Leviathan's curse into the plants. Your father picked three before I'd sealed the working. He had just enough magic of his own for the hook to catch in him.
 
@@ -1376,7 +1338,7 @@ ADEN<br />I was trying to help. But I didn't expect him to pick the roses. I doo
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie adult gold, Aden sea green and stone/bark, Tommaso 45 gaunt clean-shaven emerald, Vedast broad-shouldered dark curls royal blue. Continue the garden basin and rising rain; let four exchanges read in order, then his gift of all journals as the first step in repairing trust. Cut to the slick road: Tommaso rides Vedast's saddled horse because he is very ill; Vedast leads and braces him. Keep the same note and single luminous cord from Tommaso's ribs to the tower. At the iron gate the horse remains outside, reins secured.
+**Continuity and composition:** Ellie adult gold, Aden sea green and stone/bark, Tommaso 45 gaunt clean-shaven emerald, Vedast broad-shouldered dark curls royal blue. Continue the garden basin and rising rain; let four exchanges read in order, then his voluntary offer of all his research notes as the first step in repairing trust. Cut to the slick road: Tommaso rides Vedast's saddled horse because he is very ill; Vedast leads and braces him. Keep the same note and single luminous cord from Tommaso's ribs to the tower. At the iron gate the horse remains outside, reins secured.
 
 ### PANEL 1
 
@@ -1408,7 +1370,7 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 
 Aden bows his head once, accepting the verdict without arguing.
 
-ADEN<br />I'll have Ansa pack food for the road. And Ellie, take the journals. All of them.
+ADEN<br />I'll have Ansa pack food for the road. And Ellie, take my research notes. All of them.
 
 ### PANEL 4
 
@@ -1778,9 +1740,9 @@ Aden taps the gap between the circles. A cup lies on its side beside Ellie's elb
 
 ADEN<br />You held on after I took the weight. We pulled the cup in two directions. When we pass power across the boundary, neither of us can keep a guard up. If I shut you out, you burn. If you shut me out, the rock takes me whole.
 
-ELLIE<br />If you find another page you think I oughtn't to read, will you show it to me?
+ELLIE<br />If you find something you think I oughtn't to know, will you tell me?
 
-ADEN<br />I'll show it to you first.
+ADEN<br />I'll tell you first.
 
 ### PANEL 3
 
