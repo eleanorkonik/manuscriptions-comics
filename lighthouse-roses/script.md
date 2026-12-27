@@ -228,7 +228,7 @@ CAPTION: Ellie liked Vedast. She thought rather less of his father's business se
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Tommaso (45, clean-shaven, emerald coat) is now gaunt; Ellie gold, Clara white, Bianca pink with adult ages and correct heights. Creak before reveal. Exactly three healing thorn scratches on the back of his right hand, including in the embrace. The single luminous yellow-green illness cord starts at his ribs, not his clothes, and leaves along the road; no actual lighthouse is visible. Only the coastal chart may show the cove/tower. Use the same two merchant partners as page 7.
+**Continuity and composition:** Tommaso (45, clean-shaven, emerald coat) is now wan, bruised, visibly dirty and exhausted, never triumphant; Ellie gold, Clara white, Bianca pink with adult ages and correct heights. Creak before reveal. Exactly three healing thorn scratches on the back of his right hand, including in the embrace. The single luminous yellow-green illness cord starts at his ribs, not his clothes, and leaves along the road; no actual lighthouse is visible. Only the coastal chart may show the cove/tower. Use the same two merchant partners as page 7.
 
 ### PANEL 1
 
@@ -246,7 +246,7 @@ SFX: CREAK.
 
 EXT. TOWNHOUSE COURTYARD - LATE AFTERNOON
 
-TOMMASO stands in the gateway, gaunt and clean-shaven, clutching a waxed-leather dispatch case and a dry bundle of silk samples. His emerald-green coat hangs loose on his shoulders. Three healing thorn scratches cross the back of his right hand. Through Ellie's sight, a vivid yellow-green illness cord runs from his ribs, out through the gate and away into the distance along the road he took home.
+TOMMASO stands in the gateway, gaunt, wan, bruised, dirty and clean-shaven, his posture exhausted rather than triumphant, clutching a waxed-leather dispatch case and a dry bundle of silk samples. His emerald-green coat hangs loose on his shoulders. Three healing thorn scratches cross the back of his right hand. Through Ellie's sight, a vivid yellow-green illness cord runs from his ribs, out through the gate and away into the distance along the road he took home.
 
 ### PANEL 3
 
@@ -256,7 +256,7 @@ Ellie drops her sewing and bolts down the steps straight into him. Bianca and Cl
 
 ELLIE<br />Papa!
 
-BIANCA<br />Thank God! Captain Moretti was sure you'd drowned off the headland!
+BIANCA<br />Thank the spirits great and small! Captain Moretti was sure you'd drowned off the headland!
 
 ### PANEL 4
 
