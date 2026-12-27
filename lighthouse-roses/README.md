@@ -2,6 +2,10 @@
 
 [Read on GitHub Pages](https://eleanorkonik.github.io/manuscriptions-comics/lighthouse-roses/) · [Claim work on issue 1](https://github.com/eleanorkonik/manuscriptions-comics/issues/1) · [Script](script.md) · [Continuity](continuity.md) · [Original audit](art-audit-87ccbd4.md)
 
+## Approved reading edition
+
+Eleanor approved the 52 interior sheets in [PR #51](https://github.com/eleanorkonik/manuscriptions-comics/pull/51). The [merged reading proof](pages-drafts/reading-proof/README.md), [page map](pages-drafts/reading-proof/page-map.tsv) and [review notes](pages-drafts/reading-proof/Review.md) are preserved. The live reader uses these exact interior illustration files, in script order; the original script remains unchanged. The proof PDF includes the draft illustrated cover, whose hand anatomy still needs correction in [issue #52](https://github.com/eleanorkonik/manuscriptions-comics/issues/52). Do not present the cover as final until that issue is verified.
+
 ## The script is the prompt
 
 [script.md](script.md) is the only canonical illustrator script, for humans and image models. Use the current main revision and attach the approved cast/style references (asset 01 is the original style reference; do not use a page being replaced as a character reference). Copy the complete `## PAGE` section for an ordinary page, or one `### SHEET` section for a split page. Each copy unit contains its own format, lettering, continuity and panel instructions; do not assemble another prompt or add unapproved text. The continuity guide is a supporting check, not a second script. Any change to a page's dialogue or staging belongs in script.md first.
