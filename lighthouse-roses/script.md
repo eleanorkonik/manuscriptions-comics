@@ -1600,6 +1600,10 @@ ADEN<br />No. The Leviathan's dead. I can't make it undo what it cast. Look at m
 
 ## PAGE 29
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Two days after Tommaso's death; Ellie adult in gold with grieving red eyes; Aden sea-green cloak and fresh thicker limestone; courier brown cap/coat. Tommaso's shrouded body is on a mule-cart, with priest/attendants and a saddled mare for Ellie. Aden remains inside the stones and passes sealed orders across, courier remains outside. Show two clearly differentiated documents (guild notice and port orders); winter settlement is fourteen days from now, not a modern date. No new loan or ownership transfer occurs now. Make Ellie's practical concern about the rent/dowry her own line.
+
 ### PANEL 1
 
 EXT. LIGHTHOUSE GATE - MORNING
@@ -1647,6 +1651,10 @@ Ellie turns back to face him, eyes red-rimmed yet clear and fierce.
 ELLIE<br />In fourteen days the guild can take control of the firm's warehouse. If Bellini holds out for a better price, we pay the rent while he waits. Clara could wait a year for her dowry. Will Signor Ferri wait too?
 
 ## PAGE 30
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie 22 in gold, face red from grief; Aden's human face and bark/stone plates on jaw and arms, fresh limestone creeping up his neck under sea-green wool. Both stay inside the yard during the conversation. Ellie chooses her father's funeral, then speaks her talent aloud for the first time. Her three lines in panel 2 come in order, with room for the emotional beat between them. Aden declares love and the concrete risk before she answers; his bark-ridged right hand cups her face, then forehead kiss. No romantic caption or premature cure; they still have fourteen days.
 
 ### PANEL 1
 
@@ -1700,6 +1708,10 @@ ADEN<br />Fourteen days, then. Come back as soon as you can. Bring your charcoal
 
 ## PAGE 31
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Two days after the guild notice and after the mounted round trip/funeral: Ellie adult in gold with black mourning ribbon at wrist, charcoal and notary's bond. Aden sea green, progressive stone/bark plating. These are new training diagrams after she confessed her talent, not an early personal spell paper. Two circles on opposite sides of the thick boundary line; exactly three roses on the outer one. Show overturned cup and remaining guard lattice, then clear turn-taking as they agree to disclose every page. Keep the father's dark scar closed in the pattern. Ansa is unseen, moving the open volume; the woodcut is an illustration, not her physical body.
+
 ### PANEL 1
 
 INT. LIGHTHOUSE LIBRARY - AFTERNOON
@@ -1752,6 +1764,10 @@ ADEN<br />Ansa. No. Holding a bridge between two circles under a death curse is 
 
 ## PAGE 32
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie adult gold, Aden 32 sea green with human eyes and stone/bark plates. Ansa's only visible manifestation is the faint, translucent outline of shoulders and flowing hair in panel 1, not a solid person; it dissolves by panel 2. The remaining visual evidence is the floating chalk and joined air-circle. Keep the two mage circles, boundary line and third bridge diagram consistent with the book and slate. No literal mermaid flashback or extra characters. The 186 + 24 = 210 years of service leaves about 90 years; show Ellie counting, not a separate explanation box.
+
 ### PANEL 1
 
 INT. LIGHTHOUSE LIBRARY - AFTERNOON
@@ -1797,6 +1813,10 @@ INT. LIGHTHOUSE LIBRARY - AFTERNOON
 A stick of chalk hangs in the air beside Aden's slate. Ansa has copied the air-circle from the woodcut into the gap between the two mages' circles and drawn a firm line connecting all three across the boundary.
 
 ## PAGE 33
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ten days later (day twelve after notice). Ellie in gold and mourning ribbon, Aden sea green, left shoulder/wrist increasingly rigid, right hand still functional. Actual graft technique: tapered cutting into a slit in the living stock with green cambium contacting on one side; waxed linen holds it, no instantly healed plant. Show the pale-blue and gold currents meet across the fresh cut only by magic; Ansa is an invisible bridge indicated by shimmer. Keep the practice stock and ordinary cutting distinct from the three cursed roses still in the basin. Two days to winter settlement, dawn low tide, horses requested.
 
 ### PANEL 1
 
@@ -1844,6 +1864,10 @@ ADEN<br />Low tide at dawn tomorrow. That's when the water draws back far enough
 
 ## PAGE 34
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Dawn low tide on day thirteen; gale and exposed fissures far below. Ellie adult gold cloak; Aden sea green, heavy limestone on left shoulder/jaw, left hand rigid; cedar staff in his right. Inner chalk circle just inside the boundary; outer clay circle with exactly three living briars outside. Aden stays seated on bench inside; Ansa appears only as bridge/dome, not a body. Right hand opens and left remains crooked. Ellie takes exactly three cut flowers (pink, white, yellow), damp linen protecting hand, pruning knife at belt; the threads flare only when removed from basin. No healed grafts yet.
+
 ### PANEL 1
 
 EXT. LIGHTHOUSE YARD - DAWN
@@ -1881,6 +1905,10 @@ EXT. LIGHTHOUSE GARDEN TERRACE - DAWN
 Close on the three cut stems in Ellie's fist. The instant they leave the basin, the faint green-grey threads inside the stalks flare bright, stinging cold through the damp linen.
 
 ## PAGE 35
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Preserve gale, two circles, same three roses pink-white-yellow, Ellie gold and Aden sea green with left hand rigid. Ellie crosses the threshold into the outer clay circle; Aden never crosses. She drops the gold guard lattice, then the curse hits Ansa's unseen air-bridge and his open blue current. Show grey-green attack distinct from gold and blue. The rock binds his boots/shins only after the strike; right hand open, left fingers crooked; no visible Ansa. His command is the final beat.
 
 ### PANEL 1
 
@@ -1923,6 +1951,10 @@ Close on Aden's face, sweat cutting through the stone dust on his brow as he hol
 ADEN<br />Now, Ellie! Take the first one!
 
 ## PAGE 36
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie adult in gold, outside wall in clay circle with three living briar rootstocks. Aden in sea green inside chalk circle, unseen Ansa's bridge between. Pink first. Show a clean tapered cut and aligned green layers, waxed linen tight, gold and pale blue meeting at join. The first grey-green curse strand waits at the joint before Ellie's signal; then it flows through roots and fissure into surf at low tide. Do not show biological graft healing in seconds, no white/yellow graft yet. Only after release does one stone band at Aden's ankle crack.
 
 ### PANEL 1
 
