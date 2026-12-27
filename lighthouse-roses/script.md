@@ -1046,7 +1046,7 @@ ADEN<br />Set the dredging estimate beside the dispatch. I'll send the new sound
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-Aden signs the order as the last daylight drains from the window. Ellie rubs her tired eyes, then glances toward the untouched place where his breakfast had stood.
+Aden signs the order as the last daylight drains from the window. Ellie rubs her tired eyes, then glances toward the hearth and the darkening window.
 
 ELLIE<br />You're going to miss supper at this rate.
 
@@ -1056,7 +1056,7 @@ ADEN<br />So are you.
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-Silent. Both have put the day's work aside. The hearth is lit; two supper plates and a stoppered bottle stand on the table. Aden draws his chair closer to Ellie's side, leaving the day's dispatches face up rather than hiding them. Ellie reaches for the wine. Their shared work has made the room feel inhabited by two people.
+Silent. Both have put the day's work aside. The hearth is lit; two supper plates and a stoppered bottle stand on the table. Aden sets the day's dispatches face up on the table rather than hiding them, then gestures for Ellie to take her place. She settles into the chair and reaches for the wine. Their shared work has made the room feel inhabited by two people.
 
 ## PAGE 18
 
