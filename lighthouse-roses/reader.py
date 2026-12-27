@@ -30,6 +30,9 @@ def render(html, rows):
         source, name = row.split('\t')
         if not re.fullmatch(r'[0-9A-Z.+–-]+', source) or not re.fullmatch(r'page-[0-9A-Za-z-]+\.webp', name):
             raise ValueError(row)
+        # Script IDs and asset numbers differ. Page-20.webp still belongs to 18.5.
+        if re.search(r'(?:^|\+)20(?:$|[.+–-])', source) or name == 'page-24.webp':
+            raise ValueError(f'Retired diary scene (#44): {row}')
         data = (ROOT / 'assets' / name).read_bytes()
         version = hashlib.sha256(data).hexdigest()[:12]
         if name in names or version in hashes:
