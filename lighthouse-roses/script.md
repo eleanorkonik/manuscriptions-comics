@@ -136,7 +136,7 @@ INT. TOWNHOUSE PARLOR - NIGHT
 
 Later. Moretti is gone. Bianca sits motionless by the cold hearth. Clara weeps quietly into her handkerchief. On the table lie the firm's fitting-out account and the lease on its warehouse sheds.
 
-CLARA<br />Papa has no sons. Who'll sit for us at the guild?
+CLARA<br />Papa has no sons. Who'll protect our share of the firm if he's dead?
 
 ### PANEL 5
 
@@ -332,7 +332,7 @@ TOMMASO<br />(too quick, closing the subject)<br />Nothing up there but wind and
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie adult in gold; Vedast royal blue, dark curls, round face, broad shoulders. The first partner wears brown, the second grey-green; use the same faces and clothes as panel 5 of page 5 (current page-08 art is the provisional model; match it on redraws). Give each partner's line only his own tail. Vedast arrives with hat in hands, earnest rather than smiling, and withdraws after the dare. The final silent exit is separate, with hat back on. No tower or light in the distance.
+**Continuity and composition:** Ellie adult in gold; Vedast royal blue, dark curls, round face, broad shoulders. The first partner wears brown, the second grey-green; use the same faces and clothes as panel 5 of page 5 (current page-08 art is the provisional model; match it on redraws). Give each partner's line only his own tail. Ordinary illness or absence does not suspend existing merchant agents' authority; the risk is succession on death, not loss of a guild office. Vedast arrives with hat in hands, earnest rather than smiling, and withdraws after the dare. The final silent exit is separate, with hat back on. No tower or light in the distance.
 
 ### PANEL 1
 
@@ -344,7 +344,7 @@ CAPTION: TWO DAYS LATER.
 
 A knock at the front door. ELLIE opens it on the two MERCHANT PARTNERS from the counting house, hats in their hands, smiles too polite. Behind Ellie, the hall stair climbs to a bedroom door standing ajar.
 
-FIRST PARTNER<br />We came to pay our respects to your father, signorina. And to speak of the guild seat.
+FIRST PARTNER<br />We came to pay our respects to your father, signorina. And to discuss the firm's future.
 
 ### PANEL 2
 
@@ -352,9 +352,9 @@ INT. TOWNHOUSE HALL - DAY
 
 ELLIE does not step aside from the doorway.
 
-ELLIE<br />The harbor master struck Papa off his list of the dead. Papa still holds his seat.
+ELLIE<br />Papa is alive. You have authority to carry on the business while he's ill.
 
-SECOND PARTNER<br />The guild meets again at the dark moon tide. If he's too ill to attend, they'll name someone else to sit for the firm.
+SECOND PARTNER<br />While he lives, yes. If he dies, the guild will put your share of the warehouse in trust unless a resident patron posts bond. Neither of us can put up that security.
 
 ### PANEL 3
 
@@ -368,7 +368,7 @@ INT. TOWNHOUSE HALL - DAY
 
 VEDAST stands in the doorway, earnest now, hat still in his hands.
 
-VEDAST<br />Marry me, and my father will put himself forward for the seat. If the guild accepts him, he'll stand for the firm until your father is on his feet again.
+VEDAST<br />Marry me, and my father will post the bond if need be. Your father can give him authority to act for him until he's on his feet again.
 
 ELLIE<br />Until he is buried. Say it plainly, Vedast.
 
