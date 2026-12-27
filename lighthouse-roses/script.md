@@ -146,9 +146,9 @@ CAPTION: THE NEXT MORNING.
 
 The counting house is quiet and shuttered, its clerks gone. ELLIE sits at her father's desk with the great ledger open, facing the CHANDLER, lean and grey, who fitted out her father's ship, and the WAREHOUSE MASTER, stout and silk-gloved, who lets the firm its sheds on the quay. The warehouse lease and the fitting-out contract lie side by side on the desk.
 
-WAREHOUSE MASTER<br />A quarter's rent on your father's sheds falls due on Friday, signorina.
+WAREHOUSE MASTER<br />A quarter's rent on your father's sheds falls due at the third sunrise from now, signorina.
 
-ELLIE<br />The money's set aside. You'll have it on Friday.
+ELLIE<br />The money's set aside. You'll have it by then.
 
 ### PANEL 2
 
@@ -256,9 +256,9 @@ CAPTION: THREE WEEKS AFTER TOMMASO CAME HOME.
 
 Dinner around the polished oak table. Bianca and Clara eat while discussing a letter sealed in gold wax. Tommaso sits at the head of the table, noticeably thinner, grey around the eyes, pushing bread around his plate. Ellie watches him closely from the far side. The yellow-green illness cord shines clearly at his ribs.
 
-BIANCA<br />Signor Ferri's uncle checked the silk weights at the exchange today. Signor Ferri wants to call on Clara on Thursday. Look, he's written to ask.
+BIANCA<br />Signor Ferri's uncle checked the silk weights at the exchange today. Signor Ferri wants to call on Clara at the full moon. Look, he's written to ask.
 
-CLARA<br />Thursday's the assembly. Do you suppose I can persuade him to stay for the dancing?
+CLARA<br />The full moon! That’s the night of the assembly. Do you suppose I can persuade him to stay for the dancing?
 
 ### PANEL 2
 
@@ -784,7 +784,7 @@ COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid colo
 
 A uniformed PORT COURIER stands outside the low boundary wall, his horse's reins looped over one arm. He hands a leather dispatch pouch across the boundary stones to Aden. The kitchen window beside the gate stands open.
 
-COURIER<br />The syndics say the southern alum pit flooded after Tuesday's rain, Lord Warden. They want leave to raise the port toll two denari a cask. And Master Bellini on the council is grumbling again that a Warden who hasn't set foot in Corvara in seven years shouldn't be running the port by letter.
+COURIER<br />The syndics say the southern alum pit flooded after the rain at the last spring tide, Lord Warden. They want leave to raise the port toll two denari a cask. And Master Bellini on the council is grumbling again that a Warden who hasn't set foot in Corvara in seven years shouldn't be running the port by letter.
 
 ### PANEL 2
 
@@ -792,7 +792,7 @@ EXT. LIGHTHOUSE GATE - MORNING
 
 Aden breaks the wax seal, scanning the letter with quick, practiced eyes, bark cracking faintly across his knuckles as he folds the parchment.
 
-ADEN<br />Tell Bellini I'm still Lord Warden until the Crown says otherwise. Tell the syndics I won't raise the toll. The eastern buyers would load down the coast instead. Pay the men working the pumps out of my share of the customs receipts. Send me the tally Friday.
+ADEN<br />Tell Bellini I'm still Lord Warden until the Crown says otherwise. Tell the syndics I won't raise the toll. The eastern buyers would load down the coast instead. Pay the men working the pumps out of my share of the customs receipts. Send me the tally by the next spring tide.
 
 ### PANEL 3
 
@@ -1978,7 +1978,7 @@ The clerk enters Aden's name in the register.
 
 CLERK<br />Bond accepted. The warehouse stays with the firm.
 
-ADEN<br />On Monday morning we'll audit the harbor master's alum accounts.
+ADEN<br />At first light we'll audit the harbor master's alum accounts.
 
 ### PANEL 4
 
