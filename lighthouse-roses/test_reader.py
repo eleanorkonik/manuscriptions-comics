@@ -1,4 +1,5 @@
 """Fixture tests for companion gating, layout markup, and the RSS feed."""
+from email.utils import parsedate_to_datetime
 import tempfile
 import unittest
 from pathlib import Path
@@ -113,9 +114,10 @@ class ReaderCompanionTests(unittest.TestCase):
         self.assertEqual(len(items), 1)
         encoded = items[0].find('{http://purl.org/rss/1.0/modules/content/}encoded').text
         self.assertTrue(encoded.strip().startswith('<p><img '))
-        self.assertIn('Fixture alum essay', encoded)
+        self.assertNotIn('<h1>Fixture alum essay</h1>', encoded)
         self.assertIn('Further reading', encoded)
         self.assertIn('Sources', encoded)
+        parsedate_to_datetime(items[0].find('pubDate').text)
         enclosure = items[0].find('enclosure').get('url')
         self.assertIn('assets/page-01.webp', enclosure)
 
@@ -153,6 +155,50 @@ class ReaderCompanionTests(unittest.TestCase):
         html, feed, rows, essays = reader.build(self.tmp, include_drafts=False)
         self.assertIn('Alum was a mordant.', html)
         self.assertEqual(reader.teaser_line(essays['1']), 'Alum was a mordant. See Britannica.')
+
+    def test_pubdate_from_front_matter_and_fallback(self):
+        dated = PUBLISHED.replace('status: published\n', 'status: published\npublished_at: 2026-12-27\n')
+        self.write_essay(dated)
+        html, feed, rows, essays = reader.build(self.tmp, include_drafts=False)
+        item = reader.validate_feed(feed).find('channel').find('item')
+        parsed = parsedate_to_datetime(item.find('pubDate').text)
+        self.assertEqual(parsed.date().isoformat(), '2026-12-27')
+        self.assertNotIn('<h1>', item.find('{http://purl.org/rss/1.0/modules/content/}encoded').text)
+
+        stamped = PUBLISHED.replace('status: published\n', 'status: published\ndate: 2026-12-26T15:04:05Z\n')
+        self.write_essay(stamped)
+        html, feed, rows, essays = reader.build(self.tmp, include_drafts=False)
+        item = reader.validate_feed(feed).find('channel').find('item')
+        parsed = parsedate_to_datetime(item.find('pubDate').text)
+        self.assertEqual(parsed.year, 2026)
+        self.assertEqual(parsed.month, 12)
+        self.assertEqual(parsed.day, 26)
+
+        self.write_essay(PUBLISHED)
+        html, feed, rows, essays = reader.build(self.tmp, include_drafts=False)
+        item = reader.validate_feed(feed).find('channel').find('item')
+        parsedate_to_datetime(item.find('pubDate').text)
+
+    def test_featured_sheet_2_crop_when_present(self):
+        featured_src = ROOT / 'assets' / 'featured' / '2.webp'
+        page_src = ROOT / 'assets' / 'page-02.webp'
+        self.assertTrue(featured_src.is_file())
+        shutil.copy(page_src, self.tmp / 'assets' / 'page-02.webp')
+        (self.tmp / 'assets' / 'featured').mkdir()
+        shutil.copy(featured_src, self.tmp / 'assets' / 'featured' / '2.webp')
+        (self.tmp / 'reading-order.tsv').write_text('2\tpage-02.webp\n', encoding='utf-8')
+        essay = PUBLISHED.replace('sheet: "1"', 'sheet: "2"')
+        self.write_essay(essay, name='2.md')
+        html, feed, rows, essays = reader.build(self.tmp, include_drafts=False)
+        item = reader.validate_feed(feed).find('channel').find('item')
+        encoded = item.find('{http://purl.org/rss/1.0/modules/content/}encoded').text
+        self.assertIn('assets/page-02.webp', encoded)
+        self.assertNotIn('<h1>', encoded)
+        for tag in ('enclosure', '{http://search.yahoo.com/mrss/}content', '{http://search.yahoo.com/mrss/}thumbnail'):
+            node = item.find(tag)
+            url = node.get('url')
+            self.assertIn('assets/featured/2.webp', url)
+        parsedate_to_datetime(item.find('pubDate').text)
 
     def test_markdown_headings_and_lists(self):
         html = reader.markdown_to_html(PUBLISHED.split('---\n', 2)[-1], skip_title='Fixture alum essay')

@@ -10,12 +10,15 @@ Draft preview (never writes the live files):
     python3 reader.py --include-drafts --preview-dir /tmp/lighthouse-preview
 """
 import argparse
+from datetime import datetime, timezone
+from email.utils import format_datetime, parsedate_to_datetime
 import hashlib
 import html as html_lib
 from pathlib import Path
 import re
 import shutil
 import struct
+import subprocess
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent
@@ -47,6 +50,58 @@ def dimensions(data):
 
 def xml_escape(text):
     return html_lib.escape(text, quote=True)
+
+
+def parse_essay_datetime(value):
+    text = (value or '').strip()
+    if not text:
+        raise ValueError('Empty essay date')
+    if re.fullmatch(r'\d{4}-\d{2}-\d{2}', text):
+        parsed = datetime.fromisoformat(text).replace(tzinfo=timezone.utc)
+    else:
+        parsed = datetime.fromisoformat(text.replace('Z', '+00:00'))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+    return parsed
+
+
+def rfc2822(dt):
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    stamp = format_datetime(dt)
+    parsedate_to_datetime(stamp)
+    return stamp
+
+
+def git_commit_datetime(path):
+    try:
+        output = subprocess.check_output(
+            ['git', 'log', '-1', '--format=%cI', '--', str(path)],
+            cwd=path.parent,
+            stderr=subprocess.DEVNULL,
+            text=True,
+        ).strip()
+    except (subprocess.CalledProcessError, FileNotFoundError, OSError):
+        return None
+    if not output:
+        return None
+    try:
+        return parse_essay_datetime(output)
+    except ValueError:
+        return None
+
+
+def essay_pubdate(meta, path):
+    declared = (meta.get('published_at') or meta.get('date') or '').strip()
+    if declared:
+        try:
+            return rfc2822(parse_essay_datetime(declared))
+        except ValueError as exc:
+            raise ValueError(f'{path.name} has an invalid published_at/date: {declared}') from exc
+    fallback = git_commit_datetime(path)
+    if fallback is None:
+        fallback = datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc)
+    return rfc2822(fallback)
 
 
 def parse_front_matter(text):
@@ -215,6 +270,7 @@ def load_essays(root, rows, include_drafts=False):
             'opening': opening_line(body),
             'html': markdown_to_html(body, skip_title=title),
             'status': (meta.get('status') or '').strip().lower(),
+            'pubdate': essay_pubdate(meta, path),
         }
     return essays
 
@@ -365,13 +421,13 @@ def render_feed(pages, root=None, site_url=SITE_URL):
         description = essay['teaser'] or essay['title']
         content = (
             f'<p><img src="{xml_escape(page_url)}" alt="The Lighthouse Rose — page {page["number"]}" /></p>\n'
-            f'<h1>{html_lib.escape(essay["title"])}</h1>\n'
             f'{essay["html"]}'
         )
         items.append(f'''    <item>
       <title>{xml_escape(title)}</title>
       <link>{xml_escape(item_link)}</link>
       <guid isPermaLink="true">{xml_escape(guid)}</guid>
+      <pubDate>{xml_escape(essay["pubdate"])}</pubDate>
       <description>{xml_escape(description)}</description>
       <content:encoded>{cdata(content)}</content:encoded>
       <enclosure url="{xml_escape(featured_url)}" length="{len(featured_bytes)}" type="image/webp" />
@@ -405,10 +461,21 @@ def validate_feed(xml_text):
         encoded = item.find('{http://purl.org/rss/1.0/modules/content/}encoded')
         if encoded is None or not (encoded.text or '').strip():
             raise ValueError('RSS item is missing content:encoded')
-        if '<img ' not in encoded.text:
+        if not encoded.text.lstrip().startswith('<p><img '):
             raise ValueError('RSS item content must start with the comic page image')
         if item.find('enclosure') is None:
             raise ValueError('RSS item is missing an enclosure')
+        pub_date = item.find('pubDate')
+        if pub_date is None or not (pub_date.text or '').strip():
+            raise ValueError('RSS item is missing pubDate')
+        try:
+            parsedate_to_datetime(pub_date.text.strip())
+        except (TypeError, ValueError) as exc:
+            raise ValueError(f'RSS item pubDate is not RFC 2822: {pub_date.text}') from exc
+        title = (item.findtext('title') or '')
+        essay_title = title.split(': ', 1)[-1]
+        if essay_title and f'<h1>{html_lib.escape(essay_title)}</h1>' in encoded.text:
+            raise ValueError('RSS item content repeats the essay title as an h1')
     return root
 
 
