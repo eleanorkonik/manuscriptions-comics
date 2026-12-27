@@ -966,7 +966,7 @@ ELLIE<br />You brought me a bigger saucer.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, gold dress, adult; Aden 32, sea green, stone/bark plates. The customs return and manifest are distinct papers, visible side by side before the discrepancy is explained. Ellie points at matching 100 figures, Aden answers 110 customs pounds; existing duty misses ten taxable pounds per hundred guild pounds. No personal spellwork. Set the four-day interval only after the bargain so the audit payoff follows cause. Give the final eleven-year reply only to Ellie. Vary Ellie's face, posture and camera angle across the page: purposeful offer in the doorway, matter-of-fact amusement at the Boots memory, a sharper playful challenge when she questions his figures, focused downward study at the audit, then wry satisfaction in a different angle for the eleven-year payoff. Do not recycle the same raised-chin sideways face or turn each line into an identical portrait.
+**Continuity and composition:** Ellie 22, gold dress, adult; Aden 32, sea green, stone/bark plates. The Warden’s work spans pilotage, quay repairs, navigation/dredging, port accounts and customs; alum is one particular discrepancy, not the entire job. The customs return and manifest are distinct papers, visible side by side before the discrepancy is explained. Ellie points at matching 100 figures, Aden answers 110 customs pounds; existing duty misses ten taxable pounds per hundred guild pounds. No personal spellwork. Set the four-day interval only after the bargain so the audit payoff follows cause. Give the final eleven-year reply only to Ellie. Vary Ellie's face, posture and camera angle across the page: purposeful offer in the doorway, matter-of-fact amusement at the Boots memory, a sharper playful challenge when she questions his figures, focused downward study at the audit, then wry satisfaction in a different angle for the eleven-year payoff. Do not recycle the same raised-chin sideways face or turn each line into an identical portrait.
 
 ### PANEL 1
 
@@ -996,7 +996,7 @@ INT. LIGHTHOUSE STUDY - MORNING
 
 He slides a single loose return across the desk, keeping the sealed letters on his side.
 
-ADEN<br />Last quarter's alum. If your figures agree with mine, I'll give you an hour after supper.
+ADEN<br />Last quarter's harbor accounts. If your figures agree with mine, I'll give you an hour after supper.
 
 ELLIE<br />And if yours are wrong?
 
@@ -1006,9 +1006,9 @@ INT. LIGHTHOUSE STUDY - DAY
 
 CAPTION: FOUR DAYS LATER.
 
-Rain drums on the tower glass. Aden sits at his writing table drafting port orders; Ellie sits across the hearth in a wooden chair, checking a manifest against an open customs return, a stack of coastal trade ledgers beside her feet.
+Rain drums on the tower glass. Aden sits at his writing table drafting port orders; Ellie sits across the hearth in a wooden chair. A checked stack of pilotage receipts and quay-repair accounts is beside her, along with weights and toll tables. She compares a manifest against an open customs return. Keep the two relevant figures legible.
 
-ELLIE<br />Here. A hundred guild pounds of alum. What ought that to be in customs pounds?
+ELLIE<br />The pilotage and quay accounts balance. But here: a hundred guild pounds of alum. What ought that to be in customs pounds?
 
 ### PANEL 5
 
@@ -1023,6 +1023,40 @@ ELLIE<br />The harbor master's charged duty on a hundred. He's done it on every 
 ADEN<br />How long did it take you to find that?
 
 ELLIE<br />Papa started me at eleven. So about eleven years.
+
+## PAGE 17B
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Same day as the audit on 17A, late afternoon shading into supper, no new elapsed day. Ellie 22 in gold; Aden 32 in sea green with human face and stone/bark jaw/forearms. The Warden still signs orders; Ellie checks accounts, proposes practical steps and prepares papers, not independently exercising his office. Keep the study table and hearth distinct. Make their changing familiarity visible without copying a previous face. His dispatches are now face up by choice. End with supper beginning, not a repeated audit or new plot.
+
+### PANEL 1
+
+INT. LIGHTHOUSE STUDY - LATE AFTERNOON
+
+COLOR: Ellie gold; Aden sea green.
+
+Ellie has sorted the checked port accounts and unfolds the latest harbor soundings beside the dredging estimate. She points to the shallow patch marked by the north quay. Aden reads the figures, his pen poised over an open order.
+
+ELLIE<br />The north quay's shoaling again.
+
+ADEN<br />Set the dredging estimate beside the dispatch. I'll send the new soundings to the pilots.
+
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Aden signs the order as the last daylight drains from the window. Ellie rubs her tired eyes, then glances toward the untouched place where his breakfast had stood.
+
+ELLIE<br />You're going to miss supper at this rate.
+
+ADEN<br />So are you.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Silent. Both have put the day's work aside. The hearth is lit; two supper plates and a stoppered bottle stand on the table. Aden draws his chair closer to Ellie's side, leaving the day's dispatches face up rather than hiding them. Ellie reaches for the wine. Their shared work has made the room feel inhabited by two people.
 
 ## PAGE 18
 
@@ -1080,17 +1114,17 @@ ADEN<br />(frostily)<br />My father thought it best to ensure the temple never l
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-A full-page flashback, not a continuation of the supper. Ellie aged four, long dark hair, gold dress. Boots is an elderly normal-sized scarred grey-brown torbie with orange patches, white muzzle, pink nose, gold eyes and four white paws; preserve the physical sequence, the ripple then his paw, then his warning at the bottom with one tail to him.
+A full-page flashback, not a continuation of the supper. Ellie aged four, long dark hair, gold dress. Boots is an elderly normal-sized scarred grey-brown torbie with orange patches, white muzzle, pink nose, gold eyes and four white paws; preserve the physical sequence, the ripple then his paw with the translucent pale-white spirit hand emerging from it, then his warning at the bottom with one tail to him. The spirit hand is not an extra physical limb or a separate solid person.
 
 ### PANEL 5
 
 INT. SMALL MERCHANT STUDY - DAY (FLASHBACK)
 
-ELLIE at four kneels on the hearthrug beside an aging, scarred torbie tomcat, BOOTS. A little ring of ripples spreads across a bowl of water beneath her hovering fingers. Boots rests one heavy white paw on her hand, gold eyes stern. Ellie looks up at him, solemn and attentive.
+ELLIE at four kneels on the hearthrug beside an aging, scarred torbie tomcat, BOOTS. A little ring of ripples spreads across a bowl of water beneath her hovering fingers. Boots rests one heavy white paw on her hand, gold eyes stern. A faint translucent, pale-white spirit hand emerges from that paw at the point of contact, visibly distinct from the cat's physical anatomy; his paw remains intact and grounded on Ellie's hand. Ellie can see the spirit hand and looks up at him, solemn and attentive.
 
 Place the balloon below their faces, after the reader sees the white paw stop the ripples. One tail to Boots.
 
-BOOTS<br />Never let anyone know you can feel it until you have left your father's home for good. Once you admit to magic, you will never see your father again.
+BOOTS<br />Never let anyone know you can see it until you have left your father's home for good. Once you admit to magic, you will never see your father again.
 
 ## PAGE 19
 
@@ -1100,7 +1134,7 @@ BOOTS<br />Never let anyone know you can feel it until you have left your father
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Adult Ellie in gold and Aden in sea green, human face and stone/bark. Keep the supper conversation and relationship arc; no extra explanation. Then four days later, use the outdoor iron gallery and clear cold sea wind. This high viewpoint can see Corvara far away across the bay: it is still a two-day walk, not within sight from the townhouse. Aden points with one hand while the other meets Ellie's; keep their joined hands on the rail and his stone plating through the next page. The hand clasp follows her inference about the curse. Exact script text.
+**Continuity and composition:** Adult Ellie in gold and Aden in sea green, human face and stone/bark. Keep the supper conversation and relationship arc; Aden's account of his parents and the temple is sober, with dry bitterness rather than uproarious laughter. Then four days later, use the outdoor iron gallery and clear cold sea wind. The remote lighthouse overlooks desolate shoals and open sea; Corvara is two days' walk away and never visible here. No villas, town or settled coastline. Aden points with one hand while the other meets Ellie's; keep their joined hands on the rail and his stone plating through the next page. The hand clasp follows her inference about the curse. Exact script text.
 
 ### PANEL 1
 
@@ -1108,7 +1142,7 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 COLOR: Ellie gold; Aden sea green.
 
-Back to the present. Ellie stays carefully still, giving nothing away, as Aden leans back in his chair with a short, sardonic snort.
+Back to the present. Ellie stays carefully still, giving nothing away, as Aden leans back in his chair and exhales, his expression restrained and grave. He speaks of his parents without laughing; a trace of dry bitterness is visible in his brow and mouth.
 
 ADEN<br />My father was a temple prelate. My mother was a foreign noblewoman whose family had lost everything. She earned her living as a courtesan. The temple takes mage children, and it's where families send their bastards to keep them from having children of their own. Father kept my gift quiet and taught me himself.
 
@@ -1130,7 +1164,7 @@ ADEN<br />No. A man can have three daughters and only one with the gift. Then it
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the bay on a cold clear day, Corvara distant across the water. Reserve room for the three ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
+Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the desolate shoals on a cold clear day, open sea and low uninhabited rocky headlands; Corvara is two days' walk away and out of sight. Tiny merchant sails may be visible in the distant deep-water passage, well clear of breaking reefs. No town, villas, canal walls or large ships close to shore. Give Ellie and Aden fresh angles and emotionally distinct performances for the promise, explanation and hand clasp; never transpose a face or expression from other artwork. Reserve room for the three ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
 
 ### PANEL 3
 
@@ -1144,15 +1178,15 @@ ELLIE<br />Aden, you hardly knew us.
 
 ADEN<br />I knew what had happened to him.
 
-Clear, cold wind off the sea. Ellie and Aden stand together on the iron gallery outside the lantern room, her yellow cloak billowing beside his dark sea-green wool. From this height they can just make out the white terraces of Corvara across the bay. Ellie holds a copy of a letter bearing Aden's seal.
+Clear, cold wind off the sea. Ellie and Aden stand together on the iron gallery outside the lantern room, her yellow cloak billowing beside his dark sea-green wool. From this height they can make out submerged reefs and the white water breaking over them, with a broad stretch of navigable open sea beyond. No city, houses or villas visible. Ellie holds a copy of a letter bearing Aden's seal.
 
 ### PANEL 4
 
 EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
-Aden points across the bay with one hand. His other hand rests on the iron rail an inch from Ellie's.
+Aden points seaward beyond the shoals with one hand. His other hand rests on the iron rail an inch from Ellie's. A few tiny sails travel in the broad deep-water route well offshore; the channel is a navigable passage between shoals indicated by natural water and reef contours, not a constructed canal or narrow walled waterway.
 
-ADEN<br />See those ships crossing the bay? They're following the deep channel into Corvara. The Leviathan came up that way, straight for the alum wharves. I used my own blood to draw it round the point and killed it on the rocks below us.
+ADEN<br />See those sails out beyond the shoals? They're following the deep-water route to Corvara. The Leviathan came up that way, straight for the wharves. I used my own blood to draw it round the point and killed it on the rocks below us.
 
 ELLIE<br />And it spent its dying breath tying you to them.
 
@@ -2132,7 +2166,7 @@ Aden steps cleanly over the boundary stones onto the open coastal road. Nothing 
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22 in soaked gold cloak, clay-streaked and with scratched frost-burned hands. Aden 32 clean-shaven, fully human, same sea-green cloak and visible residual scars. She rises before throwing her arms around his neck; he lifts her safely with both feet clear, then sets her down before kissing her knuckles. Keep hand injuries consistent. Corvara is distant across the bay, a full day's ride/two days' walk. The return through the arch is unimpeded, with exactly two saddled mounts for them and the courier's separate horse waiting. No new caption.
+**Continuity and composition:** Ellie 22 in soaked gold cloak, clay-streaked and with scratched frost-burned hands. Aden 32 clean-shaven, fully human, same sea-green cloak and visible residual scars. She rises before throwing her arms around his neck; he lifts her safely with both feet clear, then sets her down before kissing her knuckles. Keep hand injuries consistent. Corvara is a full day's ride/two days' walk away and out of sight; no city or villas from the lighthouse. The return through the arch is unimpeded, with exactly two saddled mounts for them and the courier's separate horse waiting. No new caption.
 
 ### PANEL 1
 
@@ -2162,7 +2196,7 @@ Ellie stands on her own feet again. Aden bends to kiss her knuckles, cradling he
 
 EXT. COASTAL CLIFF EDGE - MORNING
 
-High above them, the morning clouds break over the bay. Sunlight slants across the limestone headland, lighting up the wild rose terraces of the lighthouse and the distant white harbor of Corvara.
+High above them, the morning clouds break over the bay. Sunlight slants across the limestone headland, lighting up the wild rose terraces of the lighthouse and the desolate shoals and empty coast beyond.
 
 ### PANEL 5
 
