@@ -4,6 +4,10 @@
 
 ## PAGE 1
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** A wide port tableau over three distinct character introductions. Ellie is an adult of 22, tallest of the sisters, with long dark wavy hair and a plain gold wool dress; Clara is 19, blonde, white with a gold ribbon; Bianca is 17, shortest, brown-haired, with pink accents on her dark riding habit. Ellie reads an ordinary storybook, with no magical notes or diagrams. The horse must have believable footing. Do not foreshadow the prophecy or show the distant lighthouse.
+
 ### PANEL 1
 
 EXT. CORVARA HARBOR - MORNING
@@ -18,7 +22,7 @@ CAPTION: Once upon a time there was a widowed merchant with three beautiful daug
 
 EXT. TOWNHOUSE COURTYARD - MORNING
 
-ELLIE (22, the tallest of the three sisters, wearing a plain yellow wool dress with ink smudges on her cuffs) sits on the stone well-curb with a heavy leather-bound volume balanced on her knees. A loose sheet covered in her own attempts to copy a complicated diagram peeks out between the pages.
+ELLIE (22, the tallest of the three sisters, wearing a plain yellow wool dress with ink smudges on her cuffs) sits on the stone well-curb with an ordinary leather-bound storybook balanced on her knees. She is engrossed in the story.
 
 CAPTION: The oldest loved books,
 
@@ -39,6 +43,10 @@ BIANCA (17, the shortest of the three sisters, sharp-featured, in a dark riding 
 CAPTION: and the youngest loved horses.
 
 ## PAGE 2
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Keep the sisters' established ages, heights and colors (Ellie 22, tall, dark waves and gold; Clara 19, blonde and white; Bianca 17, shortest, brown ponytail and pink). Tommaso is weathered, 45, clean-shaven in an emerald coat. His battered tin whistle is visible in his breast pocket before departure. Make the tiny departing brig the final beat; do not add a prophecy or a lighthouse to the Corvara skyline.
 
 ### PANEL 1
 
@@ -85,6 +93,10 @@ EXT. CORVARA HARBOR - NOON
 Beyond the stone breakwater, the merchant brig is already a small spread of undyed canvas against the sea. Ellie stands watching from the quay as the harbor bell strikes noon.
 
 ## PAGE 3
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie gold, Clara white and Bianca pink, in descending height; adult faces. Moretti is gaunt, weathered, bearded and bandaged after the storm. Make each turn of the conversation readable: Bianca asks where Papa is, then Moretti delivers the oath and his account, then Ellie questions him. Do not add the later prophecy or show the wreck as a proved event. If the ship is glimpsed in the report, only the mainmast is broken; foremast intact. No lighthouse visible from the townhouse.
 
 ### PANEL 1
 
@@ -136,6 +148,14 @@ ELLIE<br />He didn't stay on that deck to throw his life away. Papa never gamble
 
 ## PAGE 4
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie 22, dark wavy hair, adult face, gold dress; Vedast broad-shouldered, round-faced, dark curls, royal blue. The chandler is lean and grey; warehouse master stout with silk gloves. Distinguish rent from the fitting-out bill. On panels 1–3 arrange balloons in written order, notably Ellie's feast-day deadline before the chandler's reply. In panels 4–5 let Vedast interrupt only after Ellie has secured time herself; the narrator's father/fortune box follows her final reply. No modern banknotes or date labels.
+
+**Production layout:** This sequence has two established portrait sheets. Draw panels 1–3 on the first, panels 4–5 on the second. Do not combine or renumber the sequence.
+
+### SHEET 4.1–3
+
 ### PANEL 1
 
 INT. CORVARA COUNTING HOUSE - DAY
@@ -174,6 +194,12 @@ CHANDLER<br />Sixty-two days, Ellie? When you know she's lost? You'll get a name
 
 ELLIE<br />We'd like a reputation for keeping our word—
 
+### SHEET 4.4–5
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+Ellie in gold at the counting-house ledger; Vedast enters in royal blue, broad-shouldered, round-faced, dark curls, hat in hand. Chandler and warehouse master depart. His offer precedes her response and the final caption; maintain the same room and props, no modern banknotes.
+
 ### PANEL 4
 
 INT. CORVARA COUNTING HOUSE - DAY
@@ -199,6 +225,10 @@ Last box at lower right, below Ellie's final reply.
 CAPTION: Ellie liked Vedast. His father had inherited a fortune and, by dint of hard work, still had it.
 
 ## PAGE 5
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Tommaso (45, clean-shaven, emerald coat) is now gaunt; Ellie gold, Clara white, Bianca pink with adult ages and correct heights. Creak before reveal. Exactly three healing thorn scratches on the back of his right hand, including in the embrace. The single luminous yellow-green illness cord starts at his ribs, not his clothes, and leaves along the road; no actual lighthouse is visible. Only the coastal chart may show the cove/tower. Use the same two merchant partners as page 7.
 
 ### PANEL 1
 
@@ -245,6 +275,10 @@ The next morning. Through the counting-house doorway, Ellie watches Tommaso spre
 TOMMASO<br />She's hard aground below the old lighthouse. Her keel's broken. The hold was dry when I left her. Send the underwriters' surveyor out with two lighters before the next dark moon tide. Have ox-teams waiting on our quay to haul the rest of the silk to the sheds.
 
 ## PAGE 6
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie 22 in gold, Clara 19 in white, Bianca 17 in pink; Tommaso 45, clean-shaven, emerald, thinner and grey around the eyes. Separate Bianca's and Clara's first balloons; Tommaso looks at Clara for the dowries. Keep the soup, cup and seating stable. Exactly three thorn scars on the back of his right hand and two heartbeat marks in the silent discovery; the cord remains an independent luminous line at his ribs. Let Ellie's startled question follow the visible discovery.
 
 ### PANEL 1
 
@@ -295,6 +329,10 @@ ELLIE<br />Papa, what happened on that cliff after your ship grounded? Did you m
 TOMMASO<br />(too quick, closing the subject)<br />Nothing up there but wind and an old ruin. Eat your supper.
 
 ## PAGE 7
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie adult in gold; Vedast royal blue, dark curls, round face, broad shoulders. The first partner wears brown, the second grey-green; use the same faces and clothes as panel 5 of page 5 (current page-08 art is the provisional model; match it on redraws). Give each partner's line only his own tail. Vedast arrives with hat in hands, earnest rather than smiling, and withdraws after the dare. The final silent exit is separate, with hat back on. No tower or light in the distance.
 
 ### PANEL 1
 
@@ -352,6 +390,10 @@ Silent. VEDAST is halfway down the steps, his hat back on his head. ELLIE stays 
 
 ## PAGE 8
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie 22, adult, long dark wavy hair in gold; Tommaso clean-shaven, gaunt, emerald nightclothes as depicted. No magical paperwork, diagrams, circle studies or prior magical training: Ellie uses her father's coastal chart and packs an ordinary book. The one luminous cord leaves Papa's ribs, disappears into solid plaster and crosses the courtyard towards the north road. The tower is two days on foot away; no silhouette or beacon visible, and closed bedroom shutters. Preserve the bottle, handwritten note, keys beside the pillow, and exactly one speech balloon. No narrator's box over the note.
+
 ### PANEL 1
 
 INT. TOMMASO'S BEDROOM - NIGHT
@@ -364,7 +406,7 @@ Tommaso lies asleep in bed, jaw clenched in pain, sweat dampening his collar. A 
 
 INT. TOWNHOUSE KITCHEN - NIGHT
 
-The kitchen door is bolted. By a single candle, Ellie compares the facing pages of a worn book with the loose sheet of diagrams from page 1. The diagrams disagree about where to close a circle. The bottom corner of one illustration is missing. Beside them lies her father's coastal chart, unrolled and weighted with a salt cellar.
+The kitchen door is bolted. By a single candle, Ellie studies her father's coastal chart, unrolled and weighted with a salt cellar.
 
 ### PANEL 3
 
@@ -378,7 +420,7 @@ ELLIE<br />(quietly, to herself)<br />He didn't catch a chill sleeping on wet pl
 
 INT. ELLIE'S BEDROOM - PRE-DAWN
 
-Ellie's open canvas satchel holds bread, a knife, wool stockings, a lantern and her folded page of diagrams. Her yellow cloak lies across the bed. On the pillow, a note in her hand reads <i>Clara, I'm going to find out what's wrong with Papa. I'll take the north road to the lighthouse. Stay with him. Ellie.</i>
+Ellie's open canvas satchel holds bread, a knife, wool stockings, a lantern and an ordinary book to read on the walk. Her yellow cloak lies across the bed. On the pillow, a note in her hand reads <i>Clara, I'm going to find out what's wrong with Papa. I'll take the north road to the lighthouse. Stay with him. Ellie.</i>
 
 Beside the note Ellie leaves the counting-house keys. No caption.
 
