@@ -1,12 +1,14 @@
 # The Lighthouse Rose — continuity and lettering
 
-Read against the December 26 script ending 221000. The entries below cover 1–12A and 20–43. Use [the working script](script.md) for lettering. The dinner and ledger revision implements [issue 7](https://github.com/financeprofessormckee/lxr-token-coop/issues/7#issuecomment-8110829493).
+This is a supporting continuity check; [the canonical script](script.md) contains the illustrator-ready direction and exact lettering for each page and split sheet. Do not maintain a separate prompt collection. The dinner and ledger revision implements [issue 7](https://github.com/financeprofessormckee/lxr-token-coop/issues/7#issuecomment-8110829493).
 
 ## Keep the mystery fair
 
+- Ellie has no magical training before admitting her talent after Papa's death. Opening storybook, coastal chart, ordinary packed reading, vocabulary notes and Aden's primer reading list replace the early personal magic-paper subplot. Aden's own journals and the later taught working remain. Bianca says “Thank the spirits great and small!” on page 5, rather than a modern-world invocation. Tommaso's return must be wan, bruised, dirty and exhausted, not triumphant.
+
 - The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
 
-- 1–3. Keep the open diagram, whistle, tin-whistle boast, Moretti's oath and Tommaso's odd decision to stay. The oath must reach us before the prophecy echoes it on 27. Never add a prophecy caption here. At sea show a broken mainmast and intact foremast.
+- 1–3. Keep Ellie's ordinary storybook, whistle, tin-whistle boast, Moretti's oath and Tommaso's odd decision to stay. The oath must reach us before the prophecy echoes it on 27. Never add a prophecy caption here. At sea show a broken mainmast and intact foremast.
 - 4–5. Vedast makes his offer before the dry aside about his father. The reader should already have watched Ellie secure time on her own. Let the creak precede the full view of Papa and the three scratches. The green cord is a separate luminous line at his ribs, never an extension of his coat.
 - 6–8. Address Clara by name when Papa discusses the two younger girls' dowries. Give Vedast his own silent exit after Ellie's dare. Leave the keys with Clara in place of explaining the decision twice. No voice-over above the note.
 - 9–12A. The two-day walk earns Ellie's certainty about the missing hut. Keep the fork, overnight camp and first glimpse of the tower on the second morning. The tell is that Papa called it a ruin although the keeper dressed his wounds. No cat cutaway between the proverb and the retort.
