@@ -2,6 +2,10 @@
 
 [Read on GitHub Pages](https://eleanorkonik.github.io/manuscriptions-comics/lighthouse-roses/) · [Claim work on issue 1](https://github.com/eleanorkonik/manuscriptions-comics/issues/1) · [Script](script.md) · [Continuity](continuity.md) · [Original audit](art-audit-87ccbd4.md)
 
+## The script is the prompt
+
+[script.md](script.md) is the only canonical illustrator script, for humans and image models. Use the current main revision and attach the approved cast/style references (asset 01 is the original style reference; do not use a page being replaced as a character reference). Copy the complete `## PAGE` section for an ordinary page, or one `### SHEET` section for a split page. Each copy unit contains its own format, lettering, continuity and panel instructions; do not assemble another prompt or add unapproved text. The continuity guide is a supporting check, not a second script. Any change to a page's dialogue or staging belongs in script.md first.
+
 ## Which page?
 
 Use the **script heading** in claims and draft names. The numbered script runs 1–43 with 12A, 14A, 17A and 19A inserted. Some scenes need two sheets. Reader position, script heading and asset filename can all differ.
@@ -13,8 +17,8 @@ Use the **script heading** in claims and draft names. The numbered script runs 1
 The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
 
 1. Check current claims and pull requests. Comment on issue 1 with the script page, commit and expected handoff. Release the claim when done.
-2. Read the adjacent pages. Use script.md on main, never a timestamped export. Preserve exact dialogue. Flag conflicts before generating.
-3. Generate the entire portrait page in one pass, with original asset 01 as the style reference and a different page for faces. Never condition on the page being replaced. Use fine ink, muted gouache, period detail, narrow black uppercase lettering, slim white gutters and fully tiled panels.
+2. Read the adjacent pages. Use the canonical page/sheet from script.md on main, never a timestamped export or a separate prompt collection. Preserve exact dialogue and readable inscriptions; flag conflicts before drawing.
+3. Draw the complete portrait page or designated sheet, using the provided visual references and its self-contained art direction. Do not copy the reference composition or dialogue. Keep the original style's fine ink, muted gouache, period detail, narrow uppercase lettering and slim white gutters.
 4. Check at full resolution. Read balloons in visual order, then trace each single tail back to the speaking head. Leave space between speakers. Show the action before the box that comments on it. Check ages, expressions, wardrobe, finger counts, right-hand scars, props, sightlines and the green cord against the sheet before and after.
 5. Submit a draft under pages-drafts with a unique name such as `page-14A.webp`. Include the script revision, try count, audit results and any exceptions. Contributors leave the live assets and reader to the coordinator.
 
