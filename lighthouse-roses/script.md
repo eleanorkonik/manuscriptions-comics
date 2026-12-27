@@ -506,7 +506,7 @@ The oak door stands open a few inches. The green illness cord and the stained bo
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Aden 32, broad-shouldered, dark tousled hair, a fully human expressive face with grey cliff-stone and olive-bark plates on jaw and forearms, not a beard or monster mask; sea-green cloak and brown clothes. Ellie adult 22, long dark waves, gold traveling cloak and satchel. Aden remains inside the same arched door, Ellie outside, the continuous cord and footprints underfoot, not emerging from either character. Show her resolve and his guilt before he closes his expression. Maintain one tail per speech; panel 3 is Ellie then Aden.
+**Continuity and composition:** Aden 32, broad-shouldered, dark tousled hair, a fully human expressive face with grey cliff-stone and olive-bark plates on jaw and forearms, not a beard or monster mask; sea-green cloak and brown clothes. Ellie adult 22, long dark waves, gold traveling cloak and satchel. Aden remains inside the same arched door, Ellie outside, the continuous cord and footprints underfoot, not emerging from either character. Show her resolve and his guilt before he closes his expression. Maintain one tail per speech; panel 3 is Ellie then Aden. The lighthouse warns shipping away from the headland's dangerous shallows; ordinary ships never hug these cliffs.
 
 ### PANEL 1
 
@@ -514,7 +514,7 @@ EXT. LIGHTHOUSE DOOR - AFTERNOON
 
 COLOR: Ellie gold; Aden sea green.
 
-ADEN (32) fills the shadowed doorway, broad-shouldered in a heavy sea-green wool cloak. Where his collar opens and his cuffs draw back, ridges of grey cliff-stone and rough olive-bark plate his jaw and forearms. His eyes are human, sharp, and startled. At his feet the green illness cord crosses the stained threshold and runs into the hall.
+ADEN (32) fills the shadowed doorway, broad-shouldered in a heavy sea-green wool cloak. Where his collar opens and his cuffs draw back, ridges of grey cliff-stone and rough olive-bark plate his jaw and forearms. His eyes are human, sharp, and startled. At his feet the green illness cord crosses the stained threshold and runs into the hall. Beyond Ellie, shoals, submerged rocks and breakers mark the hazardous waters below the headland. If any ships are visible, their tiny sails are far out in the safe channel, well clear of the shore.
 
 ### PANEL 2
 
