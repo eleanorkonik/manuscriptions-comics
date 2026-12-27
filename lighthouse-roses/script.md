@@ -506,7 +506,7 @@ The oak door stands open a few inches. The green illness cord and the stained bo
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Aden 32, broad-shouldered, dark tousled hair, a fully human expressive face with grey cliff-stone and olive-bark plates on jaw and forearms, not a beard or monster mask; sea-green cloak and brown clothes. Ellie adult 22, long dark waves, gold traveling cloak and satchel. Aden remains inside the same arched door, Ellie outside, the continuous cord and footprints underfoot, not emerging from either character. Show her resolve and his guilt before he closes his expression. Maintain one tail per speech; panel 3 is Ellie then Aden. The lighthouse warns shipping away from the headland's dangerous shallows; ordinary ships never hug these cliffs.
+**Continuity and composition:** Aden 32, broad-shouldered, dark tousled hair, a fully human expressive face with grey cliff-stone and olive-bark plates on jaw and forearms, not a beard or monster mask; sea-green cloak and brown clothes. Ellie adult 22, long dark waves, gold traveling cloak and satchel. Aden remains inside the same arched door, Ellie outside, the continuous cord and footprints underfoot, not emerging from either character. Show her resolve and his guilt before he closes his expression. Every balloon has exactly one pointer to its own speaker; no forked or double pointers. Panel 3 is Ellie then Aden. The lighthouse warns shipping away from the headland's dangerous shallows; ordinary ships never hug these cliffs.
 
 ### PANEL 1
 
@@ -660,7 +660,7 @@ ELLIE<br />Are you really going to make me sleep in the garden?
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, gold cloak and brown satchel; Aden 32, sea-green cloak, human face, stone/bark jaw and forearms. He is inside his hall; she comes inside only when described. Let his eyes go to the dispatch before the questioning exchange. Keep panel 2's five balloons in order with one tail each. The cord lies along the floor, never crosses clothes in midair. Ansa is unseen; only the settling blanket, sliding slippers and faint dust shimmer indicate her. No visible female figure before 32.1.
+**Continuity and composition:** Ellie 22, gold cloak and brown satchel; Aden 32, sea-green cloak, human face, stone/bark jaw and forearms. He is inside his hall; she comes inside only when described. Let his eyes go to the dispatch before the questioning exchange. Keep panel 2's five balloons in order with one tail each. The cord lies along the floor, never crosses clothes in midair. Ellie can see Ansa as an exceedingly faint, translucent pale-white spirit outline, never a solid body. Let the delicate outline accompany the settling blanket and sliding slippers; do not establish that other visitors see her.
 
 ### PANEL 1
 
@@ -708,13 +708,13 @@ Close on Aden at the foot of the stairs. At the mention of the cliff road, he gl
 
 INT. LIGHTHOUSE ENTRY HALL - AFTERNOON
 
-A heavy wool blanket hangs in midair, settling around Ellie's wet shoulders. A pair of dry slippers slides across the flagstones toward her boots. A faint shimmer in the air is the only sign of the housekeeper.
+A heavy wool blanket hangs in midair, settling around Ellie's wet shoulders. A pair of dry slippers slides across the flagstones toward her boots. A faint pale-white spirit outline of the housekeeper is visible to Ellie beside the blanket, barely more substantial than the swirling dust.
 
 ## PAGE 14
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie adult, dark waves, gold dress; Aden's sea-green clothes and bark/stone remain. Continue the blanket and dry slippers without showing them simultaneously worn and still on the ground. Ansa is unseen (empty air and moving objects only). The guest-room door knock is Aden off-panel, not Ellie; draw a tail toward the door. Shared supper: keep the fish, self-pouring silver teapot and two distinct speaking positions. No additional captions.
+**Continuity and composition:** Ellie adult, dark waves, gold dress; Aden's sea-green clothes and bark/stone remain. Continue the blanket and dry slippers without showing them simultaneously worn and still on the ground. Ellie sees Ansa's faint pale-white translucent outline when she thanks her; the moving objects remain the clearest visual evidence. Never draw her as an opaque person. The guest-room door knock is Aden off-panel, not Ellie; draw a tail toward the door. Shared supper: keep the fish, self-pouring silver teapot and two distinct speaking positions. No additional captions.
 
 ### PANEL 1
 
@@ -722,7 +722,7 @@ INT. LIGHTHOUSE ENTRY HALL - AFTERNOON
 
 COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid color.
 
-Ellie does not flinch. She catches the edge of the blanket and looks steadily into the empty air beside her, where motes of dust swirl in a faint coastal draft.
+Ellie does not flinch. She catches the edge of the blanket and looks steadily at the faint pale-white outline beside her, where motes of dust swirl in a faint coastal draft.
 
 ELLIE<br />Thank you.
 
@@ -768,7 +768,7 @@ ELLIE<br />There's a light on top of it.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie in dry gold dress and borrowed slippers; Aden sea-green with stone/bark jaw and forearms. Same supper table, bread, fish and butter. Leave time for his nearly-smile, her request for curses books and his interrupted hand. Ansa unseen. Later Ellie steals upstairs with a shielded candle on a small saucer, not a lantern; no dialogue in the last two panels. The arched library door leads to the same room on 15.
+**Continuity and composition:** Ellie in dry gold dress and borrowed slippers; Aden sea-green with stone/bark jaw and forearms. Same supper table, bread, fish and butter. Leave time for his nearly-smile, her request for curses books and his interrupted hand. Ansa is not in frame. Later Ellie steals upstairs with a shielded candle on a small saucer, not a lantern; no dialogue in the last two panels. The arched library door leads to the same room on 15.
 
 ### PANEL 1
 
@@ -818,7 +818,7 @@ From the upper landing, faint amber light spills from beneath a heavy arched doo
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Silent night in the circular library. Ellie is 22, adult, in plain gold; she is a reader without magical training, so she copies vocabulary and definitions, not spell circles or a secret diagram. Keep the four named book titles legible and exact. Same small candle and saucer from 14A; by pre-dawn it is burned low. The door opens only a hand's breadth; Aden, human face and stone/bark plates under sea-green cloak, sees how hard she has worked, including her plain notes. No dialogue or narration.
+**Continuity and composition:** Silent night in the circular library. Ellie is 22, adult, in plain gold; she is a reader without magical training, so she copies vocabulary and definitions, not spell circles or a secret diagram. Keep the four named book titles legible and exact. Same small candle and saucer from 14A; by pre-dawn it is burned low. The door opens only a hand's breadth; Aden, human face and stone/bark plates under sea-green cloak, sees how hard she has worked, including her plain notes. His entire body and arm remain physically behind or beside the wooden door leaf; no arm through wood. If he grips the edge, show fingers wrapping the real edge with a continuous wrist and forearm. No dialogue or narration.
 
 ### PANEL 1
 
@@ -850,13 +850,17 @@ Hours later. Ellie's head rests on her folded arms beside three open volumes and
 
 INT. LIGHTHOUSE LIBRARY - PRE-DAWN
 
-The library door stands open a hand's breadth. From the dark stairwell Aden looks down at the sleeping young woman in yellow. Beside her elbow, the page of cramped vocabulary notes is plainly visible in the candlelight.
+The library door stands open a hand's breadth. From the dark stairwell Aden looks down at the sleeping young woman in yellow. His hand may grip the real door edge, but the arm stays fully on the stairwell side, never passing through the solid door. Beside her elbow, the page of cramped vocabulary notes is plainly visible in the candlelight.
 
 ## PAGE 16
 
+**Production layout:** Two portrait sheets. First sheet panels 1–2 (warden dispatch); second sheet panels 3–5 (courier’s warning and breakfast). Preserve panel identifiers.
+
+### SHEET 16.1–2
+
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Aden 32 in sea-green, with human face and grey stone/bark jaw and forearms, cannot cross the iron gate/boundary stones. The uniformed courier in brown remains outside with his horse; no hand or boot crosses the wrong side. Finish the courier's line before Aden's answer. Toll is two denari per cask, separate from the existing duty by weight. Use the spring-tide language, not modern weekdays. Show the courier offering Ellie a ride before she declines. Ansa only moves the flatbread; no visible figure.
+**Continuity and composition:** Aden 32 in sea-green, with human face and grey stone/bark jaw and forearms, cannot cross the iron gate/boundary stones. The uniformed courier in brown remains outside with his horse; no hand or boot crosses the wrong side. Finish the courier's line before Aden's answer. Toll is two denari per cask, separate from the existing duty by weight. Use the spring-tide language, not modern weekdays. Use distinct, deliberate gestures and give every line exactly one pointer; do not crowd the two long exchanges.
 
 ### PANEL 1
 
@@ -876,13 +880,21 @@ Aden breaks the wax seal, scanning the letter with quick, practiced eyes, bark c
 
 ADEN<br />Tell Bellini I'm still Lord Warden until the Crown says otherwise. Tell the syndics I won't raise the toll. The eastern buyers would load down the coast instead. Pay the men working the pumps out of my share of the customs receipts. Send me the tally by the next spring tide.
 
+### SHEET 16.3–5
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Same morning and gate, same brown-uniformed courier outside with his horse, Aden inside the boundary in sea-green, Ellie at the kitchen window in gold. Allow room for the courier's offer and grave warning before Ellie declines; separate tails and preserve the geography. In the kitchen Ellie can see Ansa's faint pale-white translucent outline accompanying the flatbread; never a solid body. Match the previous sheet's faces, costumes and props, but vary angle, expression and gesture with the changing emotion. No visible Corvara or lighthouse beyond the immediate grounds.
+
 ### PANEL 3
 
 EXT. LIGHTHOUSE YARD - MORNING
 
-Just inside the stones, Aden points to the kitchen window. The courier turns in the saddle, his horse already facing down the road. Ellie leans out, her mug in hand.
+Just inside the stones, Aden points to the kitchen window. The courier sits in the saddle outside the stones, holding his horse at a standstill on the road. Ellie leans out, her mug in hand. He looks at her gravely, the sound of the sea behind him.
 
 COURIER<br />Going down to Corvara, miss?
+
+COURIER<br />People die if they stay up here too long. They call it the Leviathan's curse.
 
 ELLIE<br />No, thank you.
 
@@ -890,7 +902,7 @@ ELLIE<br />No, thank you.
 
 INT. LIGHTHOUSE KITCHEN - MORNING
 
-Aden enters to find Ellie sitting at the oak table with a mug of cider. An unseen hand slides a plate of warm flatbread in front of him; he murmurs a quiet thanks to the empty air.
+Aden enters to find Ellie sitting at the oak table with a mug of cider. Ansa's faint pale-white outline slides a plate of warm flatbread in front of him; he murmurs a quiet thanks.
 
 ELLIE<br />You're the Lord Warden of Corvara.
 
@@ -1384,7 +1396,7 @@ TOMMASO<br />Ellie!
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Continue rainy gate, lantern, Tommaso's green cord and three right-hand scars, Ellie in gold, Aden sea green with plated arms, Vedast royal blue. Aden cannot cross the boundary: Tommaso must step inside before Aden kneels. Show knees buckling, Ellie and Vedast catching him, then clear supported lift under shoulders and knees before Aden carries him away. Vedast catches Ellie's sleeve, releases her, and calls out only his own line. Unseen Ansa opens the door; no visible female figure. Ellie follows Papa and sends Vedast back with news.
+**Continuity and composition:** Continue rainy gate, lantern, Tommaso's green cord and three right-hand scars, Ellie in gold, Aden sea green with plated arms, Vedast royal blue. Aden cannot cross the boundary: Tommaso must step inside before Aden kneels. Show knees buckling, Ellie and Vedast catching him, then clear supported lift under shoulders and knees before Aden carries him away. Vedast catches Ellie's sleeve, releases her, and calls out only his own line. Ansa opens the door; Ellie may glimpse her faint pale-white spirit outline, never a solid person. Ellie follows Papa and sends Vedast back with news.
 
 ### PANEL 1
 
@@ -1710,7 +1722,7 @@ ADEN<br />Fourteen days, then. Come back as soon as you can. Bring your charcoal
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Two days after the guild notice and after the mounted round trip/funeral: Ellie adult in gold with black mourning ribbon at wrist, charcoal and notary's bond. Aden sea green, progressive stone/bark plating. These are new training diagrams after she confessed her talent, not an early personal spell paper. Two circles on opposite sides of the thick boundary line; exactly three roses on the outer one. Show overturned cup and remaining guard lattice, then clear turn-taking as they agree to disclose every page. Keep the father's dark scar closed in the pattern. Ansa is unseen, moving the open volume; the woodcut is an illustration, not her physical body.
+**Continuity and composition:** Two days after the guild notice and after the mounted round trip/funeral: Ellie adult in gold with black mourning ribbon at wrist, charcoal and notary's bond. Aden sea green, progressive stone/bark plating. These are new training diagrams after she confessed her talent, not an early personal spell paper. Two circles on opposite sides of the thick boundary line; exactly three roses on the outer one. Show overturned cup and remaining guard lattice, then clear turn-taking as they agree to disclose every page. Keep the father's dark scar closed in the pattern. Ansa moves the open volume; Ellie can see a faint pale-white spirit outline if visible in this shot. The woodcut is an illustration, not her physical body.
 
 ### PANEL 1
 
@@ -1766,7 +1778,7 @@ ADEN<br />Ansa. No. Holding a bridge between two circles under a death curse is 
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie adult gold, Aden 32 sea green with human eyes and stone/bark plates. Ansa's only visible manifestation is the faint, translucent outline of shoulders and flowing hair in panel 1, not a solid person; it dissolves by panel 2. The remaining visual evidence is the floating chalk and joined air-circle. Keep the two mage circles, boundary line and third bridge diagram consistent with the book and slate. No literal mermaid flashback or extra characters. The 186 + 24 = 210 years of service leaves about 90 years; show Ellie counting, not a separate explanation box.
+**Continuity and composition:** Ellie adult gold, Aden 32 sea green with human eyes and stone/bark plates. Ansa's familiar faint pale-white spirit outline of shoulders and flowing hair becomes clearer in panel 1, never solid; it dissolves by panel 2. Ellie has seen this outline before; the revelation here is what Ansa is, not that she exists. The remaining visual evidence is the floating chalk and joined air-circle. Keep the two mage circles, boundary line and third bridge diagram consistent with the book and slate. No literal mermaid flashback or extra characters. The 186 + 24 = 210 years of service leaves about 90 years; show Ellie counting, not a separate explanation box.
 
 ### PANEL 1
 
@@ -1774,7 +1786,7 @@ INT. LIGHTHOUSE LIBRARY - AFTERNOON
 
 COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid color.
 
-The dust motes shimmer into a faint, translucent silhouette of a slender woman's shoulders and flowing hair, silent as sea-breeze. She taps the woodcut once with an unseen finger, then gently touches Aden's stone-plated shoulder.
+The dust motes shimmer into a clearer but still faint, translucent pale-white outline of a slender woman's shoulders and flowing hair, silent as sea-breeze. She taps the woodcut once and then gently touches Aden's stone-plated shoulder with a barely visible spirit hand.
 
 ### PANEL 2
 
