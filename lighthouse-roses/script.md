@@ -358,19 +358,19 @@ INT. TOMMASO'S BEDROOM - NIGHT
 
 COLOR: Ellie gold; Tommaso emerald green.
 
-Tommaso lies asleep in bed, jaw clenched in pain, sweat dampening his collar. A physician's bottle labelled <i>For the fever</i> stands beside an untouched bowl of broth. Ellie watches from the half-open doorway with a shaded tallow candle. The green illness cord runs from Tommaso's ribs, through the wall and away into the distance toward the lighthouse.
+Tommaso lies asleep in bed, jaw clenched in pain, sweat dampening his collar. A physician's bottle labelled <i>For the fever</i> stands beside an untouched bowl of broth. Ellie watches from the half-open doorway with a shaded tallow candle. The green illness cord runs from Tommaso's ribs into the solid plaster wall, where it disappears. The bedroom shutters are closed.
 
 ### PANEL 2
 
 INT. TOWNHOUSE KITCHEN - NIGHT
 
-The kitchen door is bolted. By a single candle, Ellie compares two worn books with the loose sheet of diagrams from page 1. The books disagree about where to close a circle. The bottom corner of one illustration is missing. Beside them lies her father's coastal chart, unrolled and weighted with a salt cellar.
+The kitchen door is bolted. By a single candle, Ellie compares the facing pages of a worn book with the loose sheet of diagrams from page 1. The diagrams disagree about where to close a circle. The bottom corner of one illustration is missing. Beside them lies her father's coastal chart, unrolled and weighted with a salt cellar.
 
 ### PANEL 3
 
 INT. TOWNHOUSE KITCHEN - NIGHT
 
-Ellie's finger rests on the chart at the lighthouse above the cove where her father's ship grounded. Through the kitchen window she can see the green cord crossing the courtyard and following the north road marked on the chart.
+Ellie's finger rests on the chart's single lighthouse symbol on the shore of the cove where her father's ship grounded. Through the kitchen window she sees the green cord cross the courtyard and vanish around the nearest corner of the north road. The lighthouse is a two-day walk away and cannot be seen from the house.
 
 ELLIE<br />(quietly, to herself)<br />He didn't catch a chill sleeping on wet planks.
 
