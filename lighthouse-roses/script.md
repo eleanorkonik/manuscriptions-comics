@@ -378,7 +378,7 @@ ELLIE<br />(quietly, to herself)<br />He didn't catch a chill sleeping on wet pl
 
 INT. ELLIE'S BEDROOM - PRE-DAWN
 
-Ellie's open canvas satchel holds bread, a knife, wool stockings, a lantern and her folded page of diagrams. Her yellow cloak lies across the bed. On the pillow, a note in her hand reads <i>Clara, I'm going up the north road to the lighthouse where Papa came ashore. Stay with him. Ellie.</i>
+Ellie's open canvas satchel holds bread, a knife, wool stockings, a lantern and her folded page of diagrams. Her yellow cloak lies across the bed. On the pillow, a note in her hand reads <i>Clara, I'm going to find out what's wrong with Papa. I'll take the north road to the lighthouse. Stay with him. Ellie.</i>
 
 Beside the note Ellie leaves the counting-house keys. No caption.
 
