@@ -264,7 +264,7 @@ EXT. TOWNHOUSE COURTYARD - LATE AFTERNOON
 
 Ellie has drawn back a few inches from Tommaso's embrace. Her eyes are fixed on the green illness cord running from his ribs, out through the gate and away into the distance. Tommaso forces a smile, his scratched hand resting on her shoulder.
 
-TOMMASO<br />Not drowned. Just hungry. I was laid up for weeks in a shepherd's hut on the road home. First time I could stand long enough to walk, I came straight here.
+TOMMASO<br />Not drowned. Just hungry. I was laid up for days in a lonely old lighthouse on the road home. First time I could stand long enough to walk, I came straight here.
 
 ### PANEL 5
 
@@ -554,7 +554,7 @@ ADEN<br />Men die of sea-fever every winter. There is nothing for you here.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Aden wears sea-green cloak, stone/bark jaw and forearms; Ellie is an adult in gold cloak and satchel. He stays inside the same oak door, she outside; one continuous cord unobstructed, not from her bag. Establish the approaching evening and clouding sky. Her two-day observation about the missing hut is the deduction, not a flashback. No cat cutaway between Aden's proverb and Ellie's retort; preserve her final look.
+**Continuity and composition:** Aden wears sea-green cloak, stone/bark jaw and forearms; Ellie is an adult in gold cloak and satchel. He stays inside the same oak door, she outside; one continuous cord unobstructed, not from her bag. Establish the approaching evening and clouding sky. Her deduction is that Papa told the truth about recovering in the lighthouse but concealed its keeper; Aden has just admitted dressing Papa's hand. This is a present exchange, not a flashback. No cat cutaway between Aden's proverb and Ellie's retort; preserve her final look.
 
 ### PANEL 1
 
@@ -580,9 +580,9 @@ EXT. LIGHTHOUSE DOOR - AFTERNOON
 
 Ellie points back over her shoulder toward the cliff path beyond the rusted gate.
 
-ELLIE<br />Papa lied to me. He said there was nothing up here but an old ruin. He said he was laid up for weeks in a shepherd's hut.
+ELLIE<br />Papa said he was laid up for days in a lonely old lighthouse. Then he told me there was nothing up here but an old ruin.
 
-ELLIE<br />I walked that path for two days. There wasn't a shepherd's hut on it.
+ELLIE<br />He never said anyone lived here.
 
 ### PANEL 4
 
