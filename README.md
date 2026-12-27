@@ -4,4 +4,6 @@
 
 The static reader supports the GitHub Pages project path and the comics.manuscriptions.us site.
 
-[Claim a page or review task](https://github.com/eleanorkonik/manuscriptions-comics/issues/1) · [Production guide](lighthouse-roses/README.md) · [Current script](lighthouse-roses/script.md) · [Reading order](lighthouse-roses/reading-order.tsv)
+[Claim a page or review task](https://github.com/eleanorkonik/manuscriptions-comics/issues/1) · [Production guide](lighthouse-roses/README.md) · [Canonical illustrator-ready script](lighthouse-roses/script.md) · [Reading order](lighthouse-roses/reading-order.tsv)
+
+The script is the prompt: copy a current page or designated sheet from `lighthouse-roses/script.md` with the approved visual references. No separate prompt collection is maintained.
