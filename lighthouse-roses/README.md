@@ -12,7 +12,7 @@
 
 ## Which page?
 
-Use the **script heading** in claims and draft names. The numbered script runs 1–43 with 12A, 14A, 17A and 19A inserted. Some scenes need two sheets. Reader position, script heading and asset filename can all differ.
+Use the **script heading** in claims and draft names. The numbered script runs 1–43, with 12A, 14A, 17A, 17B and 19A inserted; script 20 is retired (do not reuse or renumber that ID). Some scenes need two sheets, including the new 16.1–2 and 16.3–5 split. Reader position, script heading and asset filename can all differ.
 
 [reading-order.tsv](reading-order.tsv) has one row per published image. The first column is the script page or panel range. The second is the filename under assets. A plus marks a legacy composite awaiting replacement. Reader numbers come from row position. Never rename subsequent files to make room for an insert.
 
