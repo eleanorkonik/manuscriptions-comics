@@ -1184,6 +1184,10 @@ Ellie looks down over the rail at the garden. Her fingers have gone slack in his
 
 ## PAGE 20
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Silent discovery, Ellie 22 in gold. These are Aden's bound journals and experiments, not Ellie's early magic papers. Show the journal ink drawing and Aden's two exact entries as legible handwriting, with the crossed-out planned date a non-modern reckoning. Grounding is the dated event, not a guessed absolute count. Transition from journal to lantern-lit garden. Show three broken canes over three split stones with the established carved marks (chevron, Y, X left-to-right); match thorn spacing to Tommaso's three right-hand scars. Do not explain the curse yet.
+
 ### PANEL 1
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
@@ -1217,6 +1221,10 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 Ellie kneels beside three ward-stones split straight through the carved runes. Above them, three rose canes end in broken tips. A cluster of hooked thorns beside the breaks matches the spacing of the three scars on her father's hand.
 
 ## PAGE 21
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Continue the same moonlit south terrace, Ellie adult gold with lantern, Aden sea green without cloak, human face and stone/bark plates. Match the three broken stems and marked ward-stones already seen; the limestone basin holds exactly three cut roses left-to-right pink, white, yellow. One cord from the hearth crack divides into three strands, one to each stem. Show intact petals and splintered matches, her finger touching water, frost on fingers as she recoils, then Aden's shadow and his single line. No other dialogue or explanation.
 
 ### PANEL 1
 
@@ -1254,6 +1262,14 @@ ADEN<br />Ellie. Step back from the basin.
 
 ## PAGE 22
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie gold, hurt and angry; Aden human face and stone/bark plating in sea-green shirt, guilt plainly visible; Tommaso 45, clean-shaven, emerald and exhausted in the flashback. Keep current basin, rose order and three marked stones. The accusation follows physical discovery. The flashbacks are separate in time: bluish rescue-current over reefs with the snapped mainmast and intact foremast; picking the three roses pink, white, yellow, exactly three right-hand thorn scratches and cord catching at his ribs. Aden narrates flashbacks in caption boxes distinct from present-day speech. Finish on his admission without extra narration.
+
+**Production layout:** Two portrait sheets, following the coordinator's page-22 claim: panels 1–3 (present garden accusation), then panels 4–6 (flashbacks and present admission). Keep all six panel identifiers and wording; no story compression.
+
+### SHEET 22.1–3
+
 ### PANEL 1
 
 EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
@@ -1280,6 +1296,12 @@ Ellie steps closer, voice tight and fierce.
 
 ELLIE<br />Was that your doing too? Did you bring his ship into this cove so he'd walk straight into your trap?
 
+### SHEET 22.4–6
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+Aden 32, human face with stone/bark plates and sea-green clothes; Tommaso 45, clean-shaven and weathered, emerald coat. The first two panels are flashbacks: rain/current rescue with broken mainmast and whole foremast, then the three roses (pink, white, yellow), three split rune-stones, thorns on the back of his right hand and single cord at ribs. Place Aden's quoted recollections in caption boxes. Last panel returns to moonlit garden and Aden's guilt; his sole line has a single tail.
+
 ### PANEL 4
 
 EXT. LIGHTHOUSE GALLERY - NIGHT (FLASHBACK)
@@ -1305,6 +1327,10 @@ Back to the present. Close on Aden's face in the lantern light, raw with guilt, 
 ADEN<br />I was trying to help. But I didn't expect him to pick the roses. I doomed him.
 
 ## PAGE 23
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie adult gold, Aden sea green and stone/bark, Tommaso 45 gaunt clean-shaven emerald, Vedast broad-shouldered dark curls royal blue. Continue the garden basin and rising rain; let four exchanges read in order, then his gift of all journals as the first step in repairing trust. Cut to the slick road: Tommaso rides Vedast's saddled horse because he is very ill; Vedast leads and braces him. Keep the same note and single luminous cord from Tommaso's ribs to the tower. At the iron gate the horse remains outside, reins secured.
 
 ### PANEL 1
 
@@ -1356,6 +1382,10 @@ TOMMASO<br />Ellie!
 
 ## PAGE 24
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Continue rainy gate, lantern, Tommaso's green cord and three right-hand scars, Ellie in gold, Aden sea green with plated arms, Vedast royal blue. Aden cannot cross the boundary: Tommaso must step inside before Aden kneels. Show knees buckling, Ellie and Vedast catching him, then clear supported lift under shoulders and knees before Aden carries him away. Vedast catches Ellie's sleeve, releases her, and calls out only his own line. Unseen Ansa opens the door; no visible female figure. Ellie follows Papa and sends Vedast back with news.
+
 ### PANEL 1
 
 EXT. LIGHTHOUSE GATE - NIGHT
@@ -1400,6 +1430,10 @@ ELLIE<br />I'm staying with Papa. Vedast, please tell my sisters he's here.
 
 ## PAGE 25
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Two intimate panels, Tommaso pale, clean-shaven in emerald, Ellie adult in gold, Aden sea green with plated jaw/arms. The quilt and kettle may move by unseen Ansa; no silhouette. Use the same rain-spotted letter with its torn corner in both panels. Put Tommaso's first spoken line in a balloon to his head; panel 2's words on the opened letter in his handwriting, not a new live speech balloon. The single cord runs from his ribs into the hearth crack; show tightened knots through Ellie's sight only.
+
 ### PANEL 1
 
 INT. LIGHTHOUSE HALL - NIGHT
@@ -1419,6 +1453,10 @@ Close on Tommaso's chest as Ellie unbuttons his wet collar. Through her sight, h
 TOMMASO (CAPTION)<br />My lord, the men went with my leave. I chose to stay aboard. As for what you've offered my girls, I'd sooner have thanked you over a glass of wine.
 
 ## PAGE 26
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie adult gold, Tommaso gaunt clean-shaven emerald, Aden sea green and plated. Ellie has read the books and can feel the knot, but she has no formal training or prepared spell paper. Only Ellie's perception shows the fine gold thread from her fingertips; the green curse stays tied to Tommaso's ribs. Make Aden's reach, the recoil, her fall, her return and Papa's weak hand physically sequential. No injuries appear before the recoil. His promise request follows her failed attempt.
 
 ### PANEL 1
 
@@ -1463,6 +1501,10 @@ Close on Tommaso's face, pale and sunken, yet his eyes are clear and gentle.
 TOMMASO<br />I'd sooner die than have one of my girls hurt trying to put right what I did. Promise me you'll leave those roses alone while I'm alive.
 
 ## PAGE 27
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Present: Ellie adult gold, Tommaso 45 gaunt clean-shaven in emerald, Aden sea-green rolled sleeves and stone/bark plated wrists. Flashback is warmer daylight fifteen years earlier: Tommaso 30, Ellie seven asleep, Boots elderly normal-size scarred torbie with orange patches, white muzzle and all four paws, gold eyes. Caption boxes distinguish Tommaso's recounting and Boots's exact prophecy; echo Moretti's earlier oath without additional explanation. Back in the hall, Aden accepts the promise, Tommaso's hand goes limp. The last breath is silent with the green cord taut; no narrator box.
 
 ### PANEL 1
 
@@ -1509,6 +1551,10 @@ INT. LIGHTHOUSE HALL - NIGHT
 Tommaso's hand rests limp in Aden's grip. His eyes are closed. Ellie buries her face against his wool sleeve. The green illness cord draws taut at his ribs as he takes his last breath.
 
 ## PAGE 28
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Continuity from the death scene: Ellie gold, Tommaso still on the settle, Aden sea green with stone/bark jaw and arms. First show the green cord snap over the basin, the three ends sealing and the dark scar; then the stone shears from Aden's left wrist, pale skin appears, then fresh heavier stone and bark re-cover it and climb the neck. Three roses in pink-white-yellow order. Let the visual sequence finish before Ellie asks and Aden explains. No extra caption announcing release or freedom.
 
 ### PANEL 1
 
