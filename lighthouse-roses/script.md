@@ -392,7 +392,7 @@ Silent. VEDAST is halfway down the steps, his hat back on his head. ELLIE stays 
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, adult, long dark wavy hair in gold; Tommaso clean-shaven, gaunt, emerald nightclothes as depicted. No magical paperwork, diagrams, circle studies or prior magical training: Ellie uses her father's coastal chart and packs an ordinary book. The one luminous cord leaves Papa's ribs, disappears into solid plaster and crosses the courtyard towards the north road. The tower is two days on foot away; no silhouette or beacon visible, and closed bedroom shutters. Preserve the bottle, handwritten note, keys beside the pillow, and exactly one speech balloon. No narrator's box over the note.
+**Continuity and composition:** Ellie 22, adult, long dark wavy hair in gold; Tommaso clean-shaven, gaunt, emerald nightclothes as depicted. No magical paperwork, diagrams, circle studies or prior magical training: Ellie studies and packs her father's coastal chart; the map is the only paper in her satchel, with no book or other documents. The one luminous cord leaves Papa's ribs, disappears into solid plaster and crosses the courtyard towards the north road. The tower is two days on foot away; no silhouette or beacon visible, and closed bedroom shutters. Preserve the bottle, handwritten note, keys beside the pillow, and exactly one speech balloon. No narrator's box over the note.
 
 ### PANEL 1
 
@@ -420,7 +420,7 @@ ELLIE<br />(quietly, to herself)<br />He didn't catch a chill sleeping on wet pl
 
 INT. ELLIE'S BEDROOM - PRE-DAWN
 
-Ellie's open canvas satchel holds bread, a knife, wool stockings, a lantern and an ordinary book to read on the walk. Her yellow cloak lies across the bed. On the pillow, a note in her hand reads <i>Clara, I'm going to find out what's wrong with Papa. I'll take the north road to the lighthouse. Stay with him. Ellie.</i>
+Ellie's open canvas satchel holds bread, a knife, wool stockings, a lantern and the folded coastal chart she studied in panels 2–3. The map shows coastline, road and the lighthouse symbol, not geometric circles or magic marks; no book or other loose papers. Her yellow cloak lies across the bed. On the pillow, a note in her hand reads <i>Clara, I'm going to find out what's wrong with Papa. I'll take the north road to the lighthouse. Stay with him. Ellie.</i>
 
 Beside the note Ellie leaves the counting-house keys. No caption.
 
