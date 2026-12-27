@@ -426,6 +426,10 @@ Beside the note Ellie leaves the counting-house keys. No caption.
 
 ## PAGE 9
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Silent first day. Ellie wears her gold hooded cloak, brown travel satchel and boots; show unmistakable adult proportions. The single illness cord lies on the ground and leads her away from Corvara, never attached to her or her belongings. Show two genuinely distinct tracks at the fork, then the stream crossing with her satchel held above water, and lastly her overnight camp. Keep the lighthouse completely out of sight. No words or captions.
+
 ### PANEL 1
 
 EXT. CORVARA NORTH GATE - DAWN
@@ -459,6 +463,10 @@ EXT. CLIFF OVERHANG - NIGHT
 Ellie camps rough in a shallow rock overhang above the cliffs: a tiny fire, her satchel for a pillow, her gold cloak wrapped tight around her against the wind. The green illness cord runs on into the dark ahead of her. The walk takes two days.
 
 ## PAGE 10
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Silent except the three knocks. Second morning first reveal: small distant stone lighthouse on the point; later afternoon she reaches the iron gate. Ellie in gold travel cloak, dark wavy hair, satchel and boots. Winter roses pink, white and yellow, smaller grey-green threads in paving; keep the separate illness cord continuous. One heavy arched oak door, one iron knocker, same hinge/swing in both close panels. The stained prints are period boot soles, not modern tread; continue under the door into the hall.
 
 ### PANEL 1
 
@@ -495,6 +503,10 @@ EXT. LIGHTHOUSE DOOR - AFTERNOON
 The oak door stands open a few inches. The green illness cord and the stained boot prints continue across the threshold into the shadowed hall.
 
 ## PAGE 11
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Aden 32, broad-shouldered, dark tousled hair, a fully human expressive face with grey cliff-stone and olive-bark plates on jaw and forearms, not a beard or monster mask; sea-green cloak and brown clothes. Ellie adult 22, long dark waves, gold traveling cloak and satchel. Aden remains inside the same arched door, Ellie outside, the continuous cord and footprints underfoot, not emerging from either character. Show her resolve and his guilt before he closes his expression. Maintain one tail per speech; panel 3 is Ellie then Aden.
 
 ### PANEL 1
 
@@ -539,6 +551,10 @@ A flicker of guilt crosses Aden's face before he shuts it down hard.
 ADEN<br />Men die of sea-fever every winter. There is nothing for you here.
 
 ## PAGE 12
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Aden wears sea-green cloak, stone/bark jaw and forearms; Ellie is an adult in gold cloak and satchel. He stays inside the same oak door, she outside; one continuous cord unobstructed, not from her bag. Establish the approaching evening and clouding sky. Her two-day observation about the missing hut is the deduction, not a flashback. No cat cutaway between Aden's proverb and Ellie's retort; preserve her final look.
 
 ### PANEL 1
 
@@ -596,6 +612,10 @@ ELLIE<br />Satisfaction brought him back.
 
 ## PAGE 12A
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Continue the same door, weather, costumes and positions (Aden inside, Ellie outside). Aden's human face with grey stone/bark plates changes from amused to serious; his grip softens before his apology. Ellie wedges only the satchel, not the cord, into the gap. The silent locked-jaw pause precedes her final line; no narration or extra voice.
+
 ### PANEL 1
 
 EXT. LIGHTHOUSE DOOR - AFTERNOON
@@ -637,6 +657,10 @@ ELLIE<br />Are you really going to make me sleep in the garden?
 # ACT TWO
 
 ## PAGE 13
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie 22, gold cloak and brown satchel; Aden 32, sea-green cloak, human face, stone/bark jaw and forearms. He is inside his hall; she comes inside only when described. Let his eyes go to the dispatch before the questioning exchange. Keep panel 2's five balloons in order with one tail each. The cord lies along the floor, never crosses clothes in midair. Ansa is unseen; only the settling blanket, sliding slippers and faint dust shimmer indicate her. No visible female figure before 32.1.
 
 ### PANEL 1
 
@@ -688,6 +712,10 @@ A heavy wool blanket hangs in midair, settling around Ellie's wet shoulders. A p
 
 ## PAGE 14
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie adult, dark waves, gold dress; Aden's sea-green clothes and bark/stone remain. Continue the blanket and dry slippers without showing them simultaneously worn and still on the ground. Ansa is unseen (empty air and moving objects only). The guest-room door knock is Aden off-panel, not Ellie; draw a tail toward the door. Shared supper: keep the fish, self-pouring silver teapot and two distinct speaking positions. No additional captions.
+
 ### PANEL 1
 
 INT. LIGHTHOUSE ENTRY HALL - AFTERNOON
@@ -737,6 +765,10 @@ ADEN<br />And yet you found the one door on this coast he wanted you to miss.
 ELLIE<br />There's a light on top of it.
 
 ## PAGE 14A
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie in dry gold dress and borrowed slippers; Aden sea-green with stone/bark jaw and forearms. Same supper table, bread, fish and butter. Leave time for his nearly-smile, her request for curses books and his interrupted hand. Ansa unseen. Later Ellie steals upstairs with a shielded candle on a small saucer, not a lantern; no dialogue in the last two panels. The arched library door leads to the same room on 15.
 
 ### PANEL 1
 
