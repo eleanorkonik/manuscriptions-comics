@@ -228,7 +228,7 @@ CAPTION: Ellie liked Vedast. She thought rather less of his father's business se
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Tommaso (45, clean-shaven, emerald coat) is now wan, bruised, visibly dirty and exhausted, never triumphant; Ellie gold, Clara white, Bianca pink with adult ages and correct heights. Creak before reveal. Exactly three healing thorn scratches on the back of his right hand, including in the embrace. The single luminous yellow-green illness cord starts at his ribs, not his clothes, and leaves along the road; no actual lighthouse is visible. Only the coastal chart may show the cove/tower. Use the same two merchant partners as page 7.
+**Continuity and composition:** Tommaso (45, clean-shaven, emerald coat) is now wan, bruised, visibly dirty and exhausted, never triumphant; Ellie gold, Clara white, Bianca pink with adult ages and correct heights. Creak before reveal. Exactly three healing thorn scratches on the back of his right hand, including in the embrace. The single luminous yellow-green illness cord starts at his ribs, not his clothes, and leaves along the road; no actual lighthouse is visible. Only the coastal chart may show the cove/tower. Show the coastline opening onto navigable ocean waters, not an enclosed lake. Use the same two merchant partners as page 7.
 
 ### PANEL 1
 
@@ -270,7 +270,7 @@ TOMMASO<br />Not drowned. Just hungry. I was laid up for weeks in a shepherd's h
 
 INT. CORVARA COUNTING HOUSE - DAY
 
-The next morning. Through the counting-house doorway, Ellie watches Tommaso spread a coastal chart before two amazed MERCHANT PARTNERS. His finger rests on a narrow cove beneath the lighthouse headland, two days' walk north of Corvara by the winding cliff road. The chart shows the road following the bays and climbing inland around the steepest cliffs. The green illness cord runs from his ribs and out of the room toward the road north.
+The next morning. Through the counting-house doorway, Ellie watches Tommaso spread a coastal chart before two amazed MERCHANT PARTNERS. His finger rests on a narrow cove beneath the lighthouse headland, two days' walk north of Corvara by the winding cliff road. The chart is a close view of the coast, with the road following the bays and climbing inland around the steepest cliffs. The seawater extends off the edge of the chart toward the open ocean; show no enclosing shoreline that makes Corvara's sea into a landlocked lake. If a wider regional map is visible, a navigable strait leads out to the ocean and long-distance trade routes. The green illness cord runs from his ribs and out of the room toward the road north.
 
 TOMMASO<br />She's hard aground below the old lighthouse. Her keel's broken. The hold was dry when I left her. Send the underwriters' surveyor out with two lighters before the next dark moon tide. Have ox-teams waiting on our quay to haul the rest of the silk to the sheds.
 
@@ -406,7 +406,7 @@ Tommaso lies asleep in bed, jaw clenched in pain, sweat dampening his collar. A 
 
 INT. TOWNHOUSE KITCHEN - NIGHT
 
-The kitchen door is bolted. By a single candle, Ellie studies her father's coastal chart, unrolled and weighted with a salt cellar.
+The kitchen door is bolted. By a single candle, Ellie studies the same coastal chart her father used at the counting house, unrolled and weighted with a salt cellar. The coastal sea continues off the chart toward the open ocean; it is not a landlocked lake.
 
 ### PANEL 3
 
