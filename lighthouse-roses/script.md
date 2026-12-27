@@ -816,6 +816,10 @@ From the upper landing, faint amber light spills from beneath a heavy arched doo
 
 ## PAGE 15
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Silent night in the circular library. Ellie is 22, adult, in plain gold; she is a reader without magical training, so she copies vocabulary and definitions, not spell circles or a secret diagram. Keep the four named book titles legible and exact. Same small candle and saucer from 14A; by pre-dawn it is burned low. The door opens only a hand's breadth; Aden, human face and stone/bark plates under sea-green cloak, sees how hard she has worked, including her plain notes. No dialogue or narration.
+
 ### PANEL 1
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
@@ -834,7 +838,7 @@ Ellie moves along the shelves, trailing her fingers across cracked leather spine
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
 
-A thick primer on curses and counter-workings lies open on the reading desk beneath a tall window. Ellie has spread her own battered sheet of diagrams beside it. With a stub of charcoal she tries to complete the same unfinished circle she brought from home.
+A thick primer on curses and counter-workings lies open on the reading desk beneath a tall window. Ellie has opened a plain notebook beside it. With a stub of charcoal she copies unfamiliar vocabulary and definitions from the primer.
 
 ### PANEL 4
 
@@ -846,9 +850,13 @@ Hours later. Ellie's head rests on her folded arms beside three open volumes and
 
 INT. LIGHTHOUSE LIBRARY - PRE-DAWN
 
-The library door stands open a hand's breadth. From the dark stairwell Aden looks down at the sleeping young woman in yellow. Beside her elbow, the unfinished circle on her loose sheet is plainly visible in the candlelight.
+The library door stands open a hand's breadth. From the dark stairwell Aden looks down at the sleeping young woman in yellow. Beside her elbow, the page of cramped vocabulary notes is plainly visible in the candlelight.
 
 ## PAGE 16
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Aden 32 in sea-green, with human face and grey stone/bark jaw and forearms, cannot cross the iron gate/boundary stones. The uniformed courier in brown remains outside with his horse; no hand or boot crosses the wrong side. Finish the courier's line before Aden's answer. Toll is two denari per cask, separate from the existing duty by weight. Use the spring-tide language, not modern weekdays. Show the courier offering Ellie a ride before she declines. Ansa only moves the flatbread; no visible figure.
 
 ### PANEL 1
 
@@ -900,6 +908,10 @@ ADEN<br />(dry, guarded)<br />No. And I can't walk into Corvara to look at your 
 
 ## PAGE 17
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie adult in gold; Aden sea green with stone/bark jaw and forearms. The pair of clear primers and his handwritten reading list are a kindness after seeing her ordinary vocabulary notes. No unfinished magic circle, corrected diagram, or joke about the ends; she has not learned magic yet. Keep the two book titles exact. His fire joke lands before Ellie notices the larger saucer. One tail for each speaker, no extra text.
+
 ### PANEL 1
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
@@ -912,19 +924,19 @@ That night, Ellie slips back into the library. She stops short beside the readin
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
 
-On the desk, neatly squared beside a fresh tallow candle, sit two thinner, clearer volumes that were not there the night before: <i>First Principles of Craft</i> and <i>Foundations of Natural Magic</i>. A gold silk ribbon marks a chapter on grounding and circles.
+On the desk, neatly squared beside a fresh tallow candle, sit two thinner, clearer volumes that were not there the night before: <i>First Principles of Craft</i> and <i>Foundations of Natural Magic</i>. A gold silk ribbon marks the opening chapter.
 
 ### PANEL 3
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
 
-The marked page shows the circle Ellie has been trying to complete. In bold, slanted handwriting someone has drawn in the missing connection and explained why the two ends must meet there. Beside it, Ellie has written in charcoal, <i>And here I was trying to make the ends stay apart.</i> She smiles down at the page.
+The marked page has a short reading list in Aden's bold, slanted handwriting, guiding her from introductory definitions to the basic principles in the two volumes. She smiles down at the page. No spell diagram or completed working.
 
 ### PANEL 4
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
 
-Aden stands in the doorway. Ellie holds up the primer, open to his pencilled diagram.
+Aden stands in the doorway. Ellie holds up the primer, open to his reading list.
 
 ELLIE<br />Did you leave these for me?
 
@@ -939,6 +951,10 @@ Ellie lifts the candle by its holder. A clean saucer sits under it, much wider t
 ELLIE<br />You brought me a bigger saucer.
 
 ## PAGE 17A
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Ellie 22, gold dress, adult; Aden 32, sea green, stone/bark plates. The customs return and manifest are distinct papers, visible side by side before the discrepancy is explained. Ellie points at matching 100 figures, Aden answers 110 customs pounds; existing duty misses ten taxable pounds per hundred guild pounds. No personal spellwork. Set the four-day interval only after the bargain so the audit payoff follows cause. Give the final eleven-year reply only to Ellie.
 
 ### PANEL 1
 
@@ -998,6 +1014,14 @@ ELLIE<br />Papa started me at eleven. So about eleven years.
 
 ## PAGE 18
 
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Adult Ellie in gold and Aden in sea green, with his human face and stone/bark jaw/forearms. Preserve their table positions, two supper plates, fishbone, bottle and face-up dispatches across panels 1–4. Ellie actually sets the glass down before speaking; her anger is about her father's life. The flashback is a separate time and sheet: Ellie age four, Boots an elderly normal-sized scarred torbie, white muzzle, pink nose, four white paws, gold eyes. Show ripples, paw touching hand, then the warning with one tail to Boots below their faces. Do not turn him into a giant cat or give the warning to Ellie.
+
+**Production layout:** Two portrait sheets: panels 1–4 (present-day supper), then panel 5 (flashback). Preserve the script heading and panel identifiers.
+
+### SHEET 18.1–4
+
 ### PANEL 1
 
 INT. LIGHTHOUSE STUDY - EVENING
@@ -1040,6 +1064,12 @@ ELLIE<br />I thought the temple took every child with a gift. Who taught you?
 
 ADEN<br />(frostily)<br />My father thought it best to ensure the temple never learned of me.
 
+### SHEET 18.5
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+A full-page flashback, not a continuation of the supper. Ellie aged four, long dark hair, gold dress. Boots is an elderly normal-sized scarred grey-brown torbie with orange patches, white muzzle, pink nose, gold eyes and four white paws; preserve the physical sequence, the ripple then his paw, then his warning at the bottom with one tail to him.
+
 ### PANEL 5
 
 INT. SMALL MERCHANT STUDY - DAY (FLASHBACK)
@@ -1051,6 +1081,14 @@ Place the balloon below their faces, after the reader sees the white paw stop th
 BOOTS<br />Never let anyone know you can feel it until you have left your father's home for good. Once you admit to magic, you will never see your father again.
 
 ## PAGE 19
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Adult Ellie in gold and Aden in sea green, human face and stone/bark. Keep the supper conversation and relationship arc; no extra explanation. Then four days later, use the outdoor iron gallery and clear cold sea wind. This high viewpoint can see Corvara far away across the bay: it is still a two-day walk, not within sight from the townhouse. Aden points with one hand while the other meets Ellie's; keep their joined hands on the rail and his stone plating through the next page. The hand clasp follows her inference about the curse. Exact script text.
+
+**Production layout:** Two portrait sheets: panels 1–2 (supper conversation), then panels 3–5 (gallery four days later). Preserve the panel identifiers.
+
+### SHEET 19.1–2
 
 ### PANEL 1
 
@@ -1075,6 +1113,12 @@ Over Ellie's shoulder, Aden's face is warm in the lamplight. The stone and bark 
 ELLIE<br />You don't think it breeds true every time, though. Even with two talented parents.
 
 ADEN<br />No. A man can have three daughters and only one with the gift. Then it turns up in a grandchild whose mother never showed a trace of it. I think it runs in families. Most of my fellow mages disagree.
+
+### SHEET 19.3–5
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the bay on a cold clear day, Corvara distant across the water. Reserve room for the three ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
 
 ### PANEL 3
 
@@ -1109,6 +1153,10 @@ Close on Aden's upturned hand holding Ellie's against the iron rail. His thumb r
 ADEN<br />Yes.
 
 ## PAGE 19A
+
+**Art direction:** Portrait 3:4 comic sheet. Match the attached style and character references: fine ink, muted gouache, period Mediterranean detail, naturally expressive faces and adult proportions except where age is specified. Tile panels with slim white gutters. Letter only the scripted dialogue, captions and effects, verbatim, in narrow black uppercase; one distinct balloon tail reaches each speaking head. Read left-to-right, top-to-bottom; keep captions after the action they describe. No modern dates or weekdays, even in background writing; do not print scene headings, speaker names or instructions.
+
+**Continuity and composition:** Continue the gallery: Aden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for Aden's one complete answer, including the script's exact wording. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption, no journal reveal yet.
 
 ### PANEL 1
 
