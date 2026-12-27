@@ -22,6 +22,14 @@ Historical comparison: [Luisa Piccinno and Antonio Iodice, General Average and M
 
 Keep the emergency surcharge per cask separate from regular duty by weight. At 110 customs pounds per 100 guild pounds, the clerk misses ten taxable pounds per hundred guild pounds. The firm retains the warehouse if a qualified patron posts security. A trustee earning a percentage of the sale price can afford to wait for a better price while Clara cannot. Land stands behind Aden's bond, leaving his promised rental income distinct from the silk and the customs receipts.
 
+## Calendar and Longest Night
+
+Date events by feast days, phases of the moon, local tides and the sun’s course. At the winter solstice the temple declares how many days the Longest Night festival will last that year to bring the calendar back into step with the sun. Never assume a fixed festival length or a modern leap cycle.
+
+Use the same reckoning in speech, captions, letters, ledger headings, contracts and background art. No modern weekday or month names, numeric civil dates or disguised equivalents. Let a tide set a payment deadline or a moon bring people together for a dance. Introduce the custom when it matters to someone.
+
+Elapsed days and nights still count. Keep the running totals below for production. If a debt or journey spans Longest Night, count every festival day and check the temple’s declaration before fixing a deadline.
+
 ## Time and faces
 
 - Use the script's next morning on 4. The older one-week outline conflicts with the current contract scene. The report is six weeks from departure. Homecoming is four weeks after the report. Dinner is three weeks later. Partners arrive two days later.
