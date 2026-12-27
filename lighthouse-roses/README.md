@@ -12,7 +12,7 @@ Eleanor approved the 52 interior sheets in [PR #51](https://github.com/eleanorko
 
 ## Behind the story
 
-[Companion essay plan](companion-plan.md) tracks page-linked historical, scientific and personal background articles separately from the illustrator script. Drafts are 500–1,500 words, keyed by stable script sheet ID. [Issue #30](https://github.com/eleanorkonik/manuscriptions-comics/issues/30) covers the reader integration; initial article tasks are #31–35. Do not publish a personal anecdote or unreviewed draft.
+[Companion essay plan](companion-plan.md) tracks page-linked historical, scientific and personal background articles separately from the illustrator script. Drafts are 500–1,500 words, keyed by stable script sheet ID. [Issue #30](https://github.com/eleanorkonik/manuscriptions-comics/issues/30) covers the reader integration; initial article tasks are #31–35. Do not publish a personal anecdote or unreviewed draft. Approved essays appear as a desktop 2:1 text column, a mobile collapsed teaser bar, and an RSS item with the comic page above the essay.
 
 ## Which page?
 
@@ -37,8 +37,9 @@ Copy only inspected pages to assets. Edit reading-order.tsv in reading order, th
 ```sh
 python3 reader.py --write
 python3 reader.py
+python3 reader.py --include-drafts --preview-dir /tmp/lighthouse-preview
 ```
 
-The script writes static HTML. It builds the jump links and page sections together, reads dimensions, detects duplicate and missing files, and changes the image URL when its bytes change. The zoom viewer uses the same image list. No runtime build or Python on the web server is needed.
+The script writes static HTML and `feed.xml`. It builds the jump links and page sections together, reads dimensions, detects duplicate and missing files, and changes the image URL when its bytes change. Companion essays in `background/<sheet-id>.md` are included only when `status` is `approved` or `published`. `--include-drafts` writes a local preview and must not be used to update the live `index.html` or RSS feed. The zoom viewer uses the same image list. No runtime build or Python on the web server is needed.
 
 Review the diff. Commit the assets, order and index together. Check the Pages deployment and open the public reader. Verify actual image loads, previous/next, last-page zoom, close and return position. Update issue 1 with the live range, commit and any remaining issues. A successful build alone does not verify a page.

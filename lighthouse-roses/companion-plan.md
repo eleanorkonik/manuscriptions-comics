@@ -4,9 +4,29 @@
 
 ## Reader experience
 
-Keep the comic the star. On desktop, place a small “Behind the story” card alongside each sheet with a title, ~35–70-word teaser, reading time and an accessible “Read more” link. On narrow screens, put the card immediately under the page; default to collapsed. Open the full essay in a separate anchored article view or expandable section, not a permanent 1,500-word sidebar. Preserve next/previous, zoom, scroll position and keyboard/touch accessibility. Links to essays should be independently shareable. Do not print essay text in the art or illustrator script.
+Keep the comic the star. The same approved essay appears on three surfaces, generated from `background/<sheet-id>.md`. Do not print essay text in the art or illustrator script.
 
-Use stable script sheet IDs (including letter-suffixed inserts and split ranges) rather than mutable reader ordinal or filename as the article key. Reading-order.tsv is the source of reader position. For example, sheet `4.1-3` is different from `4.4-5`. If no essay is approved, omit the card rather than displaying filler. Separate essay Markdown from script.md so it can be edited without changing art instructions. Each essay should have a title, one-sentence/short teaser, word count, author/reviewer, related sheet ID, status (idea / research / draft / reviewed / approved / published), and a short linked bibliography. Proposed technical convention: `background/<sheet-id>.md` with metadata, generated into the static reader; implement only after first sample essay and accessibility check.
+**RSS.** Each feed item is laid out for RSS readers: the full comic page image at the top, then the companion essay HTML underneath, including Further reading and Sources. The item thumbnail / featured image is a single panel when one exists (`featured_image` in the essay front matter, or `assets/featured/<sheet-id>.webp`). If no panel crop is available, the full page image is the fallback. The feed lists only pages whose companion is approved or published.
+
+**Mobile.** Show just the comic by default. Directly under the page, a collapsed disclosure bar holds a one-line teaser, truncated with an ellipsis. The teaser comes from the essay’s `teaser` front matter, or from the title / opening line if `teaser` is missing. Tapping the bar expands the full companion essay; tapping again collapses it. Zoom, reading position, next/previous, and last-page return stay intact.
+
+**Desktop.** When the current sheet has an approved companion, use a 2:1 split: comic on the left (~2 parts width), companion essay text on the right (~1 part width). The essay column uses readable type and can scroll without breaking comic zoom or page navigation. Pages without an approved essay keep the ordinary single-column comic layout, with no empty sidebar.
+
+Use stable script sheet IDs (including letter-suffixed inserts and split ranges) rather than mutable reader ordinal or filename as the article key. Reading-order.tsv is the source of reader position. For example, sheet `4.1-3` is different from `4.4-5`. If no essay is approved, omit the companion chrome rather than displaying filler. Separate essay Markdown from script.md so it can be edited without changing art instructions. Each essay should have a title, one-sentence/short teaser, word count, author/reviewer, related sheet ID, status (idea / research / draft / reviewed / approved / published), optional `featured_image`, and a short linked bibliography.
+
+Only `status: approved` or `status: published` essays appear in the committed reader and RSS feed. Never publish `status: draft`, or any file whose audience says Eleanor review only / do not publish. Preview drafts locally with `python3 reader.py --include-drafts --preview-dir /tmp/lighthouse-preview`; that flag must not write `index.html` or `feed.xml`.
+
+Links to essays should be independently shareable (`#behind-<sheet-id>`). Preserve next/previous, zoom, scroll position and keyboard/touch accessibility.
+
+## Featured image convention
+
+RSS readers pick a thumbnail from `<media:thumbnail>`, `<media:content>`, and `<enclosure>`. Prefer a single-panel crop:
+
+1. `featured_image` in the essay front matter, as a path under `assets/` (for example `featured/2.webp`).
+2. Otherwise `assets/featured/<sheet-id>.webp` when that file exists.
+3. Otherwise the full comic page image for that sheet.
+
+Do not invent panel crops in the reader. Add a featured file only after the crop is chosen and checked.
 
 ## Initial queue
 
@@ -27,4 +47,4 @@ Use stable script sheet IDs (including letter-suffixed inserts and split ranges)
 1. Extend the queue in bounded batches as the script/art advances. Every published sheet, including inserts, gets its own stable topic; avoid duplicate subjects and save later reveals for later pages.
 2. Draft in Markdown, with sources and claims verified (primary records and scholarship for history; medical authority and research for physiology). Use illustrations only with clear rights. Review for actual history vs fictional worldbuilding, spoilers, exact personal facts, and the author's style. No filler or invented personal anecdotes.
 3. Get author approval before publication of personal or drafted reflective material. Keep private source notes outside the public repository.
-4. Add only approved articles to the reader; test a phone and desktop, direct links, expanded/collapsed state, navigation, zoom and scroll return. Verify deployed HTML and the actual article.
+4. Add only approved articles to the reader; test a phone and desktop, direct links, expanded/collapsed state, the mobile teaser bar, navigation, zoom and scroll return. Verify deployed HTML, the RSS item, and the actual article.
