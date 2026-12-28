@@ -452,6 +452,8 @@ EXT. CORVARA NORTH GATE - DAWN
 
 COLOR: Ellie gold; others in muted work clothes.
 
+Just inside the north gate, Ellie passes the Warden's empty town house. In the near foreground, a bronze dolphin knocker on a faded green door above a single worn stone step. The upper shutters are fastened tight. All around it the market is opening. Fit this into the gate view without obscuring Ellie, the cord or the arch. No sign, caption or pause to explain the house.
+
 Ellie slips out through the market gate alongside early mule-drivers heading toward the alum hills, yellow hood pulled up, boots already dusty. The green illness cord runs along the road ahead of her — it shows in every panel of this page, stretching ahead of her the whole way; she is following it to the lighthouse. The cord lies on the ground along the path her father took from the lighthouse; it never comes from Ellie, her cloak, or her satchel.
 
 ### PANEL 2
@@ -2818,7 +2820,11 @@ CLARA<br />Good. Slip this in with your reply, would you?
 
 ### PANEL 5
 
-INT. WARDEN'S OFFICE - NIGHT
+EXT. WARDEN'S HOUSE, CORVARA NORTH GATE - NIGHT
+
+CAPTION: THE WARDEN'S HOUSE, BY THE NORTH GATE.
+
+Same approach as on page 9. The bronze dolphin knocker on the green door is freshly polished. The market arch is just beyond. The shutters now stand wide. Frame Aden through the lit ground-floor study window, down to his feet under the desk.
 
 Aden has unfolded the invitation. Beside him a tedious spread of accounts. Under the desk his feet are already trying out the steps.
 
@@ -3254,13 +3260,13 @@ ELLIE<br />Yes. Where shall we live?
 
 INT. CORVARA TOWNHOUSE - SUPPER
 
-He traces two points on her open palm with a scarred fingertip.
+He takes her hand, his scarred fingers curled round hers.
 
-ADEN<br />Here, when the fleet comes in. The port will need us both.
+ADEN<br />At my house by the north gate.
 
-ELLIE<br />And at the lighthouse when it's time to prune the roses.
+ELLIE<br />The one with the dolphin on the door? I used to wonder why nobody ever opened the shutters.
 
-ADEN<br />Both, then.
+ADEN<br />I opened every one of them the evening I came home.
 
 ### PANEL 6
 
@@ -3603,7 +3609,7 @@ ADEN<br />He made me promise to look after all three of you. He was smiling when
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** No characters appear, including the recalled grave visit. One year later. Warm inhabited lighthouse with repaired iron gate and kitchen smoke, not the cold ruined look. The three mature flowering grafts stand where the winter working took place outside the boundary, pink-white-yellow in order. Aden and Ellie's remembered words are caption boxes, not speech tails. Library's port ledgers, road plan, signed estimates, botanical journals, two familiar marginal hands and Tommaso's battered tin whistle show ongoing stewardship. The scene is distant from Corvara, not a visible tower from town.
+**Continuity and composition:** No characters appear, including the recalled grave visit. One year later. The first two panels revisit the working lighthouse and its roses, two days on foot from Corvara. The third cuts home to the Warden's house in town. The three mature flowering grafts stand where the winter working took place outside the boundary, pink-white-yellow in order. Aden and Ellie's remembered words are caption boxes, not speech tails. Library's port ledgers, road plan, signed estimates, botanical journals, two familiar marginal hands and Tommaso's battered tin whistle show ongoing stewardship. Keep the headland and the town in separate views. No sightline between them.
 
 ### PANEL 1
 
@@ -3629,29 +3635,31 @@ ELLIE (CAPTION)<br />I know.
 
 ### PANEL 3
 
-INT. LIGHTHOUSE LIBRARY - LATE AFTERNOON
+INT. WARDEN'S HOUSE, CORVARA - LATE AFTERNOON
 
-In the sunlit circular library, port ledgers stand beside botanical journals and well-used books of magic. On the desk lie the Warden's signed dredging estimates and a plan for repairing the road from the alum pits. Tommaso's worn tin whistle hangs from a hook beside the desk. An open primer bears two familiar hands in its margins, Aden's slanted ink and Ellie's charcoal.
+CAPTION: BACK HOME BY THE NORTH GATE.
+
+Keep the sunlit desk and its contents. Beyond the open green shutters, a sliver of the market arch. In the Warden's study, port ledgers stand beside botanical journals and well-used books of magic. On the desk lie the Warden's signed dredging estimates and a plan for repairing the road from the alum pits. Tommaso's worn tin whistle hangs from a hook beside the desk. An open primer bears two familiar hands in its margins, Aden's slanted ink and Ellie's charcoal.
 
 ## PAGE 43
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** The summer after Bianca's wedding: Ellie about 23, gold shawl, dark long waves. Aden about 33 in sea-green shirtsleeves, clean-shaven, human and still scarred on face/hands. Newborn in yellow wool, sleeping, then lowered into carved cradle. Keep warm hearth, table, cradle and lantern beam spatially consistent. Keep the poses. They are trying to remember the small ordinary things about their child. Show the carved rattle resting on the blanket clear of baby's hands, then it rises with no hand, cradle gently rocking. Ansa is invisible; shimmer only. Ansa still serves Aden. This is familiar household help. The change of charge takes place only at the temple on 43A. No final caption here.
+**Continuity and composition:** The summer after Bianca's wedding: Ellie about 23, gold shawl, dark long waves. Aden about 33 in sea-green shirtsleeves, clean-shaven, human and still scarred on face/hands. Newborn in yellow wool, sleeping, then lowered into carved cradle. At the Warden's house by Corvara's north gate, keep the warm hearth, table and cradle. Limit background changes to the window. No beacon or open sea. Keep the poses. They are trying to remember the small ordinary things about their child. Show the carved rattle resting on the blanket clear of baby's hands, then it rises with no hand, cradle gently rocking. Ansa is invisible; shimmer only. Ansa still serves Aden. This is familiar household help. The change of charge takes place only at the temple on 43A. No final caption here.
 
 ### PANEL 1
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid color.
 
 CAPTION: THAT SUMMER.
 
-Warm hearthlight fills the stone kitchen. Aden sits at the scrubbed oak table in his dark sea-green shirtsleeves, drafting a letter to Corvara. Ellie sits beside the fire in a yellow shawl, holding their sleeping newborn baby wrapped in a soft yellow wool blanket. Ellie is about 23 and Aden about 33. Keep his scars visible. Through the window, the beam of the lantern sweeps across the dark sea.
+Warm hearthlight fills the stone kitchen. Aden sits at the scrubbed oak table in his dark sea-green shirtsleeves, answering a letter from the pilots. Ellie sits beside the fire in a yellow shawl, holding their sleeping newborn baby wrapped in a soft yellow wool blanket. Ellie is about 23 and Aden about 33. Keep his scars visible. Through the open green shutters, a lantern shines beneath the market arch.
 
 ### PANEL 2
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 Aden bends over the carved wooden cradle beside Ellie's chair, carefully lowering the sleeping baby into it.
 
@@ -3661,7 +3669,7 @@ ELLIE<br />You said six apiece.
 
 ### PANEL 3
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 Aden kisses the top of Ellie's head. She leans against him, smiling down at the cradle.
 
@@ -3673,13 +3681,13 @@ ELLIE<br />I wish I'd asked him for the rest.
 
 ### PANEL 4
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 Close on the wooden cradle beside the warm hearth. The baby stirs slightly in the yellow blanket. A carved rattle lies on the coverlet, clear of the baby's hands.
 
 ### PANEL 5
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 A small carved wooden rattle hovers above the cradle rail in a quiet shimmer of firelit dust. The cradle rocks gently by itself. Ansa helps Aden settle the baby as she has so often helped him at home. Aden's bond with Ansa remains intact.
 
@@ -3787,30 +3795,30 @@ CAPTION: She would stay with this child from cradle to grave. When her service w
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. Back at the lighthouse after the return journey. The baby and Ansa remain at the temple. Silent page. No captions, words, sound effects or end lettering. Hide the new cat entirely until the last panel. No glimpse, silhouette, paw or reflection earlier. Final panel takes the lower half of the sheet.
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. Home at the Warden's house by Corvara's north gate after walking back from the temple. The street door opens into a short passage visible from the kitchen. Use the same green door, bronze dolphin knocker and worn stone step as 9.1 and 41A.5. No travel bags. The baby and Ansa remain at the temple. Silent page. No captions, words, sound effects or end lettering. Hide the new cat entirely until the last panel. No glimpse, silhouette, paw or reflection earlier. Final panel takes the lower half of the sheet.
 
 ### PANEL 1
 
-INT. LIGHTHOUSE KITCHEN - NIGHT
+EXT. WARDEN'S HOUSE, CORVARA - NIGHT
 
-The kitchen door stands open. Aden carries in their travel bags. Ellie has stopped just inside. The wooden cradle stands empty beside the cold hearth.
+From the street, repeat the angle of 9.1. The shutters stand open. A bronze dolphin gleams on the green door as Aden holds it for Ellie. They go inside empty-handed.
 
 ### PANEL 2
 
-INT. LIGHTHOUSE KITCHEN - NIGHT
+INT. WARDEN'S HOUSE, CORVARA - NIGHT
 
-Later. A small fire burns. Ellie sits in her usual chair. Aden draws his up beside hers. Neither has taken off a cloak.
+Beyond the short passage a small fire burns beside the empty wooden cradle. Ellie sits in her usual chair. Aden draws his up beside hers. Neither has taken off a cloak.
 
 ### PANEL 3
 
-INT. LIGHTHOUSE KITCHEN - NIGHT
+INT. WARDEN'S HOUSE, CORVARA - NIGHT
 
 Their hands find each other on the arm of her chair. Both turn toward the open door.
 
 ### PANEL 4
 
-INT. LIGHTHOUSE KITCHEN - NIGHT
+INT. WARDEN'S HOUSE, CORVARA - NIGHT
 
-From inside the kitchen, looking out. A young, long-legged ginger cat sits on the stone doorstep just outside the open door. The light from the hearth catches its white blaze and four ginger paws. It looks straight at them. Keep the cradle out of this panel. No glow. No one speaks. End here.
+From the passage, looking out toward the market arch. A young, long-legged ginger cat sits on the worn stone step just outside the open green door. The green door opens inward, its bronze dolphin knocker visible on the outer face. The light from the hearth catches its white blaze and four ginger paws. It looks straight at them. Keep the cradle out of this panel. No glow. No one speaks. End here.
 
 END.
