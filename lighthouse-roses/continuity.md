@@ -2,6 +2,10 @@
 
 This is a supporting continuity check; [the canonical script](script.md) contains the illustrator-ready direction and exact lettering for each page and split sheet. Do not maintain a separate prompt collection. The dinner and ledger revision implements [issue 7](https://github.com/financeprofessormckee/lxr-token-coop/issues/7#issuecomment-8110829493).
 
+## Temple titles
+
+The Antistes of Corvara heads the local temple. The clerk calls him the Antistes. The wider temple hierarchy is based elsewhere. Aden’s father was a temple prelate. Preserve the plural prelates in the account of the letter commending Aden’s retirement.
+
 ## Keep the mystery fair
 
 - **Navigation and remoteness:** Corvara is not visible from the lighthouse (including the highest gallery); no villas, settled coast, city skyline or harbor across the water. The headland overlooks desolate shoals and open sea. A navigable channel is an offshore deep-water passage between natural shoals, not a walled canal. Normal merchant vessels stand well offshore in the navigable channel around the lighthouse headland. Show shoals, submerged rocks and breakers near the cliffs rather than ships dangerously close to shore. Harbor loading and Tommaso's damaged ship deliberately steered into a cove are distinct scenes, not exceptions permitting ordinary traffic beside the cliffs. Corvara's sea connects to the open ocean, never a sealed lake.
