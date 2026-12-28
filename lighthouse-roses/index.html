@@ -299,6 +299,7 @@
         .issue-heading, .page { scroll-margin-top: 3.5rem; }
       }
     </style>
+    <link rel="stylesheet" href="pages-drafts/ink-and-gold/site-switch.css?v=f7d835c845a7" />
   </head>
   <body id="top">
 
@@ -758,7 +759,7 @@
           dragStart = null; pinchStart = null; tapStart = null; moved = false;
           lastTapTime = 0;
           imgEl.style.transform = "";
-          var nextSrc = sourceImg.currentSrc || sourceImg.src || sourceImg.getAttribute("src") || "";
+          var nextSrc = sourceImg.src || sourceImg.currentSrc || sourceImg.getAttribute("src") || "";
           if (imgEl.getAttribute("src") !== nextSrc) imgEl.src = nextSrc;
           updateNav();
           if (imgEl.complete && imgEl.naturalWidth) {
@@ -989,5 +990,6 @@
         });
       })();
     </script>
+    <script src="pages-drafts/ink-and-gold/site-switch.js?v=0b22eb79a524"></script>
   </body>
 </html>
