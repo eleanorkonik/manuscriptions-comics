@@ -1354,7 +1354,7 @@ She leans forward. He turns his stone-plated wrist up in the lamplight. Anyone c
 
 ELLIE<br />Didn't you tell them you couldn't leave?
 
-ADEN<br />Temple mages can certainly see the curse as well as you can, Ellie.
+ADEN<br />Anyone can see the stone, Ellie. Temple mages can see the binding too.
 
 ELLIE<br />And they didn't try to help?
 
@@ -3484,43 +3484,103 @@ ELLIE<br />Come away, Aden.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ansa is invisible. She writes with floating chalk on a slate as on 32. Letter her words on the slate only, no speech balloon. Brass candlestick with broad tray. The candle burns low over supper for two, untouched. No child present. Only Ellie and Aden speak.
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Same late-winter evening in the Corvara townhouse supper room. Brass candlestick on broad tray, untouched supper. No children present. Vary angles and expressions; neither character is giving the other an ultimatum.
 
 ### PANEL 1
 
 INT. CORVARA TOWNHOUSE - NIGHT
 
-Ellie has been turning the same spoon over and over in her fingers.
+Ellie turns a spoon over in her fingers.
 
 ELLIE<br />He thinks we'll never have to give up a single child.
 
 ADEN<br />I wish I believed him.
 
-ELLIE<br />We could leave Corvara.
-
-ADEN<br />Where would we go?
-
-ELLIE<br />I've been trying to think of a port where there isn't a temple.
-
 ### PANEL 2
 
 INT. CORVARA TOWNHOUSE - NIGHT
 
-He puts his hand over hers to still the spoon.
+She puts the spoon down.
 
-ADEN<br />I'll go if you find one.
+ELLIE<br />What if we never married?
+
+ADEN<br />Our children would still have to go to the temple if they could see spirits. Only they'd be bastards.
 
 ### PANEL 3
 
 INT. CORVARA TOWNHOUSE - NIGHT
 
-Across the room the long candle has burned down to a stub. Ellie leans against him on the settle.
+He looks at his hands.
 
-ELLIE<br />Papa used to come in and kiss us good night, even when he got home so late we were all asleep.
+ADEN<br />I used to hear how respectable women spoke of my mother. She could dress as finely as any of them, but she earned her living as a courtesan.
+
+ELLIE<br />You and I have enough money.
+
+### PANEL 4
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Aden looks up at Ellie, plainly hurt by the memory rather than angry with her.
+
+ADEN<br />My father could give me books and teach me. He couldn't give her the respect due a wife.
+
+ADEN<br />I don't want our children to have to explain why their parents never married.
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Ellie threads her fingers through his.
+
+ELLIE<br />Nor do I. I want to be your wife.
+
+ELLIE<br />But we could marry somewhere else.
+
+## PAGE 41J3A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Same late-winter evening in the Corvara townhouse supper room. Brass candlestick on broad tray, untouched supper. No children present. Vary angles and expressions; neither character is giving the other an ultimatum. Later in the same conversation, the candle burns down to a stub. Ansa is invisible; only the single slate sentence in the last panel is hers.
+
+### PANEL 1
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Ellie draws the coastal chart toward them from the sideboard. It shows open sea and the coast, not a map that names every foreign destination.
+
+ELLIE<br />Papa had friends in half the ports on the sea. Clara and Bianca have their dowries. We can afford to go.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Aden considers the chart.
+
+ADEN<br />I'd have to resign my commission. We'd arrange another guarantor for the warehouse before we left.
+
+ELLIE<br />Would you want to?
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+He folds the chart, not shutting down the discussion.
+
+ADEN<br />No. I've only just got the north quay clear. The pilots still need me.
+
+ADEN<br />But I'd sooner go than lose our children.
+
+### PANEL 4
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Across the room the candle has burned to a stub. Ellie leans against him on the settle.
+
+ELLIE<br />I'd miss my sisters. Papa used to come in and kiss us good night, even when he got home so late we were all asleep.
 
 ADEN<br />How did you know?
 
-### PANEL 4
+### PANEL 5
 
 INT. CORVARA TOWNHOUSE - NIGHT
 
@@ -3528,7 +3588,7 @@ She wipes her cheek with her sleeve.
 
 ELLIE<br />I used to lie awake for him.
 
-### PANEL 5
+### PANEL 6
 
 INT. CORVARA TOWNHOUSE - NIGHT
 
@@ -3596,55 +3656,171 @@ ELLIE<br />She can only go with one of them.
 
 ADEN<br />I know.
 
-ELLIE<br />If they'll let her stay with that child for life, I'll agree.
+ELLIE<br />My grandmother's in the convent near town. Do you suppose they'd let her raise a child for the temple?
 
-ADEN<br />So will I.
+ADEN<br />Would she want to?
+
+ELLIE<br />Let me ask her.
+
+## PAGE 41J4A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ellie’s maternal grandmother, widowed before the story and retired to a convent near Corvara; the baby later will be her great-grandchild. Older woman with grey hair under a plain undyed veil, kind lined face and active hands; no magical ability implied. This first appearance establishes her visual reference for 43A–B. Plain convent visitor's room, not the lighthouse. A later day before the first spring feast. Ellie goes herself. Keep Grandma's veil, face and clothes consistent; her superior's permission is conditional, not the Antistes's consent.
+
+### PANEL 1
+
+INT. CONVENT VISITOR'S ROOM - DAY
+
+Ellie sits across a modest wooden table from her grandmother. Grandma holds Ellie's hand.
+
+GRANDMOTHER<br />So you're to marry the Warden. Your mother would have liked to see that.
+
+### PANEL 2
+
+INT. CONVENT VISITOR'S ROOM - DAY
+
+Ellie looks down at Grandma's hand.
+
+ELLIE<br />The temple means to take any of our children who can see spirits.
+
+ELLIE<br />Would you raise them, if they would let you?
+
+### PANEL 3
+
+INT. CONVENT VISITOR'S ROOM - DAY
+
+Grandma studies her. They sit in silence for a moment.
+
+GRANDMOTHER<br />If they'll let me, yes. But I'd need help with a newborn.
+
+ELLIE<br />We can pay for a wet nurse.
+
+### PANEL 4
+
+INT. CONVENT VISITOR'S ROOM - DAY
+
+Grandma takes both of Ellie's hands.
+
+GRANDMOTHER<br />I'll speak to our superior. There is room for a nursery here, if she and the Antistes agree.
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - EVENING
+
+Ellie shows Aden a folded letter bearing the convent superior's seal. The writing remains too small to read.
+
+ELLIE<br />She's willing. The superior says yes, if the temple consents.
+
+ADEN<br />And if it doesn't?
+
+ELLIE<br />Then we'll write to Papa's friends abroad.
 
 ## PAGE 41J5
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. A later morning. The Antistes is an older man with iron-grey curls, plain russet robes and a bronze seal. A marriage register and a separate agreement. Ansa is still bound to Aden. No transfer or loss of magic before the birth.
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. The Antistes is an older man with iron-grey curls, plain russet robes and bronze seal. A later morning. Two unsigned documents: a proposed agreement and the marriage register. The letter from the convent superior is on the table. No birth, spirit release or magic transfer.
 
 ### PANEL 1
 
 INT. CORVARA TEMPLE - MORNING
 
-The Antistes reads the proposed terms twice.
+Ellie lays the convent superior's letter beside the Antistes's register.
 
-ANTISTES<br />If a child of yours comes here, you mean to send a spirit into my nursery?
+ELLIE<br />My grandmother will care for a child in her convent. The superior has agreed, if you will approve it.
 
-ELLIE<br />She means to go. We want your word that she can stay.
+ANTISTES<br />And who will teach the child?
 
 ### PANEL 2
 
 INT. CORVARA TEMPLE - MORNING
 
-The Antistes looks from one to the other.
+Aden sits beside Ellie. His open hands rest on the table.
 
-ANTISTES<br />And if none of your children show a connection? Do you mean to keep Ansa forever?
+ADEN<br />Your teachers, when the child's old enough. We'll pay for the care.
 
-ADEN<br />No. I'll release her as soon as she takes another child into her care. I can't do it sooner.
+ELLIE<br />We want to be able to visit.
 
 ### PANEL 3
 
 INT. CORVARA TEMPLE - MORNING
 
-Ellie holds the unsigned agreement down with two fingers.
+The Antistes reads the letter. He looks from one to the other.
 
-ELLIE<br />Ansa goes with the first child you take from us. Wherever you send that child. Write it down.
+ANTISTES<br />You'd leave Corvara rather than bring a child here?
 
-ANTISTES<br />For how long?
-
-ELLIE<br />For life.
+ADEN<br />If we can't agree, yes.
 
 ### PANEL 4
 
 INT. CORVARA TEMPLE - MORNING
 
-The Antistes adds a line and turns the parchment toward them.
+The Antistes draws the agreement closer and writes. Give Ellie room to read it.
 
-ANTISTES<br />If any of your children show a connection, you will bring them here yourselves. I'll witness the transfer when the time comes.
+ANTISTES<br />Very well. Your grandmother may care for them at the convent as long as she's able. They'll be under the temple's charge.
+
+ELLIE<br />And the visits?
+
+ANTISTES<br />You may visit your children, even if they have to move elsewhere.
+
+### PANEL 5
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie studies the written terms, then looks up.
+
+ELLIE<br />And Ansa goes with the first child you take from us. Wherever that child goes.
+
+ANTISTES<br />For how long?
+
+ELLIE<br />For life.
+
+## PAGE 41J5A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Same temple interview, same Antistes, convent letter and agreement. The register is separate. Ansa remains bound to Aden. Only the agreement is signed and sealed; marriage is at the first feast of spring on 41K.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes holds his pen over the page.
+
+ANTISTES<br />And if none of your children show a connection? Do you mean to keep Ansa forever?
+
+ADEN<br />No. I'll release her as soon as she takes another child into her care. I can't do it sooner.
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes adds the final line and turns the parchment toward them.
+
+ANTISTES<br />If any of your children show a connection, you will bring them to the convent yourselves. I'll witness the transfer when the time comes.
+
+### PANEL 3
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie reads the entire agreement. Aden waits. Before they sign, she looks up at the Antistes.
+
+ELLIE<br />And the vows they'll be expected to take when they're grown?
+
+ANTISTES<br />I have no authority to change that rule.
+
+### PANEL 4
+
+INT. CORVARA TEMPLE - MORNING
+
+Aden takes Ellie's hand. He is ready to leave if she chooses.
+
+ADEN<br />Are you sure?
+
+ELLIE<br />I want them to know their family. And to learn what they can do, not be frightened into hiding as I was.
+
+ELLIE<br />I'd rather try to make a life for them here.
 
 ### PANEL 5
 
@@ -3843,35 +4019,35 @@ Ansa eases her finger free. The baby's eyes follow it away. Ellie kisses the lit
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. Aden remains bound to Ansa until she has taken the child into her care. Keep the rattle clear of the infant. Show the new charge before the release.
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. Ellie's maternal grandmother (the baby's great-grandmother), same face and plain undyed veil as 41J4A, is the child's primary caregiver. A wet nurse in plain linen assists; she does not replace Grandma. The signed agreement permits parental visits and temple oversight. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. Aden remains bound to Ansa until she has taken the child into her care. Keep the rattle clear of the infant. Show the new charge before the release.
 
 ### PANEL 1
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
-CAPTION: WHEN THEY BROUGHT THE BABY TO THE TEMPLE.
+CAPTION: WHEN THEY BROUGHT THE BABY TO THE CONVENT.
 
-Ellie holds the baby against her shoulder. The nurse waits beside a cradle. The Antistes has brought his bronze seal and the signed agreement. He regards the tiny child with genuine surprise. The wax impression beneath the signatures is the one made before the wedding.
+Ellie holds the baby against her shoulder. Grandma waits beside a cradle, with the wet nurse at her side. The Antistes has brought his bronze seal and the signed agreement. He regards the tiny child with genuine surprise. The wax impression beneath the signatures is the one made before the wedding.
 
 ### PANEL 2
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
-Ellie passes the baby into the nurse's waiting arms. For a moment her fingers still hold a corner of the yellow blanket.
+Ellie passes the baby into Grandma's waiting arms. For a moment her fingers still hold a corner of the yellow blanket.
 
 ELLIE<br />The little fist comes out. You'll tuck it in a dozen times.
 
 ### PANEL 3
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
-The nurse settles the baby in the temple cradle. A fist works its way out. The nurse smiles and leaves it free.
+Grandma settles the baby in the convent cradle. A fist works its way out. Grandma smiles and leaves it free.
 
-NURSE<br />Then we'll leave it out.
+GRANDMOTHER<br />Your mother used to do that.
 
 ### PANEL 4
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
 Aden sets the familiar wooden rattle on the table beside the cradle.
 
@@ -3879,13 +4055,13 @@ ADEN<br />Ansa, will you take this child into your care?
 
 ### PANEL 5
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
 The rattle rises above the table. A faint white shimmer settles close around the cradle, which begins to rock. A thread of blue still runs to Aden's open hand. They wait until the child settles. Silent.
 
 ### PANEL 6
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
 Only now does Aden speak. As he releases her, the last blue thread slips from his fingers. The cradle goes on rocking.
 
@@ -3897,23 +4073,23 @@ ADEN<br />Thank you.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. After the transfer. The severed blue thread and the continuing care of the child carry the scene. No test or new spell. The child stays here with the nurse and Ansa.
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. Ellie's maternal grandmother (the baby's great-grandmother), same face and plain undyed veil as 41J4A, is the child's primary caregiver. A wet nurse in plain linen assists; she does not replace Grandma. The signed agreement permits parental visits and temple oversight. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. After the transfer. The severed blue thread and the continuing care of the child carry the scene. No test or new spell. The child stays here with Grandma and Ansa. The wet nurse assists. Ellie and Aden may visit; this is the loss of daily care, not a permanent severance of family contact.
 
 ### PANEL 1
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
 Aden looks down at the empty hand where the blue thread had been. His fingers slowly close.
 
 ### PANEL 2
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
 Ellie takes his hand. The Antistes turns back to the agreement. The cradle goes on rocking behind him.
 
 ### PANEL 3
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
 He seals the record of the handoff on a new line below the original agreement. Both wax impressions remain visible.
 
@@ -3923,15 +4099,17 @@ ELLIE<br />See that you keep yours.
 
 ### PANEL 4
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
-At the nursery door Aden waits for Ellie. The baby lies in the cradle, the nurse sitting beside it. Ellie looks back.
+At the nursery door Aden waits for Ellie. The baby lies in the cradle, Grandma sitting beside it. Ellie looks back.
+
+GRANDMOTHER<br />Come back tomorrow, my dear.
 
 ELLIE<br />Ansa?
 
 ### PANEL 5
 
-INT. CORVARA TEMPLE NURSERY - MORNING
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
 
 The breeze lifts a lock of Ellie's hair and tucks it behind her ear. Beside the cradle the rattle still hangs in the air.
 
