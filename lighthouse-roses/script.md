@@ -2351,17 +2351,17 @@ EXT. OPEN SEA OFF A DISTANT REEF - DAY
 
 CAPTION: LONG AGO.
 
-Ansa as a young mermaid swims through sunlit water among her mermaid sisters, their scaled tails flashing. Far off on the shore, a prince's ship lies at anchor.
+Ansa as a young mermaid swims through sunlit water among her mermaid sisters, their scaled tails flashing, looking up toward a royal ship anchored off the shore.
 
-HADEN (CAPTION)<br />She lived in the sea with her sisters, until she loved a prince who married somebody else.
+HADEN (CAPTION)<br />She traded her voice for legs to win a prince's love—and when he wed another, she refused to kill him to save herself.
 
 ### PANEL 2
 
-EXT. SEA'S SURFACE AT DUSK - DUSK
+EXT. SEA'S SURFACE AT DAWN - DAWN
 
-Ansa rises alone at the surface, looking back at her sisters below as she lets the sea go. Above the water, faint translucent wind-figures gather in the evening air to receive her.
+At first light, Ansa casts a silver knife into the waves and dissolves into pale sea foam. Above the water, faint translucent wind-figures gather in the morning air to receive her.
 
-HADEN (CAPTION)<br />When she gave up her life in the sea, the daughters of the air took her in.
+HADEN (CAPTION)<br />She cast the knife into the waves and dissolved into foam. For her mercy, the daughters of the air took her in.
 
 ### PANEL 3
 
