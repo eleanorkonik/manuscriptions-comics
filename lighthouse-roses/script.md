@@ -108,7 +108,9 @@ CAPTION: SIX WEEKS LATER.
 
 Rain lashes the shuttered windows. CAPTAIN MORETTI, soaked, gaunt, and wearing a fresh bandage across his brow, stands inside the parlor holding his wool cap in both hands. Bianca, Clara, and Ellie face him across the hearth.
 
-MORETTI<br />We'd bought the silk and put out again when the gale caught us, signorine. The mainmast snapped halfway up. We couldn't repair her at sea. A passing carrack came alongside to take us off. She brought us straight back to Corvara.
+MORETTI<br />We'd bought the silk and put out again when the gale caught us, signorine. The mainmast snapped halfway up. We couldn't repair her at sea.
+
+MORETTI<br />A passing carrack came alongside to take us off. She brought us straight back to Corvara.
 
 ### PANEL 2
 
@@ -118,7 +120,9 @@ Clara clutches Bianca's arm, pale with dread. Ellie stands rigid beside the tabl
 
 BIANCA<br />Then where is my father?
 
-MORETTI<br />I told him, ‘I swear to you, sir, this ship will sink.’ He gave me leave to abandon her and ordered every man onto the carrack. Then he lashed himself to the wheel and refused to come with us.
+MORETTI<br />I told him, ‘I swear to you, sir, this ship will sink.’ He gave me leave to abandon her and ordered every man onto the carrack.
+
+MORETTI<br />Then he lashed himself to the wheel and refused to come with us.
 
 ### PANEL 3
 
@@ -176,7 +180,9 @@ INT. CORVARA COUNTING HOUSE - DAY
 
 The CHANDLER lays his bill and the reports of Captain Moretti and the captain of the carrack beside the fitting-out contract. ELLIE has the contract open under her hand.
 
-CHANDLER<br />These two captains' reports were enough for the harbor master to write your father dead. They're proof of the ship's loss under our contract, signorina. My fitting-out bill's due today.
+CHANDLER<br />These two captains' reports were enough for the harbor master to write your father dead.
+
+CHANDLER<br />They're proof of the ship's loss under our contract, signorina. My fitting-out bill's due today.
 
 ELLIE<br />Moretti saw the mainmast snap. By dawn both captains had lost sight of her in the squall. Neither saw her wrecked. Neither saw my father die.
 
@@ -272,7 +278,11 @@ INT. CORVARA COUNTING HOUSE - DAY
 
 The next morning. Through the counting-house doorway, Ellie watches Tommaso spread a coastal chart before two amazed MERCHANT PARTNERS. His finger rests on a narrow cove beneath the lighthouse headland, two days' walk north of Corvara by the winding cliff road. The chart is a close view of the coast, with the road following the bays and climbing inland around the steepest cliffs. The seawater extends off the edge of the chart toward the open ocean; show no enclosing shoreline that makes Corvara's sea into a landlocked lake. If a wider regional map is visible, a navigable strait leads out to the ocean and long-distance trade routes. The green illness cord runs from his ribs and out of the room toward the road north.
 
-TOMMASO<br />She's hard aground below the old lighthouse. Her keel's broken. The hold was dry when I left her. Send the underwriters' surveyor out with two lighters before the next dark moon tide. Have ox-teams waiting on our quay to haul the rest of the silk to the sheds.
+TOMMASO<br />She's hard aground below the old lighthouse. Her keel's broken. The hold was dry when I left her.
+
+TOMMASO<br />Send the underwriters' surveyor out with two lighters before the next dark moon tide.
+
+TOMMASO<br />Have ox-teams waiting on our quay to haul the rest of the silk to the sheds.
 
 ## PAGE 6
 
@@ -300,7 +310,11 @@ INT. TOWNHOUSE DINING ROOM - EVENING
 
 Tommaso sets his fork down, breathing shallowly. The yellow-green illness cord shines clearly at his ribs.
 
-TOMMASO<br />Clara, the surveyor proved the wreck. The underwriters paid for the hull, less its salvage value. The chandler's paid. So's the rent. The silk's safe in our sheds. Once we sell it and pay the lightermen, you and Bianca will have your dowries.
+TOMMASO<br />Clara, if he's any sense he'll ask you for the first dance. And if he asks me about your dowry, I can give him good news.
+
+TOMMASO<br />The underwriters paid for the hull, less salvage. We've paid the chandler and the rent.
+
+TOMMASO<br />Once we sell the silk and pay the lightermen, you and Bianca will have your dowries.
 
 ELLIE<br />Papa, you haven't touched your soup. You're shivering even by the fire.
 
@@ -354,7 +368,9 @@ ELLIE does not step aside from the doorway.
 
 ELLIE<br />Papa is alive. You have authority to carry on the business while he's ill.
 
-SECOND PARTNER<br />While he lives, yes. If he dies, the guild will put your share of the warehouse in trust unless a resident patron posts bond. Neither of us can put up that security.
+SECOND PARTNER<br />While he lives, yes. If he dies, the guild will put your share of the warehouse in trust unless a resident patron posts bond.
+
+SECOND PARTNER<br />Neither of us can put up that security.
 
 ### PANEL 3
 
@@ -435,6 +451,8 @@ Beside the note Ellie leaves the counting-house keys. No caption.
 EXT. CORVARA NORTH GATE - DAWN
 
 COLOR: Ellie gold; others in muted work clothes.
+
+Just inside the north gate, Ellie passes the Warden's empty town house. In the near foreground, a bronze dolphin knocker on a faded green door above a single worn stone step. The upper shutters are fastened tight. All around it the market is opening. Fit this into the gate view without obscuring Ellie, the cord or the arch. No sign, caption or pause to explain the house.
 
 Ellie slips out through the market gate alongside early mule-drivers heading toward the alum hills, yellow hood pulled up, boots already dusty. The green illness cord runs along the road ahead of her — it shows in every panel of this page, stretching ahead of her the whole way; she is following it to the lighthouse. The cord lies on the ground along the path her father took from the lighthouse; it never comes from Ellie, her cloak, or her satchel.
 
@@ -852,6 +870,48 @@ INT. LIGHTHOUSE LIBRARY - PRE-DAWN
 
 The library door stands open a hand's breadth. From the dark stairwell Aden looks down at the sleeping young woman in yellow. His hand may grip the real door edge, but the arm stays fully on the stairwell side, never passing through the solid door. Beside her elbow, the page of cramped vocabulary notes is plainly visible in the candlelight.
 
+## PAGE 15A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Silent. Moments after 15.5 in the same circular library. Ellie 22, dark waves, plain gold dress, untrained. Aden 32, sea-green cloak, grey stone and olive bark on jaw and forearms. Cold light before dawn. The little saucer barely clears the candle stub. The shield she used on the stairs is set aside on the far end of the desk. Only one corner of a paper leaf in the thick borrowed primer catches. Keep the plain charcoal notebook separate and intact. No magic, dialogue, sound effects or captions.
+
+### PANEL 1
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+Ellie stirs, blinks at her cramped notes and stubbornly goes back to reading. She draws the heavy open primer right up against the rim of her little saucer. Behind her, Aden is still at the partly open door.
+
+### PANEL 2
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+Ellie turns a thin page. Her eyes are already on the next line. The loose corner bows over the tiny saucer into the low flame. A crescent of brown creeps along the margin.
+
+### PANEL 3
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+A lick of flame runs up the corner. Ellie's eyes go wide. She jerks the book clear. Aden has pushed the door wide and is hurrying across the room.
+
+### PANEL 4
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+Ellie claps the book shut on the desk. A thin curl of smoke escapes between the boards. The candle stays upright, well clear of the book. Aden stops beside her.
+
+### PANEL 5
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+They peer down at the reopened, extinguished book. A small black scallop is missing from the blank margin. Ellie's fingertip still marks the line she was reading.
+
+### PANEL 6
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+Aden slides the little saucer a handspan away. Ellie squints at the book, now in shadow. His stone finger stops the book as she edges it toward the light again. She looks up at him.
+
 ## PAGE 16
 
 **Production layout:** Two portrait sheets. First sheet panels 1–2 (warden dispatch); second sheet panels 3–5 (courier’s warning and breakfast). Preserve panel identifiers.
@@ -870,7 +930,9 @@ COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid colo
 
 A uniformed PORT COURIER stands outside the low boundary wall, his horse's reins looped over one arm. He hands a leather dispatch pouch across the boundary stones to Aden. The kitchen window beside the gate stands open.
 
-COURIER<br />The syndics say the southern alum pit flooded after the rain at the last spring tide, Lord Warden. They want leave to raise the port toll two denari a cask. And Master Bellini on the council is grumbling again that a Warden who hasn't set foot in Corvara in seven years shouldn't be running the port by letter.
+COURIER<br />The syndics say the southern alum pit flooded after the rain at the last spring tide, Lord Warden. They want leave to raise the port toll two denari a cask.
+
+COURIER<br />And Master Bellini on the council is grumbling again that a Warden who hasn't set foot in Corvara in seven years shouldn't be running the port by letter.
 
 ### PANEL 2
 
@@ -878,13 +940,17 @@ EXT. LIGHTHOUSE GATE - MORNING
 
 Aden breaks the wax seal, scanning the letter with quick, practiced eyes, bark cracking faintly across his knuckles as he folds the parchment.
 
-ADEN<br />Tell Bellini I'm still Lord Warden until the Crown says otherwise. Tell the syndics I won't raise the toll. The eastern buyers would load down the coast instead. Pay the men working the pumps out of my share of the customs receipts. Send me the tally by the next spring tide.
+ADEN<br />Tell Bellini I'm still Lord Warden until the Crown says otherwise.
+
+ADEN<br />Tell the syndics I won't raise the toll. The eastern buyers would load down the coast instead.
+
+ADEN<br />Pay the men working the pumps out of my share of the customs receipts. Send me the tally by the next spring tide.
 
 ### SHEET 16.3–5
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Same morning and gate, same brown-uniformed courier outside with his horse, Aden inside the boundary in sea-green, Ellie at the kitchen window in gold. Allow room for the courier's offer and grave warning before Ellie declines; separate tails and preserve the geography. In the kitchen Ellie can see Ansa's faint pale-white translucent outline accompanying the flatbread; never a solid body. Match the previous sheet's faces, costumes and props, but vary angle, expression and gesture with the changing emotion. No visible Corvara or lighthouse beyond the immediate grounds.
+**Continuity and composition:** Same morning and gate, same brown-uniformed courier outside with his horse, Aden inside the boundary in sea-green, Ellie at the kitchen window in gold. Give Ellie a reply before the warning and a firm refusal after it; separate tails and preserve the geography. In the kitchen Ellie can see Ansa's faint pale-white translucent outline accompanying the flatbread; never a solid body. Match the previous sheet's faces, costumes and props, but vary angle, expression and gesture with the changing emotion. No visible Corvara or lighthouse beyond the immediate grounds.
 
 ### PANEL 3
 
@@ -894,7 +960,11 @@ Just inside the stones, Aden points to the kitchen window. The courier sits in t
 
 COURIER<br />Going down to Corvara, miss?
 
-COURIER<br />People die if they stay up here too long. They call it the Leviathan's curse.
+ELLIE<br />I'd like to stay a few days. Is something wrong?
+
+COURIER<br />Haven't you heard of the Leviathan's curse? People die if they stay up here too long.
+
+COURIER<br />Shall I wait while you pack?
 
 ELLIE<br />No, thank you.
 
@@ -914,7 +984,9 @@ INT. LIGHTHOUSE KITCHEN - MORNING
 
 Ellie leans forward on her elbows, studying the grey stone ridges along his forearm where his sea-green sleeve is rolled back.
 
-ELLIE<br />Seven winters ago, when the Leviathan tried to break the harbor chain, people said the Warden drew it out to the headland and killed it. Then you retired from court. Or did you? Is that why you stayed inside the gate just now? Can you cross those stones?
+ELLIE<br />Seven winters ago you drew the Leviathan away from the harbor chain and killed it here. They said you'd retired from court.
+
+ELLIE<br />But you made the courier stop at the gate. Can you cross those stones?
 
 ADEN<br />(dry, guarded)<br />No. And I can't walk into Corvara to look at your father either. Eat your breakfast.
 
@@ -1058,6 +1130,54 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Silent. Both have put the day's work aside. The hearth is lit; two supper plates and a stoppered bottle stand on the table. Aden sets the day's dispatches face up on the table rather than hiding them, then gestures for Ellie to take her place. She settles into the chair and reaches for the wine. Their shared work has made the room feel inhabited by two people.
 
+## PAGE 17C
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Same first shared supper after the audit. Face-up dispatches, fish, wine, hearth. No spellcasting. End on their shared amusement.
+
+### PANEL 1
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+Ellie sets the unopened wine bottle aside. Aden has turned the harbor chart so she can read it. He sets his knife across the mouth of the north quay.
+
+ADEN<br />Where would your father put the dredger?
+
+ELLIE<br />Do you want his answer or mine?
+
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+He slides the knife across to her, handle first.
+
+ADEN<br />Yours.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+She lays the knife along the inner wall. A crumb stands for a ship.
+
+ELLIE<br />Here. The little boats can unload while the men dig.
+
+ADEN<br />Your father berths on the other side.
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+She eats the crumb. He catches on.
+
+ELLIE<br />You see why I asked.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+Aden marks her choice on the chart in ink and laughs outright. Ellie watches, delighted by the sound. In the foreground a second bread crumb sails serenely past the knife on a faint breath of air. No visible hand.
+
 ## PAGE 18
 
 **Production layout:** Two portrait sheets: panels 1–4 (present-day supper), then panel 5 (flashback). Preserve the script heading and panel identifiers.
@@ -1066,7 +1186,7 @@ Silent. Both have put the day's work aside. The hearth is lit; two supper plates
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Adult Ellie in gold and Aden in sea green, with his human face and stone/bark jaw/forearms. Preserve their table positions, two supper plates, fishbone, bottle and face-up dispatches across panels 1–4. Ellie actually sets the glass down before speaking; her anger is about her father's life. The flashback is a separate time and sheet: Ellie age four, Boots an elderly normal-sized scarred torbie, white muzzle, pink nose, four white paws, gold eyes. Show ripples, paw touching hand, then the warning with one tail to Boots below their faces. Do not turn him into a giant cat or give the warning to Ellie.
+**Continuity and composition:** Adult Ellie in gold and Aden in sea green, with his human face and stone/bark jaw/forearms. Preserve their table positions, two supper plates, fishbone, bottle and face-up dispatches across panels 1–4. Ellie actually sets the glass down before speaking; her anger is about her father's life. The flashback is a separate time and sheet: Ellie age four, Boots an elderly normal-sized scarred torbie, white muzzle, pink nose, four white paws, gold eyes. Show Boots’s paw touching Ellie’s hand, her eyes following the spirit fingers, then his warning with one tail to Boots below their faces. Do not turn him into a giant cat or give the warning to Ellie.
 
 ### PANEL 1
 
@@ -1078,7 +1198,13 @@ Two supper plates, a picked fishbone and one stoppered bottle between them. Aden
 
 ADEN<br />Remind me never to let your father audit my customs house.
 
-ELLIE<br />He'd do it for free just to see if the columns balanced. His father was a whitesmith with too many mouths to feed. Papa was the middle boy. He left home at fourteen with a tin whistle and a silver tongue. Then he met Boots. Between them they built a business good enough for him to marry Mama.
+ELLIE<br />He'd do it for free just to see if the columns balanced.
+
+ADEN<br />Was his father a merchant too?
+
+ELLIE<br />A whitesmith. Papa was the middle boy. Too many mouths to feed. He left home at fourteen with a tin whistle and a silver tongue.
+
+ELLIE<br />Then he met Boots. Between them they built a business good enough for him to marry Mama.
 
 ### PANEL 2
 
@@ -1088,7 +1214,7 @@ Ellie's expression sobers as she looks down into her glass. She does not smile a
 
 ELLIE<br />Magical problems have a way of finding my father.
 
-ADEN<br />(with a little bow)<br />That cargo might still be at the bottom of the sea if I hadn't helped.
+ADEN<br />(with a little bow)<br />Magical solutions, too. Without me, that silk would be at the bottom of the sea.
 
 ### PANEL 3
 
@@ -1106,35 +1232,35 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Ellie looks directly at Aden across the table, level and unsmiling. At the mention of the temple, his mouth tightens.
 
-ELLIE<br />I thought the temple took every child with a gift. Who taught you?
+ELLIE<br />How did you escape the temple? I thought they took every child with a connection to the spirit realm.
 
-ADEN<br />(frostily)<br />My father thought it best to ensure the temple never learned of me.
+ADEN<br />(frostily)<br />My father kept mine a secret while I was growing up.
 
 ### SHEET 18.5
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-A full-page flashback, not a continuation of the supper. Ellie aged four, long dark hair, gold dress. Boots is an elderly normal-sized scarred grey-brown torbie with orange patches, white muzzle, pink nose, gold eyes and four white paws; preserve the physical sequence, the ripple then his paw with the translucent pale-white spirit hand emerging from it, then his warning at the bottom with one tail to him. The spirit hand is not an extra physical limb or a separate solid person.
+A full-page flashback, not a continuation of the supper. Ellie aged four, long dark hair, gold dress. Boots is an elderly normal-sized scarred grey-brown torbie with orange patches, white muzzle, pink nose, gold eyes and four white paws; show the translucent pale-white spirit hand emerging from his paw, Ellie noticing it, then his warning at the bottom with one tail to him. The spirit hand is not an extra physical limb or a separate solid person.
 
 ### PANEL 5
 
 INT. SMALL MERCHANT STUDY - DAY (FLASHBACK)
 
-ELLIE at four kneels on the hearthrug beside an aging, scarred torbie tomcat, BOOTS. A little ring of ripples spreads across a bowl of water beneath her hovering fingers. Boots rests one heavy white paw on her hand, gold eyes stern. A faint translucent, pale-white spirit hand emerges from that paw at the point of contact, visibly distinct from the cat's physical anatomy; his paw remains intact and grounded on Ellie's hand. Ellie can see the spirit hand and looks up at him, solemn and attentive.
+ELLIE at four kneels on the hearthrug beside an aging, scarred torbie tomcat, BOOTS. Boots rests one heavy white paw on her hand, gold eyes stern. A faint translucent, pale-white spirit hand emerges from that paw at the point of contact, visibly distinct from the cat's physical anatomy; his paw remains intact and grounded on Ellie's hand. Ellie reaches with her free hand for a translucent fingertip beyond the white paw. Boots follows her gaze.
 
-Place the balloon below their faces, after the reader sees the white paw stop the ripples. One tail to Boots.
+Place the balloon below their faces, after Boots notices that Ellie can see the spirit hand. One tail to Boots.
 
 BOOTS<br />Never let anyone know you can see it until you have left your father's home for good. Once you admit to magic, you will never see your father again.
 
 ## PAGE 19
 
-**Production layout:** Two portrait sheets: panels 1–2 (supper conversation), then panels 3–5 (gallery four days later). Preserve the panel identifiers.
+**Production layout:** Five portrait sheets: panels 1–2 (supper), insert 19T (temple debate), insert 19S (the senses), insert 19B (three evenings), then panels 3–5 (gallery on the fourth day after supper). Preserve the panel identifiers.
 
 ### SHEET 19.1–2
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Adult Ellie in gold and Aden in sea green, human face and stone/bark. Keep the supper conversation and relationship arc; Aden's account of his parents and the temple is sober, with dry bitterness rather than uproarious laughter. Then four days later, use the outdoor iron gallery and clear cold sea wind. The remote lighthouse overlooks desolate shoals and open sea; Corvara is two days' walk away and never visible here. No villas, town or settled coastline. Aden points with one hand while the other meets Ellie's; keep their joined hands on the rail and his stone plating through the next page. The hand clasp follows her inference about the curse. Exact script text.
+**Continuity and composition:** Adult Ellie in gold and Aden in sea green, human face and stone/bark. Same supper after the memory of Boots. Keep both original panel compositions. Set the short exchanges in reading order. Aden speaks soberly of his parents. Let the hint of a smile at the thought of children fade as they remember the harbor. End on the loss he averted. The question of inheritance opens the next sheet.
 
 ### PANEL 1
 
@@ -1142,41 +1268,239 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 COLOR: Ellie gold; Aden sea green.
 
-Back to the present. Ellie stays carefully still, giving nothing away, as Aden leans back in his chair and exhales, his expression restrained and grave. He speaks of his parents without laughing; a trace of dry bitterness is visible in his brow and mouth.
+Back at the table, Aden leans back in his chair. Ellie listens.
 
-ADEN<br />My father was a temple prelate. My mother was a foreign noblewoman whose family had lost everything. She earned her living as a courtesan. The temple takes mage children, and it's where families send their bastards to keep them from having children of their own. Father kept my gift quiet and taught me himself.
+ADEN<br />Father was a temple prelate. Mother was a foreign noblewoman who'd lost everything. She earned her living as a courtesan.
 
-ELLIE<br />You're saying mages should marry?
+ELLIE<br />A prelate's bastard and a mage? They'd have wanted you twice over.
 
-ADEN<br />Mages should have six children apiece. Magic is good. Breed more of it, I say. When the Leviathan came up the channel, I was the only trained mage on this stretch of coast.
+ADEN<br />A duke's bastard can swear he'll never claim his father's seat. His sons haven't sworn a thing.
+
+ADEN<br />So the great houses send us to the temple to take vows of chastity.
+
+ELLIE<br />Like your father?
+
+ADEN<br />Quite. He wanted grandchildren, too. He taught me himself.
 
 ### PANEL 2
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-Over Ellie's shoulder, Aden's face is warm in the lamplight. The stone and bark make a hard line along his jaw, but his eyes soften as he speaks. In profile at the edge of the image, Ellie watches him with a small, unguarded smile.
+Ellie smiles at him across the table. His eyes soften in the lamplight.
 
-ELLIE<br />You don't think it breeds true every time, though. Even with two talented parents.
+ELLIE<br />Do you think mages ought to marry, then?
 
-ADEN<br />No. A man can have three daughters and only one with the gift. Then it turns up in a grandchild whose mother never showed a trace of it. I think it runs in families. Most of my fellow mages disagree.
+ADEN<br />Mages should have six children apiece. Magic is good. Breed more of it, I say.
+
+ADEN<br />When the Leviathan came up the channel, I was the only trained mage.
+
+ADEN<br />The city guard certainly wasn't equipped to handle the problem.
+
+ELLIE<br />What would have happened if they tried?
+
+ADEN<br />A lot of good men would have died.
+
+### SHEET 19T
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Same supper, immediately after Aden speaks of the guardsmen. Keep their chairs together, plates and open returns on the table. Allow each question a separate beat. Ellie has never admitted her connection to the spirit realm. Aden offers a theory, not a diagnosis. No flashback or magical effects.
+
+### PANEL 1
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Ellie turns her glass slowly by the stem. She has been thinking about his choice of words.
+
+ELLIE<br />What makes you think mages can be bred?
+
+ELLIE<br />The temple teaches that a connection to the spirit realm can't be inherited.
+
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Aden sets down his glass.
+
+ADEN<br />The temple is motivated to use very specific reasoning.
+
+ADEN<br />Its job is to keep the great houses in check. Imagine one of them raising six mages strong enough to turn back a Leviathan.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Ellie glances down at the Warden's dispatches between them.
+
+ELLIE<br />Then how did you get to be Lord Warden of Corvara if you were hiding from the temple?
+
+ADEN<br />The Crown appointed me before the Leviathan came. Until then, nobody at court knew I was a mage.
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Ellie looks straight at him. Aden turns one of the letters over in his hand.
+
+ELLIE<br />But everybody knows you killed the Leviathan!
+
+ADEN<br />Yes. The prelates wrote to commend my decision to withdraw from court and spend the rest of my days in solitude.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+She leans forward. He turns his stone-plated wrist up in the lamplight. Anyone can see the limestone. He has no reason to think she can see the magical cord.
+
+ELLIE<br />Didn't you tell them you couldn't leave?
+
+ADEN<br />Anyone can see the stone, Ellie. Temple mages can see the binding too.
+
+ELLIE<br />And they didn't try to help?
+
+### PANEL 6
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+He pulls his cuff back down. Ellie watches him. Give her thought a small private caption with no tail. She says nothing aloud here.
+
+ADEN<br />Why would they? From their perspective it's a perfect solution to a rogue mage.
+
+ELLIE (THOUGHT)<br />No wonder Boots warned me not to say anything.
+
+### SHEET 19S
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Continue the same supper. Ellie 22 in gold, dark waves. Aden 32 in sea green, stone and bark on jaw and forearms. Two supper plates, fish, bread, herb butter and face-up dispatches. Keep the room private. Ellie is testing an idea without admitting what she can see. No spell, spirit, vision or flashback. Let the reader notice the butter only when Aden offers the bread.
+
+### PANEL 1
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Ellie sits back, considering what he told her about the temple. Then she returns to the question he sidestepped.
+
+ELLIE<br />You still haven't told me why you think a connection to the spirit realm runs in families.
+
+ADEN<br />My father used to show me the temple registers. The same families turn up again and again.
+
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+He counts off three on his fingers. Her eyes drop to his hand.
+
+ADEN<br />A man has three daughters. Only one can see spirits. Then one of her sisters has a child who can see them too.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+He passes her the last of the bread. She takes a bite.
+
+ADEN<br />Can you taste the truffle in the butter?
+
+ELLIE<br />There's truffle in the butter?
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+She examines the butter on the torn edge of the bread. He smiles.
+
+ADEN<br />I could taste it in the first mouthful. Some people can't taste it at all.
+
+ELLIE<br />Like cilantro. Clara says it tastes of soap. So did Mama.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Ellie puts the bread down. Her glance strays to the books beside them.
+
+ELLIE<br />So seeing a spirit is like tasting the truffle?
+
+ADEN<br />Yes. I can give you the recipe. I can't teach you to taste it.
+
+ELLIE<br />Then what did your father spend all those years teaching you?
+
+ADEN<br />How to work magic with one.
+
+### SHEET 19B
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Three successive evenings after the conversation about children. Repeat the angle on the hearth with the chairs drawing closer. Ansa is an almost invisible glimmer. No visible magic from Ellie.
+
+### PANEL 1
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+CAPTION: THE NEXT EVENING.
+
+Aden waits over two covered plates. He looks up at the opening door. Only a floating salt cellar comes in.
+
+ADEN<br />Oh. It's you.
+
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+The salt cellar tips a very deliberate little heap onto his sleeve.
+
+ADEN<br />I beg your pardon.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STAIR - DUSK
+
+CAPTION: THE EVENING AFTER THAT.
+
+In the library doorway Ellie has been waiting with a finger in her primer. Down the stair Aden is still reading a dispatch. She leans out.
+
+ELLIE<br />Is the harbor on fire?
+
+ADEN<br />No.
+
+ELLIE<br />Then come and eat.
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+CAPTION: BY THE THIRD EVENING...
+
+Both arrive at the study door together, each carrying an open book for the other. The table beyond is still bare.
+
+ELLIE<br />I thought I heard the plates.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+Ellie pulls his chair beside hers as he closes the door. Her open book shows a ship at sea with a thread trailing through the waves. No readable text. The last sunlight has barely touched the high window.
+
+ADEN<br />So did I.
 
 ### SHEET 19.3–5
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the desolate shoals on a cold clear day, open sea and low uninhabited rocky headlands; Corvara is two days' walk away and out of sight. Tiny merchant sails may be visible in the distant deep-water passage, well clear of breaking reefs. No town, villas, canal walls or large ships close to shore. Give Ellie and Aden fresh angles and emotionally distinct performances for the promise, explanation and hand clasp; never transpose a face or expression from other artwork. Reserve room for the three ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
+Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the desolate shoals on a cold clear day, open sea and low uninhabited rocky headlands; Corvara is two days' walk away and out of sight. Tiny merchant sails may be visible in the distant deep-water passage, well clear of breaking reefs. No town, villas, canal walls or large ships close to shore. Give Ellie and Aden fresh angles and emotionally distinct performances for the promise, explanation and hand clasp; never transpose a face or expression from other artwork. Reserve room for the four ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
 
 ### PANEL 3
 
 EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
-CAPTION: FOUR DAYS LATER.
+CAPTION: FOUR DAYS AFTER THE AUDIT.
 
-ADEN<br />I sent your father a letter the day after we went through those accounts. I've set aside part of my own rents for you and your sisters. Whatever happens to him, you'll have enough to live on.
+ADEN<br />I sent your father a letter the day after we went through those accounts.
+
+ADEN<br />I've set aside part of my own rents for you and your sisters. Whatever happens to him, you'll have enough to live on.
 
 ELLIE<br />Aden, you hardly knew us.
 
-ADEN<br />I knew what had happened to him.
+ADEN<br />I knew what had happened to him. I'm the one who brought his ship here.
 
 Clear, cold wind off the sea. Ellie and Aden stand together on the iron gallery outside the lantern room, her yellow cloak billowing beside his dark sea-green wool. From this height they can make out submerged reefs and the white water breaking over them, with a broad stretch of navigable open sea beyond. No city, houses or villas visible. Ellie holds a copy of a letter bearing Aden's seal.
 
@@ -1186,7 +1510,11 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Aden points seaward beyond the shoals with one hand. His other hand rests on the iron rail an inch from Ellie's. A few tiny sails travel in the broad deep-water route well offshore; the channel is a navigable passage between shoals indicated by natural water and reef contours, not a constructed canal or narrow walled waterway.
 
-ADEN<br />See those sails out beyond the shoals? They're following the deep-water route to Corvara. The Leviathan came up that way, straight for the wharves. I used my own blood to draw it round the point and killed it on the rocks below us.
+ADEN<br />It started seven winters ago. See those sails beyond the shoals? That's the deep-water route to Corvara.
+
+ADEN<br />Mermaids drove the Leviathan off their reefs straight toward the wharves—they weren't strong enough to fight it.
+
+ADEN<br />I had Ansa send word to her sisters to lure it round the point, and I killed it on the rocks below us.
 
 ELLIE<br />And it spent its dying breath tying you to them.
 
@@ -1198,11 +1526,49 @@ Close on Aden's upturned hand holding Ellie's against the iron rail. His thumb r
 
 ADEN<br />Yes.
 
+### SHEET 19L
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words.
+
+**Continuity and composition:** Five-panel wordless flashback (except one establishing caption in Panel 1) set seven winters before the main story. Aden is uncursed human in dark sea-green wool until Panel 5. Ansa appears only as a faint translucent pale-white wind-shimmer, never a solid person. Mermaids have scaled fish-tails swimming in the storm swells.
+
+### PANEL 1
+
+EXT. DEEP-WATER CHANNEL OFF CORVARA - STORM
+
+CAPTION: SEVEN WINTERS AGO.
+
+A colossal, barnacle-scaled sea-dragon Leviathan surges up the storm-tossed deep-water channel toward Corvara's distant merchant sails, mermaid silhouettes darting in the foam ahead of it.
+
+### PANEL 2
+
+EXT. LIGHTHOUSE HEADLAND ROCKS - STORM
+
+Uncursed human Aden in dark sea-green wool stands on the dark rocky headland beneath the lighthouse, Ansa's faint pale-white translucent wind-shimmer beside him carrying his signal out over the surf.
+
+### PANEL 3
+
+EXT. HEADLAND SWELLS - STORM
+
+Mermaid sisters flash and call through the foaming swells, peeling the sea-dragon away from the distant sails and round the rocky point.
+
+### PANEL 4
+
+EXT. LIGHTHOUSE SHOALS - STORM
+
+Aden drives a blinding spear of blue magic from his outstretched hands into the Leviathan as it crashes onto the lighthouse shoals amid towering spray.
+
+### PANEL 5
+
+EXT. LIGHTHOUSE SHOALS - STORM
+
+The dying Leviathan unleashes a green-grey blast of cursed mist that slams into both kneeling Aden and Ansa's pale translucent shimmer, grey limestone and olive bark creeping across Aden's forearm.
+
 ## PAGE 19A
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Continue the gallery: Aden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for Aden's one complete answer, including the script's exact wording. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption. Corvara and all other villas/houses are out of sight; beyond the remote headland show only desolate shoals and open sea. The garden belongs to the lighthouse, not a surrounding settlement.
+**Continuity and composition:** Continue the gallery: Aden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for the three short parts of Aden's answer in reading order. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption. Corvara and all other villas/houses are out of sight; beyond the remote headland show only desolate shoals and open sea. The garden belongs to the lighthouse, not a surrounding settlement.
 
 ### PANEL 1
 
@@ -1220,7 +1586,11 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Wide across the bay. Leave open sky above Aden for his answer. He turns to face her.
 
-ADEN<br />Because you had a cat that could read ledgers, and your father is already tied to the garden. Either he sent you, or you figured out how to get here on your own. Either way I owed you the chance to try. I never meant for your father to get caught up in the leviathan's death curse
+ADEN<br />When you sent the courier away, I thought of you asleep over that primer.
+
+ADEN<br />I'd been through every book in that room, and there you were, starting at the beginning.
+
+ADEN<br />I thought you might see something I'd missed. Some way to break the hold my garden has on your father.
 
 ### PANEL 3
 
@@ -1286,7 +1656,11 @@ COLOR: Ellie gold; Aden sea green; Tommaso emerald green.
 
 Ellie spins on him, lantern shaking slightly in her hand, anger and hurt cutting clean through the warmth of the past week.
 
-ELLIE<br />One pink, one white, one yellow. One for Bianca, one for Clara, and one for me. Papa picked them. That's how he scratched his hand. You let me spend ten days hunting through your books. You knew all along what had happened to him!
+ELLIE<br />One pink, one white, one yellow. One for Bianca, one for Clara, and one for me.
+
+ELLIE<br />Papa picked them. That's how he scratched his hand.
+
+ELLIE<br />You let me spend ten days hunting through your books. You knew all along what had happened to him!
 
 ### PANEL 2
 
@@ -1302,7 +1676,7 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 
 Ellie steps closer, voice tight and fierce.
 
-ELLIE<br />Was that your doing too? Did you bring his ship into this cove so he'd walk straight into your trap?
+ELLIE<br />You said you brought his ship here. Did you mean for him to walk straight into your trap?
 
 ### SHEET 22.4–6
 
@@ -1316,7 +1690,9 @@ EXT. LIGHTHOUSE GALLERY - NIGHT (FLASHBACK)
 
 Rain lashes the iron walkway. Pale blue light threads through the bark of Aden's hand where it grips the rail. Below him, a merchant brig with her mainmast snapped halfway up and her foremast still standing rides a curling blue-lit current clear of the foaming reefs toward the shingle cove.
 
-ADEN (CAPTION)<br />My magic was on the ship when the mast went. Through it I could see your father at the wheel and hear the captain begging him to leave. For six days I kept her afloat as best I could. When she came within reach of the point, I turned the current to carry her clear of the reefs.
+ADEN (CAPTION)<br />My magic was on the ship when the mast went. Through it I could see your father at the wheel and hear the captain begging him to leave.
+
+ADEN (CAPTION)<br />For six days I kept her afloat as best I could. When she came within reach of the point, I turned the current to carry her clear of the reefs.
 
 ### PANEL 5
 
@@ -1324,7 +1700,9 @@ EXT. LIGHTHOUSE GARDEN TERRACE - MORNING (FLASHBACK)
 
 Tommaso, soaked and exhausted after six days alone aboard the brig, stands beside the south terrace wall. The empty courtyard and broken gate are behind him. He holds a freshly picked pink rose and a white one. As he breaks the yellow rose from its living stem, the green-grey magic in the rose canes flashes and the incomplete working recoils into him. Thorns rake the back of his right hand. A green cord catches at his ribs. The roses are rooted in soil, not stone; no carved symbols or split ward-stones.
 
-ADEN (CAPTION)<br />I'd spent three years growing those roses to draw the Leviathan's curse into the plants. Your father picked three before I'd sealed the working. He had just enough magic of his own for the hook to catch in him.
+ADEN (CAPTION)<br />I'd spent three years growing those roses to draw the Leviathan's curse into the plants.
+
+ADEN (CAPTION)<br />Your father picked three before I'd sealed the working. He had just enough magic of his own for the hook to catch in him.
 
 ### PANEL 6
 
@@ -1333,6 +1711,56 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 Back to the present. Close on Aden's face in the lantern light, raw with guilt, making no excuse for himself.
 
 ADEN<br />I was trying to help. But I didn't expect him to pick the roses. I doomed him.
+
+## PAGE 22A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Ellie in gold cloak with lantern, Aden in open-throated sea-green shirt. The three cut roses stay in the basin. Her fingertips are white with frost. First drops of rain only.
+
+### PANEL 1
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+He reaches for her frostbitten fingers. She takes a step back.
+
+ELLIE<br />When I asked you for a book on curses, did you know which three roses he'd picked?
+
+ADEN<br />Yes.
+
+### PANEL 2
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+Close on her white fingertips against the lantern handle.
+
+ELLIE<br />And when we sat up till the fire went out, looking for a curse that travels over water?
+
+### PANEL 3
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+His hand falls.
+
+ADEN<br />I meant to tell you that night.
+
+ELLIE<br />What stopped you?
+
+### PANEL 4
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+He looks up at the warm study window.
+
+ADEN<br />You'd set my chair beside yours.
+
+### PANEL 5
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+She follows his gaze. Their two chairs are just visible through the glass.
+
+ELLIE<br />I could have spent those nights with Papa.
 
 ## PAGE 23
 
@@ -1362,7 +1790,9 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 
 Ellie looks down at the three cut roses floating in the rainwater, then back at Aden's stone-plated hands clenched at his sides.
 
-ELLIE<br />If there's nothing in your books that can save him, I'm going home at first light. I want to be with him when he dies. And Bianca and Clara ought to know it isn't a winter fever.
+ELLIE<br />If there's nothing in your books that can save him, I'm going home at first light.
+
+ELLIE<br />I want to be with him when he dies. And Bianca and Clara ought to know it isn't a winter fever.
 
 ### PANEL 3
 
@@ -1540,7 +1970,9 @@ Warm afternoon light, fifteen years earlier. A younger TOMMASO (30, clean-shaven
 
 TOMMASO (CAPTION)<br />No. Before he died, Boots told me this.
 
-BOOTS (CAPTION)<br />"One day a storm will come and a captain will swear to you that the ship will sink. Give him permission to abandon ship, but stay aboard. You will risk your life twice over, but if you love your daughters, you won't regret it."
+BOOTS (CAPTION)<br />"One day a storm will come and a captain will swear to you that the ship will sink. Give him permission to abandon ship, but stay aboard.
+
+BOOTS (CAPTION)<br />You will risk your life twice over, but if you love your daughters, you won't regret it."
 
 ### PANEL 4
 
@@ -1548,7 +1980,11 @@ INT. LIGHTHOUSE HALL - NIGHT
 
 Back to the present. Tommaso reaches weakly toward Aden, a faint shadow of his old sharp grin touching his mouth. Aden kneels beside the settle and takes the merchant's thin hand between both of his bark-plated palms. The green illness cord shows at Tommaso's ribs.
 
-TOMMASO<br />You didn't force my hand onto those roses. It was freely done, and I have no regrets. I love my daughters. The sale of the silk will provide Bianca's and Clara's dowries. Will you watch over them? And look after Ellie for me. She never did have any sense about staying out of trouble.
+TOMMASO<br />You didn't force my hand onto those roses. It was freely done, and I have no regrets. I love my daughters.
+
+TOMMASO<br />The sale of the silk will provide Bianca's and Clara's dowries. Will you watch over them?
+
+TOMMASO<br />And look after Ellie for me. She never did have any sense about staying out of trouble.
 
 ADEN<br />On my word, Tommaso. All three of them.
 
@@ -1600,11 +2036,19 @@ INT. LIGHTHOUSE HALL - NIGHT
 
 Aden stares at his own hand, realization dawning cold and sharp in his eyes.
 
-ADEN<br />A death curse is a dying creature's last working. The Leviathan spent its own life on this one. It bound me to the post and caught Ansa with me. Your father was tied to it through the roses. When he died, that part of the working closed and the shell cracked.
+ADEN<br />A death curse is a dying creature's last working. The Leviathan spent its own life on this one.
+
+ADEN<br />It bound me to the post and caught Ansa with me.
+
+ADEN<br />Your father was tied to it through the roses. When he died, that part of the working closed and the shell cracked.
 
 ELLIE<br />Then you're free?
 
-ADEN<br />No. The Leviathan's dead. I can't make it undo what it cast. Look at my arm. The binding's closing up again, and it's pulling me further into the rock. I need another mage outside the curse to help me untie it. I won't last until spring.
+ADEN<br />No. The Leviathan's dead. I can't make it undo what it cast.
+
+ADEN<br />Look at my arm. The binding's closing up again, and it's pulling me further into the rock.
+
+ADEN<br />I need another mage outside the curse to help me untie it. I won't last until spring.
 
 ## PAGE 29
 
@@ -1628,7 +2072,9 @@ EXT. LIGHTHOUSE GATE - MORNING
 
 Aden hands a packet of sealed port orders across the boundary wall. The courier holds out a folded notice bearing the guild seal.
 
-COURIER<br />I'll deliver these, my lord. Your letter went straight to the exchange yesterday. Before the ink was dry in the death register, Bellini had petitioned to put the silk warehouse under guild trustees.
+COURIER<br />I'll deliver these, my lord. Your letter went straight to the exchange yesterday.
+
+COURIER<br />Before the ink was dry in the death register, Bellini had petitioned to put the silk warehouse under guild trustees.
 
 ### PANEL 3
 
@@ -1638,7 +2084,9 @@ Ellie steps up beside the wall, face going tight and sharp.
 
 ELLIE<br />My father's barely cold. What right has Bellini to interfere with the firm?
 
-COURIER<br />When a merchant dies leaving only unmarried daughters, the guild takes his interest in the warehouse in trust unless a resident patron posts bond in person at the winter settlement. That's fourteen days from today.
+COURIER<br />When a merchant leaves only unmarried daughters, the guild takes his share of the warehouse in trust.
+
+COURIER<br />Unless a resident patron posts bond in person at the winter settlement. That's fourteen days from today.
 
 COURIER<br />Bellini's offered to serve as trustee. His fee's a share of the sale price.
 
@@ -1656,13 +2104,15 @@ EXT. LIGHTHOUSE YARD - MORNING
 
 Ellie turns back to face him, eyes red-rimmed yet clear and fierce.
 
-ELLIE<br />In fourteen days the guild can take control of the firm's warehouse. If Bellini holds out for a better price, we pay the rent while he waits. Clara could wait a year for her dowry. Will Signor Ferri wait too?
+ELLIE<br />I'll ask. But if Bellini holds out for a better price, we pay rent while he waits. Clara could wait a year for her dowry. Will Signor Ferri wait too?
+
+ELLIE<br />The lighthouse is still in Corvara's district...
 
 ## PAGE 30
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22 in gold, face red from grief; Aden's human face and bark/stone plates on jaw and arms, fresh limestone creeping up his neck under sea-green wool. Both stay inside the yard during the conversation. Ellie chooses her father's funeral, then speaks her talent aloud for the first time. Her three lines in panel 2 come in order, with room for the emotional beat between them. Aden declares love and the concrete risk before she answers; his bark-ridged right hand cups her face, then forehead kiss. No romantic caption or premature cure; they still have fourteen days.
+**Continuity and composition:** Ellie 22 in gold, face red from grief; Aden's human face and bark/stone plates on jaw and arms, fresh limestone creeping up his neck under sea-green wool. Both stay inside the yard during the conversation. Ellie proposes the guarantor herself. She opens panel 1 from just out of frame. Give the three short replies in panel 2 distinct tails. His question in panel 3 follows her hint. Both stop short of declaring love; his bark-ridged right hand cups her face, then forehead kiss. No romantic caption or premature cure; they still have fourteen days.
 
 ### PANEL 1
 
@@ -1672,7 +2122,11 @@ COLOR: Ellie gold; Aden sea green.
 
 Aden stares down at her, grim.
 
-ADEN<br />What do you expect me to do? The lighthouse is in Corvara's district. I qualify as a resident patron. I can't get past my own gate!
+ELLIE (OFF)<br />You could post the bond.
+
+ADEN<br />I'd have to appear in person.
+
+ELLIE (OFF)<br />I know.
 
 ### PANEL 2
 
@@ -1680,11 +2134,11 @@ EXT. LIGHTHOUSE YARD - MORNING
 
 Ellie stands at the gate with both hands flat against the front of Aden's sea-green wool coat. Her eyes are still red from crying. She lifts her chin to look him in the face.
 
-ELLIE<br />I'll go to Papa's funeral. Then I'm coming back. I've left his home for good.
+ELLIE<br />You said you needed another mage.
 
-ELLIE<br />I have the talent.
+ADEN<br />Yes.
 
-ELLIE<br />Stop leaving me primers in the dark. Teach me how to break this curse.
+ELLIE<br />Would an untrained one do?
 
 ### PANEL 3
 
@@ -1692,9 +2146,11 @@ EXT. LIGHTHOUSE YARD - MORNING
 
 Close on Aden's face, torn between fear for her and the plain truth of their clock.
 
-ADEN<br />I love you, Ellie. I'd give every acre I own to walk through that gate with you. If we get this wrong, it'll burn straight through you.
+ADEN<br />You saw the knot, didn't you?
 
-ELLIE<br />I love you, you stubborn block of limestone. I'm not burying two men in one winter.
+ELLIE<br />I saw the whole cord. I followed it here from Corvara.
+
+ADEN<br />Why didn't you tell me?
 
 ### PANEL 4
 
@@ -1704,21 +2160,63 @@ Aden cups the side of Ellie's face with his bark-ridged right hand. Tears have s
 
 ELLIE<br />Boots told me once I admitted to magic I'd never see Papa again. I've been afraid to say it since I was four.
 
-ADEN<br />He saw that you'd be parted, Ellie. You didn't cause it by saying those words.
+ADEN<br />Oh, Ellie.
+
+ELLIE<br />When I come back from the funeral, will you teach me?
 
 ### PANEL 5
 
 EXT. LIGHTHOUSE YARD - MORNING
 
-He leans down and kisses her forehead, then rests his brow against hers beneath the dripping olive branches.
+After her reply he leans down and kisses her forehead, then rests his brow against hers beneath the dripping olive branches.
 
-ADEN<br />Fourteen days, then. Come back as soon as you can. Bring your charcoal and a pruning knife.
+ADEN<br />If we get this wrong, it'll burn straight through you.
+
+ELLIE<br />Then teach me properly. I'm not burying two men in one winter.
+
+ADEN<br />Bring your charcoal and a pruning knife.
+
+## PAGE 30A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:**  Cut between Corvara and the lighthouse, two days apart on foot. Ellie 22, dark waves, gold dress and black ribbon. Aden 32, sea green, stone and bark on jaw and arms. No tower visible from town. No spoken words.
+
+### PANEL 1
+
+EXT. CORVARA BURIAL GROUND - AFTERNOON
+
+Ellie between Clara in white and Bianca in pink, all three wearing black ribbons. The last spadeful of earth falls. Ellie has a sister's hand in each of hers.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - DUSK
+
+On the table beside the folded notarial bond lie Aden's research notebooks. Ellie has reached the very last leaf of the top notebook. She puts her finger on a passage and turns with a sudden eager smile toward the chair beside her.
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - DUSK
+
+The chair stands empty. Her smile fades. She tears a narrow strip from the edge of her notes and marks the place.
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+Aden eats alone. A single plate. The chair Ellie drew up beside his has been put back against the wall.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+Seen from the doorway, he has drawn the empty chair up beside him again.
 
 ## PAGE 31
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Two days after the guild notice and after the mounted round trip/funeral: Ellie adult in gold with black mourning ribbon at wrist, charcoal and notary's bond. Aden sea green, progressive stone/bark plating. These are new training diagrams after she confessed her talent, not an early personal spell paper. Two circles on opposite sides of the thick boundary line; exactly three roses on the outer one. Show overturned cup and remaining guard lattice, then clear turn-taking as they agree to disclose every page. Keep the father's dark scar closed in the pattern. Ansa moves the open volume; Ellie can see a faint pale-white spirit outline if visible in this shot. The woodcut is an illustration, not her physical body.
+**Continuity and composition:** Two days after the guild notice and after the mounted round trip/funeral: Ellie adult in gold with black mourning ribbon at wrist, charcoal and notary's bond. Aden sea green, progressive stone/bark plating. These are new training diagrams after she revealed her connection to the spirit realm, not an early personal spell paper. Two circles on opposite sides of the thick boundary line; exactly three roses on the outer one. Show overturned cup and remaining guard lattice, then clear turn-taking as they agree to disclose every page. Keep the father's dark scar closed in the pattern. Ansa moves the open volume; Ellie can see a faint pale-white spirit outline if visible in this shot. The woodcut is an illustration, not her physical body.
 
 ### PANEL 1
 
@@ -1730,7 +2228,11 @@ CAPTION: TWO DAYS LATER.
 
 Every lamp in the circular library burns bright. Ellie's black mourning ribbon is tied around one wrist. Her riding cloak hangs drying. She sits across from Aden at the broad map table, sleeves rolled up. A bond drawn up by the Corvara notary lies beside her charcoal. On a slate, Aden has drawn two separate circles on opposite sides of a thick line marking the boundary wall. Three little roses mark the outer circle.
 
-ADEN<br />The crack gives us a way into the binding. I'll hold the anchor from inside and release it when you're ready. You'll be outside, following the pattern through the roses and undoing it a strand at a time. The power we free has to go somewhere. We'll run it through living roots into the sea.
+ADEN<br />The crack gives us a way into the binding. I'll hold the anchor from inside and release it when you're ready.
+
+ADEN<br />You'll be outside, following the pattern through the roses and undoing it a strand at a time.
+
+ADEN<br />The power we free has to go somewhere. We'll run it through living roots into the sea.
 
 ### PANEL 2
 
@@ -1738,9 +2240,11 @@ INT. LIGHTHOUSE LIBRARY - AFTERNOON
 
 Aden taps the gap between the circles. A cup lies on its side beside Ellie's elbow, water spreading across the table. A little lattice of gold light is still clenched around the empty space above it.
 
-ADEN<br />You held on after I took the weight. We pulled the cup in two directions. When we pass power across the boundary, neither of us can keep a guard up. If I shut you out, you burn. If you shut me out, the rock takes me whole.
+ADEN<br />You felt me take the cup and held on tighter. See how it tipped?
 
-ELLIE<br />If you find something you think I oughtn't to know, will you tell me?
+ADEN<br />When we pass power across the boundary, neither of us can keep a guard up. If I shut you out, you burn. If you shut me out, the rock takes me whole.
+
+ELLIE<br />No more holding back, then. If you find something you think I oughtn't to know, will you tell me?
 
 ADEN<br />I'll tell you first.
 
@@ -1752,7 +2256,9 @@ Ellie taps the three small rose sketches Aden drew along the outer circle.
 
 ELLIE<br />And the roses?
 
-ADEN<br />The roses carry the pattern of the curse. You can follow it through those three broken stems. Graft each one into a living briar just outside the wall. The roots reach down into cracks the sea washes through.
+ADEN<br />The roses carry the pattern of the curse. You can follow it through those three broken stems.
+
+ADEN<br />Graft each one into a living briar just outside the wall. The roots reach down into cracks the sea washes through.
 
 ADEN<br />There's a scar where your father's cord broke away. Leave that part closed.
 
@@ -1792,9 +2298,13 @@ The outline has dissolved. Ellie looks at the spot where the hand rested.
 
 ELLIE<br />Boots had a spirit living in him. Papa could talk to it as easily as he talked to me. Is Ansa something like that?
 
-ADEN<br />Boots was a possessed cat. Being able to form a bond like that was a sign of your father's gift. You came by yours honestly.
+ADEN<br />Your father's bond with the spirit in Boots was a sign of his connection to the spirit realm.
 
-ADEN<br />Ansa's a daughter of the air. Long ago she was a mermaid. She loved a prince who married somebody else. When she gave up her life in the sea, the daughters of the air took her in.
+ADEN<br />I think that's where yours comes from.
+
+ADEN<br />Ansa's a daughter of the air. Long ago she was a mermaid. She loved a prince who married somebody else.
+
+ADEN<br />When she gave up her life in the sea, the daughters of the air took her in.
 
 ### PANEL 3
 
@@ -1802,7 +2312,9 @@ INT. LIGHTHOUSE LIBRARY - AFTERNOON
 
 Aden rests his palm lightly on the open book, voice softening.
 
-ADEN<br />She'll earn an immortal soul after three hundred years of service to good children. She'd served a hundred and eighty-six years when she came to me. I was eight then, twenty-four years ago. It was our bond that woke my magic.
+ADEN<br />She'll earn an immortal soul after three hundred years of service to good children.
+
+ADEN<br />She'd served a hundred and eighty-six years when she came to me. I was eight then, twenty-four years ago. It was our bond that woke my magic.
 
 ### PANEL 4
 
@@ -1820,6 +2332,102 @@ INT. LIGHTHOUSE LIBRARY - AFTERNOON
 
 A stick of chalk hangs in the air beside Aden's slate. Ansa has copied the air-circle from the woodcut into the gap between the two mages' circles and drawn a firm line connecting all three across the boundary.
 
+## PAGE 32A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, gold, dark waves, black mourning ribbon at wrist. Aden 32, sea green, stone jaw, stiffening left hand. Ansa is invisible except for light, chalk or air movement. No view of town. First night back. The overturned practice cup, charcoal slate and Ansa’s bridge diagram remain. The paper marker comes from Ellie’s night at home. She marked a warning about a failing grip in his old notes, before they devised Ansa’s bridge. Keep the scar closed.
+
+### PANEL 1
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+Aden has got as far as the door. He comes back and opens his research notebook at the slip of paper Ellie put there in Corvara.
+
+ADEN<br />Ellie. There's something I'd sooner you didn't see.
+
+### PANEL 2
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+She recognizes her own torn paper marker.
+
+ELLIE<br />I was going to ask you about that.
+
+### PANEL 3
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+He lays his stone fingers over one of the two chalk circles.
+
+ADEN<br />If my hand locks before I let go, you'll feel me pulling you in. You can still break the bridge.
+
+ELLIE<br />What happens to you?
+
+### PANEL 4
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+He takes his hand away. The chalk circle beneath has been rubbed out.
+
+ADEN<br />The rock takes me. You must break it anyway.
+
+### PANEL 5
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+Ellie shifts the lamp so they can both see. She draws his chair up beside hers.
+
+ELLIE<br />Thank you for telling me. Sit down. I think I know how to warn you before your hand locks.
+
+## PAGE 32B
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, gold, dark waves, black mourning ribbon at wrist. Aden 32, sea green, stone jaw, stiffening left hand. Ansa is invisible except for light, chalk or air movement. No view of town. A selection from the ten days of practice before the final graft lesson. A small cup of water, no curse or live rose. His right hand still moves freely. Blue for Aden, gold for Ellie. Ansa steadies a faint white bridge.
+
+### PANEL 1
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+CAPTION: OVER THE NEXT TEN DAYS...
+
+Ellie floats a thread of gold light just above the water. Aden watches the water rock against the rim.
+
+ELLIE<br />A pilot feels the shoal through the end of his pole. Try it with your current. Just touch mine with the tip.
+
+### PANEL 2
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+Ellie draws her thread toward her. A ripple sends a bead of water over the rim. Aden draws his blue thread back just before her gold one tightens.
+
+ADEN<br />There. I felt you pull before I saw it.
+
+### PANEL 3
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+Another evening. Both currents lie easy together on still water. Their fingers rest against opposite sides of the cup.
+
+ADEN<br />You can let go now.
+
+ELLIE<br />I did.
+
+### PANEL 4
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+They look down. Gold is gone. His blue light still curls round her fingertips.
+
+ADEN<br />Ah.
+
+### PANEL 5
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+He withdraws the light. Ellie reaches across the little space and hooks her bare little finger round his. Hold on the two hands. Silent.
+
 ## PAGE 33
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
@@ -1832,7 +2440,7 @@ EXT. LIGHTHOUSE GARDEN TERRACE - AFTERNOON
 
 COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid color.
 
-CAPTION: TEN DAYS LATER.
+CAPTION: TWO DAYS BEFORE THE WINTER SETTLEMENT.
 
 Cold wind sweeps the terrace. Aden sits on a low stone bench beside an ordinary coastal briar, grey limestone now plating his left shoulder and locking his left hand nearly rigid. Beside him, Ellie kneels with a sharp pruning knife, damp clay and strips of waxed linen. A fresh rose cutting with a tapered stem lies across her knee.
 
@@ -1866,7 +2474,9 @@ EXT. LIGHTHOUSE GARDEN TERRACE - AFTERNOON
 
 Aden looks out toward the grey winter sea where dark clouds are stacking along the horizon.
 
-ADEN<br />Low tide at dawn tomorrow. That's when the water draws back far enough to expose the cracks under those roots. I've sent for horses. If we're to reach Corvara before the guild bell rings, we have to break it then.
+ADEN<br />Low tide at dawn tomorrow. That's when the water draws back far enough to expose the cracks under those roots.
+
+ADEN<br />I've sent for horses. If we're to reach Corvara before the guild bell rings, we have to break it then.
 
 # ACT THREE
 
@@ -1890,7 +2500,9 @@ EXT. LIGHTHOUSE GATE - DAWN
 
 Just inside the boundary stones, Aden sits on a low bench in the middle of a wide chalk circle, his sea-green cloak open at the collar and his staff beside him. Ellie kneels at the edge with the chalk. Beyond the gate, a second circle is traced in the clay around three closely spaced briars.
 
-ADEN<br />I'll hold the inner anchor here. As you seat each graft, I'll send you the next strand through Ansa's bridge. When the third's ready, tell me and I'll release the anchor. Keep your line steady, Ellie.
+ADEN<br />I'll hold the inner anchor here. As you seat each graft, I'll send you the next strand through Ansa's bridge.
+
+ADEN<br />When the third's ready, tell me and I'll release the anchor. Keep your line steady, Ellie.
 
 ELLIE<br />I won't let go.
 
@@ -2166,11 +2778,67 @@ EXT. LIGHTHOUSE GATE - MORNING
 
 Hand in hand, Aden and Ellie walk back through the stone archway toward the open tower door. A warm yellow lamp glows in the kitchen window. Two saddled horses wait beside the gate with the port courier. His own horse stands tethered nearby.
 
+## PAGE 40A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** The same day as the release, at the end of the ride. Ellie 22, dark waves, yellow wool under gold cloak, hands freshly bandaged. Aden 32, clean-shaven, sea green, fine scars on human hands and jaw. Both mounted on the horses from 40. The road above Corvara is empty. No lighthouse visible. Keep this conversation private. The settlement is tomorrow. Keep Ellie's connection to the spirit realm private.
+
+### PANEL 1
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+Below them the last light catches the temple roof above the harbor. Ellie reins in. Aden draws alongside.
+
+ELLIE<br />Aden. Before we go down there.
+
+### PANEL 2
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+She looks from the temple to the Warden's seal at his belt.
+
+ELLIE<br />Once you stand up for us in the guildhall, the whole city will know you're free.
+
+ADEN<br />Including the Antistes of Corvara.
+
+### PANEL 3
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+She turns in the saddle to face him.
+
+ELLIE<br />Let Bellini have his fee. We can pay another year's rent.
+
+ADEN<br />And Clara's dowry?
+
+ELLIE<br />She can wait. I won't ask you to make an enemy of the temple for us.
+
+### PANEL 4
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+Aden flexes the fingers of his left hand around the reins.
+
+ADEN<br />I could go back. Keep the courier at the gate. Run the port by letter.
+
+ADEN<br />I've spent seven years behind that gate, Ellie. I won't keep it shut for them.
+
+### PANEL 5
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+He turns his horse toward the lights below. He waits for her to draw level before they ride on together.
+
+ADEN<br />What time does the guild sit?
+
+ELLIE<br />At the morning bell.
+
 ## PAGE 41
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Next morning (day fourteen after notice), after a mounted journey from the lighthouse. Ellie gold wool with neatly bandaged hands; Aden clean-shaven human, tailored dark sea-green wool doublet, Warden seal and residual face/hand scars. Clara 19 white, blonde/gold ribbon; Bianca 17 pink, shortest, brown-haired. Bellini's gavel, bond and register distinct; keep his interruption and the clerk's acceptance in order. The bond is secured on Aden's district lands; no sale of silk or seizure at this meeting. Spring panel: show Clara actually dancing with Ferri before the lower-right callback, and Bianca on her mare with tooled reins. End with bright yellow silk and family promise; no lighthouse visible from townhouse.
+**Continuity and composition:** Next morning (day fourteen after notice), after a mounted journey from the lighthouse. Ellie gold wool with neatly bandaged hands; Aden clean-shaven human, tailored dark sea-green wool doublet, Warden seal and residual face/hand scars. Clara 19 white, blonde/gold ribbon; Bianca 17 pink, shortest, brown-haired. Bellini's gavel, bond and register distinct; keep his interruption and the clerk's acceptance in order. The bond is secured on Aden's district lands; no sale of silk or seizure at this meeting. Keep the original opening three panels. Below them, show the parting outside the hall. No lighthouse visible.
 
 ### PANEL 1
 
@@ -2182,7 +2850,9 @@ CAPTION: THE FOLLOWING MORNING. WINTER SETTLEMENT.
 
 The crowded timber-beamed guildhall of Corvara. MASTER BELLINI stands behind the syndics' bench with a brass gavel raised over the firm's silk ledgers. Clara and Bianca sit together on a side bench, holding hands.
 
-BELLINI<br />No resident patron has yet posted bond for Tommaso's three unmarried daughters. Under the guild statute, I move that the trustees take control of the firm's silk warehouse...
+BELLINI<br />No resident patron has yet posted bond for Tommaso's three unmarried daughters.
+
+BELLINI<br />Under the guild statute, I move that the trustees take control of the firm's silk warehouse...
 
 ### PANEL 2
 
@@ -2210,9 +2880,1026 @@ ADEN<br />At first light we'll audit the harbor master's alum accounts.
 
 ### PANEL 4
 
+EXT. CORVARA GUILDHALL - MORNING
+
+In the press of merchants on the steps, Ellie turns to Aden. Her sisters wait a little way down. He has his hat in his hands.
+
+ELLIE<br />Shall I bring the manifests at first light?
+
+ADEN<br />You've done your share, Ellie. Sleep as late as you like.
+
+### PANEL 5
+
+EXT. CORVARA GUILDHALL - MORNING
+
+Ellie looks back. The clerks have just swept Aden away down the steps. At the foot of the steps a temple clerk watches Aden walk away. He sends a runner up the street toward the same temple roof seen on 40A. Keep the words out of Aden's hearing. No one points at Ellie.
+
+TEMPLE CLERK<br />Tell the Antistes the Warden's back. I saw him myself.
+
+## PAGE 41A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:**  Corvara in late winter. Ellie 22, gold, black wrist ribbon, healed hands. Clara 19, blonde, white with gold ribbon. Aden 32, human, scars on face and hands, dark sea green. No lighthouse in town.
+
+### PANEL 1
+
+INT. TOWNHOUSE COUNTING ROOM - DUSK
+
+CAPTION: A MOON AFTER THE WINTER SETTLEMENT.
+
+Ellie folds her reply beside a stack of opened letters in Aden's hand. The wax is still warming. Clara leans over her shoulder.
+
+CLARA<br />Another mistake in the customs?
+
+ELLIE<br />He says the north quay is clear.
+
+### PANEL 2
+
+INT. TOWNHOUSE COUNTING ROOM - DUSK
+
+Clara lifts the long first leaf by one corner. The writing is too small to read.
+
+CLARA<br />It took him three sheets to say so? And what's this, a goose?
+
+ELLIE<br />He draws very badly. That's a cormorant.
+
+### PANEL 3
+
+INT. TOWNHOUSE COUNTING ROOM - DUSK
+
+Clara has a little stack of invitations under her arm.
+
+CLARA<br />I've got the assembly rooms for the full moon. This time I'm going to dance with Signor Ferri.
+
+ELLIE<br />Did he call that first full moon?
+
+CLARA<br />Yes. We missed the dancing. He sat with Papa while I slept.
+
+### PANEL 4
+
+INT. TOWNHOUSE COUNTING ROOM - DUSK
+
+Ellie takes Clara's hand.
+
+ELLIE<br />I'll come. You can leave the matrons to me.
+
+CLARA<br />Good. Slip this in with your reply, would you?
+
+### PANEL 5
+
+EXT. WARDEN'S HOUSE, CORVARA NORTH GATE - NIGHT
+
+CAPTION: THE WARDEN'S HOUSE, BY THE NORTH GATE.
+
+Same approach as on page 9. The bronze dolphin knocker on the green door is freshly polished. The market arch is just beyond. The shutters now stand wide. Frame Aden through the lit ground-floor study window, down to his feet under the desk.
+
+Aden has unfolded the invitation tucked inside Ellie's letter. Beside him a tedious spread of accounts. Under the desk his feet are already trying out the steps.
+
+## PAGE 41B
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with black mourning ribbon. Aden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Clara has arranged this assembly. Signor Ferri in the approved wedding likeness. No Aden yet.
+
+### PANEL 1
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+CAPTION: THE FULL MOON.
+
+Clara personally conducts the fiddler to the dais. Ferri waits with two cups, smiling.
+
+CLARA<br />Play the long one first, please.
+
+### PANEL 2
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She takes both cups from Ferri and deposits them on a passing tray.
+
+CLARA<br />He always goes home after the first dance.
+
+FERRI<br />I can hear you, Clara.
+
+### PANEL 3
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+He offers both hands. She takes them. Behind them Ellie sits among the older women, laughing.
+
+### PANEL 4
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Vedast bows before Ellie. Their easy smiles speak of years of acquaintance.
+
+VEDAST<br />Have they put you in charge of the mothers?
+
+ELLIE<br />They take a great deal of watching.
+
+### PANEL 5
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+He offers his hand.
+
+VEDAST<br />Dare you leave them?
+
+ELLIE<br />Just once.
+
+## PAGE 41C
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with black mourning ribbon. Aden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Vedast and Ellie move beautifully together. Show his easy affection. Aden enters only in the last panel.
+
+### PANEL 1
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Vedast leads Ellie into a familiar turn. She completes it without looking down.
+
+ELLIE<br />I owe you a new pair of boots. Bianca told me what yours looked like when you got home.
+
+### PANEL 2
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+As they pass shoulder to shoulder he grins.
+
+VEDAST<br />Your father offered me his. Three times. I finally had to show him the size of my feet.
+
+### PANEL 3
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+The broad smile catches her by surprise. Her eyes fill. Several dancers glance their way.
+
+### PANEL 4
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Vedast smoothly steers them into a deep courtly bow, shielding her from the curious faces.
+
+VEDAST<br />Take your time. I've always had a very fine view of my shoes.
+
+### PANEL 5
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She laughs against his shoulder as they rise. Across the room Aden stands in the open door, his hat still on. This is his first sight of her tonight.
+
+## PAGE 41D
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with black mourning ribbon. Aden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. The music ends. Ellie and Vedast have privacy in the window recess. Aden stays across the room out of earshot.
+
+### PANEL 1
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+A hush ripples outward from the door. Aden belatedly removes his hat. A row of merchants bows. Ellie starts forward, then checks herself when Vedast speaks.
+
+VEDAST<br />Ellie, may I ask you something?
+
+### PANEL 2
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+At the window they face each other.
+
+VEDAST<br />I was a brute to speak of the bond while your father lay upstairs.
+
+ELLIE<br />You walked all that way beside his horse. I remember that too.
+
+### PANEL 3
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+He takes a breath.
+
+VEDAST<br />Well, the silk's sold. You've money of your own. May I ask again, just for myself?
+
+### PANEL 4
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+He looks directly at her.
+
+VEDAST<br />Will you marry me, Ellie?
+
+### PANEL 5
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She looks at the face she knows so well. No glance toward Aden.
+
+ELLIE<br />I used to think I would.
+
+## PAGE 41E
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with black mourning ribbon. Aden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Stay with the two childhood friends long enough for the refusal to cost them both. Keep Vedast composed but hurt.
+
+### PANEL 1
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Ellie gently returns his hand.
+
+ELLIE<br />No, Vedast. I'm sorry. I'm in love with somebody else.
+
+### PANEL 2
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+He turns toward the window. In the glass he can see Aden politely enduring a ring of elderly merchants.
+
+VEDAST<br />I wondered, that day at the gate.
+
+### PANEL 3
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She looks at him in surprise. He needs a moment before he can go on.
+
+VEDAST<br />I asked you to come home. You looked past me at him. I told myself you were watching your father.
+
+### PANEL 4
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She sets her hand on his sleeve.
+
+ELLIE<br />I did want to come home. I wanted him to come with me.
+
+### PANEL 5
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Vedast looks at her then. Beyond them Aden has taken one step toward the recess and stopped.
+
+VEDAST<br />I think I'll go out for a little air.
+
+## PAGE 41F
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with black mourning ribbon. Aden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Outside the hall, Vedast in royal blue, alone on a low loggia over the quay. Speak only to the boatman. A plain working boat at the town quay below the loggia. No new love interest.
+
+### PANEL 1
+
+EXT. ASSEMBLY LOGGIA - NIGHT
+
+Vedast alone at the balustrade, looking down at a little lateen boat. His eyes are wet. Give him the width of the page.
+
+### PANEL 2
+
+EXT. ASSEMBLY LOGGIA - NIGHT
+
+A weathered boatman on the quay cups a hand to his mouth.
+
+BOATMAN<br />Signor Vedast! Will your father take the last shares?
+
+### PANEL 3
+
+EXT. ASSEMBLY LOGGIA - NIGHT
+
+Vedast leans over, interested despite himself.
+
+VEDAST<br />He won't. How many have you left?
+
+### PANEL 4
+
+EXT. ASSEMBLY LOGGIA - NIGHT
+
+The boatman holds up three fingers.
+
+BOATMAN<br />Three. And we still need a man to take her round the cape.
+
+### PANEL 5
+
+EXT. ASSEMBLY LOGGIA - NIGHT
+
+Vedast measures the distance from the low terrace to the quay steps, already unpinning his fine cloak.
+
+VEDAST<br />I'll take a share and the helm. Let's find you two more.
+
+## PAGE 41G
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with black mourning ribbon. Aden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Back inside. Let Aden feel out of practice. Ellie has watched him cross the room. Clara and Ferri start another dance.
+
+### PANEL 1
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Aden reaches Ellie and bows as formally as if presenting a petition.
+
+ADEN<br />Signorina. May I have the honor of the next dance?
+
+### PANEL 2
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She gives him her hand.
+
+ELLIE<br />Signorina? Have we quarreled?
+
+ADEN<br />I thought we might be about to.
+
+### PANEL 3
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+They take their places opposite one another. He glances toward the loggia.
+
+ADEN<br />Does he always dance with you like that?
+
+ELLIE<br />Since I was twelve. Why?
+
+### PANEL 4
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+The line moves. Aden goes the wrong way. She catches him by the cuff before he collides with Ferri.
+
+ADEN<br />I've spent the last quarter of an hour wishing him on the far side of the sea.
+
+### PANEL 5
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She guides him into the turn.
+
+ELLIE<br />That's hardly fair. He walked Papa all the way to you.
+
+ADEN<br />I know. I've been trying to make do with the far side of the harbor.
+
+## PAGE 41H
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with black mourning ribbon. Aden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. One continuous dance, no cutaway. Follow a single turn, apart and back. Hold the last panel wide.
+
+### PANEL 1
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+They join right hands. Ellie studies the fine seams across his knuckles.
+
+ELLIE<br />You might have come to see me.
+
+ADEN<br />I wrote.
+
+### PANEL 2
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+They circle, faces close.
+
+ELLIE<br />I know a good deal about the nesting habits of cormorants now.
+
+### PANEL 3
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+They move apart to the ends of the figure. Each looks back along the line of dancers at the other. Silent.
+
+### PANEL 4
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Coming together again, he offers his left hand. All five fingers open easily.
+
+ADEN<br />I used to think if I could get through that gate I'd walk straight to your house.
+
+### PANEL 5
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Her fingers settle between his.
+
+ELLIE<br />What stopped you this time?
+
+ADEN<br />I couldn't think of a single thing you still needed me for.
+
+## PAGE 41I
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with black mourning ribbon. Aden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. The last figure. Let their feet come to a stop while the other couples finish. Keep the private exchange between them.
+
+### PANEL 1
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Ellie draws him a little nearer.
+
+ELLIE<br />I wanted your company. Do you remember the night we went in to supper before Ansa had laid the table?
+
+ADEN<br />I remember being very hungry.
+
+### PANEL 2
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She raises an eyebrow. His mouth gives him away.
+
+ADEN<br />I'd been on the stairs half an hour.
+
+### PANEL 3
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+Her face softens.
+
+ELLIE<br />I was listening for you.
+
+### PANEL 4
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+The dancers sweep past. Neither moves.
+
+ADEN<br />I love you, Ellie. I wanted to come to supper every night of my life and find you there.
+
+### PANEL 5
+
+INT. CORVARA ASSEMBLY ROOM - NIGHT
+
+She cups his scarred cheek as she once did in the garden.
+
+ELLIE<br />I love you, you stubborn block of limestone. Come tomorrow.
+
+## PAGE 41J
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:**  Ellie 22 in gold with black wrist ribbon, dark waves. Aden 32 in sea green with fine scars on face and hands, no stone. Use the family supper room from page 6. Clara and Bianca have tactfully withdrawn. No lighthouse in view.
+
+### PANEL 1
+
+INT. CORVARA TOWNHOUSE - SUPPER
+
+CAPTION: THE NEXT EVENING.
+
+Aden stands in the door with a new brass candlestick on a comically broad drip tray and a book tucked under his other arm. The tray repeats the wide circle of the saucer he left in the library. Ellie holds the door wide.
+
+ELLIE<br />Are you expecting me to set fire to something?
+
+ADEN<br />Only the wick. I've brought a book.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - SUPPER
+
+CAPTION: BY THE LAST DARK MOON OF WINTER...
+
+On a later visit, supper is long over. The candle has burned low in its brass holder. They sit side by side with a well-thumbed book between them. This time the broad tray keeps the pages well clear of the flame.
+
+ELLIE<br />If I marry you, where shall we live?
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - SUPPER
+
+He loses his place in the book.
+
+ADEN<br />Have I asked you?
+
+ELLIE<br />No. It's getting quite late.
+
+### PANEL 4
+
+INT. CORVARA TOWNHOUSE - SUPPER
+
+He turns to her in earnest.
+
+ADEN<br />Ellie, will you marry me?
+
+ELLIE<br />Yes. Where shall we live?
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - SUPPER
+
+He takes her hand, his scarred fingers curled round hers.
+
+ADEN<br />At my house by the north gate.
+
+ELLIE<br />The one with the dolphin on the door? I used to wonder why nobody ever opened the shutters.
+
+ADEN<br />The evening of the settlement I went home and opened every one of them.
+
+### PANEL 6
+
+INT. CORVARA TOWNHOUSE - SUPPER
+
+They kiss. In the foreground, a generous pool of wax has collected safely in the tray.
+
+## PAGE 41J1
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. The Antistes heads the local temple. Older man, iron-grey curls, plain russet robes, bronze seal. Seated across a table from the couple. No other officials. Late winter, after their engagement. The open marriage register stays unsigned.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes has set his pen down across the blank line in the marriage register.
+
+ANTISTES<br />You spent seven years trying to undo that binding. Then you walked into the guildhall.
+
+ANTISTES<br />Someone helped you.
+
+ANTISTES<br />Who was it?
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+Aden starts to speak. Ellie lays a hand on his.
+
+ELLIE<br />I helped him.
+
+ANTISTES<br />When did you first notice your connection to the spirit realm, signorina?
+
+### PANEL 3
+
+INT. CORVARA TEMPLE - MORNING
+
+She meets his eyes.
+
+ELLIE<br />I was four. Papa's cat, Boots, put his paw on my hand. I could see the fingers of the spirit inside him.
+
+ELLIE<br />When Boots died, the spirit went with him. After that I could still see magic.
+
+### PANEL 4
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes looks to Aden.
+
+ANTISTES<br />Seeing a binding is one thing. How did she undo it?
+
+ADEN<br />Ansa lent her the strength to work it. She held the bridge between us.
+
+### PANEL 5
+
+INT. CORVARA TEMPLE - MORNING
+
+He shuts the book.
+
+ANTISTES<br />So long as you have Ansa, there are two mages in your house.
+
+ADEN<br />I can give Ansa up once she's taken another child into her care. Would you marry us then?
+
+## PAGE 41J2
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. The Antistes heads the local temple. Older man, iron-grey curls, plain russet robes, bronze seal. Seated across a table from the couple. No other officials. Same interview. Keep the register closed. The Antistes is matter-of-fact. Give the silence room.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes studies the Warden's scarred hands.
+
+ANTISTES<br />You were eight when she came to you. Do you remember what it was like before?
+
+ADEN<br />Yes.
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+Aden lays his hands flat.
+
+ADEN<br />Until Ansa came, I'd never worked a spell.
+
+ANTISTES<br />And you'd be willing to live that way again?
+
+ADEN<br />Yes.
+
+### PANEL 3
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes draws a separate sheet of parchment toward him.
+
+ANTISTES<br />Then there's the matter of your children.
+
+ELLIE<br />What about them?
+
+### PANEL 4
+
+INT. CORVARA TEMPLE - MORNING
+
+He looks directly at Ellie. He believes the odds are the same as for any other marriage and expects the nursery to stay empty.
+
+ANTISTES<br />Any child who shows a connection to the spirit realm must be raised here.
+
+ELLIE<br />And if they all do?
+
+ANTISTES<br />All of them. But you needn't expect it, signorina. Children don't inherit these connections.
+
+### PANEL 5
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie has risen. Aden is still sitting where he was, looking at the blank parchment.
+
+ELLIE<br />Come away, Aden.
+
+## PAGE 41J3
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Same late-winter evening in the Corvara townhouse supper room. Brass candlestick on broad tray, untouched supper. No children present. Vary angles and expressions; neither character is giving the other an ultimatum.
+
+### PANEL 1
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Ellie turns a spoon over in her fingers.
+
+ELLIE<br />He thinks we'll never have to give up a single child.
+
+ADEN<br />I wish I believed him.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+She puts the spoon down.
+
+ELLIE<br />What if we never married?
+
+ADEN<br />Our children would still have to go to the temple if they could see spirits. Only they'd be bastards.
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+He looks at his hands.
+
+ADEN<br />I used to hear how respectable women spoke of my mother. She could dress as finely as any of them, but she earned her living as a courtesan.
+
+ELLIE<br />You and I have enough money.
+
+### PANEL 4
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Aden looks up at Ellie, plainly hurt by the memory rather than angry with her.
+
+ADEN<br />My father could give me books and teach me. He couldn't give her the respect due a wife.
+
+ADEN<br />I don't want our children to have to explain why their parents never married.
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Ellie threads her fingers through his.
+
+ELLIE<br />Nor do I. I want to be your wife.
+
+ELLIE<br />But we could marry somewhere else.
+
+## PAGE 41J3A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Same late-winter evening in the Corvara townhouse supper room. Brass candlestick on broad tray, untouched supper. No children present. Vary angles and expressions; neither character is giving the other an ultimatum. Later in the same conversation, the candle burns down to a stub. Ansa is invisible; only the single slate sentence in the last panel is hers.
+
+### PANEL 1
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Ellie draws the coastal chart toward them from the sideboard. It shows open sea and the coast, not a map that names every foreign destination.
+
+ELLIE<br />Papa had friends in half the ports on the sea. Clara and Bianca have their dowries. We can afford to go.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Aden considers the chart.
+
+ADEN<br />I'd have to resign my commission. We'd arrange another guarantor for the warehouse before we left.
+
+ELLIE<br />Would you want to?
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+He folds the chart, not shutting down the discussion.
+
+ADEN<br />No. I've only just got the north quay clear. The pilots still need me.
+
+ADEN<br />But I'd sooner go than lose our children.
+
+### PANEL 4
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Across the room the candle has burned to a stub. Ellie leans against him on the settle.
+
+ELLIE<br />I'd miss my sisters. Papa used to come in and kiss us good night, even when he got home so late we were all asleep.
+
+ADEN<br />How did you know?
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+She wipes her cheek with her sleeve.
+
+ELLIE<br />I used to lie awake for him.
+
+### PANEL 6
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+A stick of chalk taps softly against the slate on the table. A single sentence has appeared. They both turn.
+
+SLATE: If they take a child, I could go too.
+
+## PAGE 41J4
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ansa is invisible. She writes with floating chalk on a slate as on 32. Letter her words on the slate only, no speech balloon. Brass candlestick with broad tray. Same night. First light reaches the shutters in panel 5. Show only the current slate message each time. The promise is Ansa’s to make.
+
+### PANEL 1
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Aden has taken the slate onto his knees.
+
+ADEN<br />You could choose any child, Ansa. You've nearly ninety years of service left.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+An unseen hand wipes the slate with a cloth. The chalk rises and writes again. He watches the point move.
+
+SLATE: I'll wait for one of yours.
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Ellie kneels beside him.
+
+ELLIE<br />When they shut the doors at night, could you stay?
+
+SLATE: Who do you think stayed with him?
+
+### PANEL 4
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Aden covers his eyes with one hand. Ellie reads the freshly wiped slate as the chalk finishes.
+
+SLATE: I promise you both. I will watch over your child from cradle to grave.
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - DAWN
+
+Dawn at the shutters. They sit hand in hand. The chalk rests on the table.
+
+ADEN<br />I've had her beside me since I was eight.
+
+ELLIE<br />I know.
+
+### PANEL 6
+
+INT. CORVARA TOWNHOUSE - DAWN
+
+He turns to face her. She is crying again.
+
+ELLIE<br />She can only go with one of them.
+
+ADEN<br />I know.
+
+ELLIE<br />My grandmother's in the convent near town. Do you suppose they'd let her raise a child for the temple?
+
+ADEN<br />Would she want to?
+
+ELLIE<br />Let me ask her.
+
+## PAGE 41J4A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ellie’s maternal grandmother, widowed before the story and retired to a convent near Corvara; the baby later will be her great-grandchild. Older woman with grey hair under a plain undyed veil, kind lined face and active hands; no magical ability implied. This first appearance establishes her visual reference for 43A–B. Plain convent visitor's room, not the lighthouse. A later day before the first spring feast. Ellie goes herself. Keep Grandma's veil, face and clothes consistent; her superior's permission is conditional, not the Antistes's consent.
+
+### PANEL 1
+
+INT. CONVENT VISITOR'S ROOM - DAY
+
+Ellie sits across a modest wooden table from her grandmother. Grandma holds Ellie's hand.
+
+GRANDMOTHER<br />So you're to marry the Warden. Your mother would have liked to see that.
+
+### PANEL 2
+
+INT. CONVENT VISITOR'S ROOM - DAY
+
+Ellie looks down at Grandma's hand.
+
+ELLIE<br />The temple means to take any of our children who can see spirits.
+
+ELLIE<br />Would you raise them, if they would let you?
+
+### PANEL 3
+
+INT. CONVENT VISITOR'S ROOM - DAY
+
+Grandma studies her. They sit in silence for a moment.
+
+GRANDMOTHER<br />If they'll let me, yes. But I'd need help with a newborn.
+
+ELLIE<br />We can pay for a wet nurse.
+
+### PANEL 4
+
+INT. CONVENT VISITOR'S ROOM - DAY
+
+Grandma takes both of Ellie's hands.
+
+GRANDMOTHER<br />I'll speak to our superior. There is room for a nursery here, if she and the Antistes agree.
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - EVENING
+
+Ellie shows Aden a folded letter bearing the convent superior's seal. The writing remains too small to read.
+
+ELLIE<br />She's willing. The superior says yes, if the temple consents.
+
+ADEN<br />And if it doesn't?
+
+ELLIE<br />Then we'll write to Papa's friends abroad.
+
+## PAGE 41J5
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. The Antistes is an older man with iron-grey curls, plain russet robes and bronze seal. A later morning. Two unsigned documents: a proposed agreement and the marriage register. The letter from the convent superior is on the table. No birth, spirit release or magic transfer.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie lays the convent superior's letter beside the Antistes's register.
+
+ELLIE<br />My grandmother will care for a child in her convent. The superior has agreed, if you will approve it.
+
+ANTISTES<br />And who will teach the child?
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+Aden sits beside Ellie. His open hands rest on the table.
+
+ADEN<br />Your teachers, when the child's old enough. We'll pay for the care.
+
+ELLIE<br />We want to be able to visit.
+
+### PANEL 3
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes reads the letter. He looks from one to the other.
+
+ANTISTES<br />You'd leave Corvara rather than bring a child here?
+
+ADEN<br />If we can't agree, yes.
+
+### PANEL 4
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes draws the agreement closer and writes. Give Ellie room to read it.
+
+ANTISTES<br />Very well. Your grandmother may care for them at the convent as long as she's able. They'll be under the temple's charge.
+
+ELLIE<br />And the visits?
+
+ANTISTES<br />You may visit your children, even if they have to move elsewhere.
+
+### PANEL 5
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie studies the written terms, then looks up.
+
+ELLIE<br />And Ansa goes with the first child you take from us. Wherever that child goes.
+
+ANTISTES<br />For how long?
+
+ELLIE<br />For life.
+
+## PAGE 41J5A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Same temple interview, same Antistes, convent letter and agreement. The register is separate. Ansa remains bound to Aden. Only the agreement is signed and sealed; marriage is at the first feast of spring on 41K.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes holds his pen over the page.
+
+ANTISTES<br />And if none of your children show a connection? Do you mean to keep Ansa forever?
+
+ADEN<br />No. I'll release her as soon as she takes another child into her care. I can't do it sooner.
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes adds the final line and turns the parchment toward them.
+
+ANTISTES<br />If any of your children show a connection, you will bring them to the convent yourselves. I'll witness the transfer when the time comes.
+
+### PANEL 3
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie reads the entire agreement. Aden waits. Before they sign, she looks up at the Antistes.
+
+ELLIE<br />And the vows they'll be expected to take when they're grown?
+
+ANTISTES<br />I have no authority to change that rule.
+
+### PANEL 4
+
+INT. CORVARA TEMPLE - MORNING
+
+Aden takes Ellie's hand. He is ready to leave if she chooses.
+
+ADEN<br />Are you sure?
+
+ELLIE<br />I want them to know their family. And to learn what they can do, not be frightened into hiding as I was.
+
+ELLIE<br />I'd rather try to make a life for them here.
+
+### PANEL 5
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie signs. Aden signs beneath her. The Antistes presses his bronze seal into the wax below their names. The separate marriage register lies open beside it.
+
+ANTISTES<br />I'll marry you. But only because your magic will lie dormant once the spirits are gone.
+
+## PAGE 41K
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:**  Three wedding panels above the original courtyard panels 4–5 from sheet 41. Two distinct weddings in the first spring after settlement. Ellie 22, dark waves, bridal gold, Aden 32, human and scarred in sea green. Clara 19 blonde white and gold, Bianca 17 shorter brown hair in pink. Match Ferri and the courtyard to the approved art. No lighthouse visible.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+CAPTION: AT THE FIRST FEAST OF SPRING, ELLIE MARRIED ADEN.
+
+Wide across the flower-decked temple. Ellie and Aden face one another before the witnesses. Her sisters stand together in the front rank. Give the couple the largest panel on the sheet.
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+Close on Ellie slipping a plain gold band onto the finger of Aden's once rigid left hand. He curls those fingers round hers.
+
+### PANEL 3
+
+EXT. CORVARA TEMPLE STEPS - MORNING
+
+They emerge into the sun hand in hand. A breeze lifts Ellie's veil clear of both their faces as they kiss. Clara, holding the train, is laughing.
+
+### PANEL 4
+
+
 EXT. TOWNHOUSE COURTYARD - AFTERNOON
 
-CAPTION: SPRING.
+CAPTION: LATER THAT SPRING.
 
 Garlands of white and pink blossoms hang between the courtyard arches. Musicians play fiddle and lute. CLARA, laughing, leads her new husband SIGNOR FERRI into another turn on the flagstones. At the open gate BIANCA sits astride her dappled bay mare, showing Ellie the new tooled-leather reins.
 
@@ -2236,7 +3923,7 @@ ADEN<br />He made me promise to look after all three of you. He was smiling when
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** No characters appear, including the recalled grave visit. One year later. Warm inhabited lighthouse with repaired iron gate and kitchen smoke, not the cold ruined look. The three mature flowering grafts stand where the winter working took place outside the boundary, pink-white-yellow in order. Aden and Ellie's remembered words are caption boxes, not speech tails. Library's port ledgers, road plan, signed estimates, botanical journals, two familiar marginal hands and Tommaso's battered tin whistle show ongoing stewardship. The scene is distant from Corvara, not a visible tower from town.
+**Continuity and composition:** No characters appear, including the recalled grave visit. One year later. The first two panels revisit the working lighthouse and its roses, two days on foot from Corvara. The third cuts home to the Warden's house in town. The three mature flowering grafts stand where the winter working took place outside the boundary, pink-white-yellow in order. Aden and Ellie's remembered words are caption boxes, not speech tails. Library's port ledgers, road plan, signed estimates, botanical journals, two familiar marginal hands and Tommaso's battered tin whistle show ongoing stewardship. Keep the headland and the town in separate views. No sightline between them.
 
 ### PANEL 1
 
@@ -2262,64 +3949,238 @@ ELLIE (CAPTION)<br />I know.
 
 ### PANEL 3
 
-INT. LIGHTHOUSE LIBRARY - LATE AFTERNOON
+INT. WARDEN'S HOUSE, CORVARA - LATE AFTERNOON
 
-In the sunlit circular library, port ledgers stand beside botanical journals and well-used books of magic. On the desk lie the Warden's signed dredging estimates and a plan for repairing the road from the alum pits. Tommaso's worn tin whistle hangs from a hook beside the desk. An open primer bears two familiar hands in its margins, Aden's slanted ink and Ellie's charcoal.
+CAPTION: BACK HOME BY THE NORTH GATE.
+
+Keep the sunlit desk and its contents. Beyond the open green shutters, a sliver of the market arch. In the Warden's study, port ledgers stand beside botanical journals and well-used books of magic. On the desk lie the Warden's signed dredging estimates and a plan for repairing the road from the alum pits. Tommaso's worn tin whistle hangs from a hook beside the desk. An open primer bears two familiar hands in its margins, Aden's slanted ink and Ellie's charcoal.
 
 ## PAGE 43
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Three years after settlement: Ellie 25, gold shawl, dark long waves; Aden 35 in sea-green shirtsleeves, clean-shaven, human and still scarred on face/hands. Newborn in yellow wool, sleeping, then lowered into carved cradle. Keep warm hearth, table, cradle and lantern beam spatially consistent. Their dialogue is affectionate and mutual, not teasing at her expense. Show the carved rattle resting on the blanket clear of baby's hands, then it rises with no hand, cradle gently rocking. Ansa is invisible; shimmer only. Put final caption after the reader sees this, no magical diagnosis of the baby or extra text.
+**Continuity and composition:** The summer after Bianca's wedding: Ellie about 23, gold shawl, dark long waves. Aden about 33 in sea-green shirtsleeves, clean-shaven, human and still scarred on face/hands. Newborn in yellow wool, sleeping, then lowered into carved cradle. At the Warden's house by Corvara's north gate, keep the warm hearth, table and cradle. Limit background changes to the window. No beacon or open sea. Keep the poses. They are trying to remember the small ordinary things about their child. Show the carved rattle resting on the blanket clear of baby's hands, then it rises with no hand, cradle gently rocking. Ansa is invisible; shimmer only. Ansa still serves Aden. This is familiar household help. The change of charge takes place only at the temple on 43A. No final caption here.
 
 ### PANEL 1
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid color.
 
-CAPTION: Ellie and Aden married two years after the winter settlement.
+CAPTION: THAT SUMMER.
 
-CAPTION: THE FOLLOWING YEAR.
-
-Warm hearthlight fills the stone kitchen. Aden sits at the scrubbed oak table in his dark sea-green shirtsleeves, drafting a letter to Corvara. Ellie sits beside the fire in a yellow shawl, holding their sleeping newborn baby wrapped in a soft yellow wool blanket. Three years have passed since the settlement. Ellie is now 25 and Aden 35. Keep his scars visible. Through the window, the beam of the lantern sweeps across the dark sea.
+Warm hearthlight fills the stone kitchen. Aden sits at the scrubbed oak table in his dark sea-green shirtsleeves, answering a letter from the pilots. Ellie sits beside the fire in a yellow shawl, holding their sleeping newborn baby wrapped in a soft yellow wool blanket. Ellie is about 23 and Aden about 33. Keep his scars visible. Through the open green shutters, a lantern shines beneath the market arch.
 
 ### PANEL 2
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 Aden bends over the carved wooden cradle beside Ellie's chair, carefully lowering the sleeping baby into it.
 
-ADEN<br />One down. Five to go, if I get my way.
+ADEN<br />I remember telling you I wanted six.
 
-ELLIE<br />Ask me again after this one sleeps through a whole night.
+ELLIE<br />You said six apiece.
 
 ### PANEL 3
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 Aden kisses the top of Ellie's head. She leans against him, smiling down at the cradle.
 
-ADEN<br />We'll decide together.
+ELLIE<br />Do you suppose Ansa knows the song Papa used to sing to us?
 
-ELLIE<br />Clara wants to know whether her baby will have the gift.
+ADEN<br />You sing it every night.
 
-ADEN<br />Tell her I haven't the faintest idea.
+ELLIE<br />I wish I'd asked him for the rest.
 
 ### PANEL 4
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 Close on the wooden cradle beside the warm hearth. The baby stirs slightly in the yellow blanket. A carved rattle lies on the coverlet, clear of the baby's hands.
 
 ### PANEL 5
 
-INT. LIGHTHOUSE KITCHEN - EVENING
+INT. WARDEN'S HOUSE, CORVARA - EVENING
 
-A small carved wooden rattle hovers above the cradle rail in a quiet shimmer of firelit dust. The cradle rocks gently by itself. Silent and invisible, Ansa takes up her watch over Aden's child.
+A small carved wooden rattle hovers above the cradle rail in a quiet shimmer of firelit dust. The cradle rocks gently by itself. Ansa helps Aden settle the baby as she has so often helped him at home. Aden's bond with Ansa remains intact.
 
-At the bottom, after the reader sees the unheld rattle and rocking cradle.
+## PAGE 43R
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** One morning in the Warden's house by Corvara's north gate. Ellie about 23 in gold, Aden about 33 in sea green with fine scars. Their young baby is awake, wrapped in the same yellow wool. Echo Ellie's childhood on 18.5. Establish the baby's own connection to the spirit realm before the visit to the temple. Ansa is still bound to Aden. Show Ansa's hand alone in the same faint outline Ellie sees on 32. No moving object, sound or breeze to attract the baby. The baby only sees and reaches. Keep the rattle out of sight.
+
+### PANEL 1
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Ellie holds the baby in the crook of her arm. The little fist has worked free of the yellow blanket. The baby smiles at something just past Ellie's shoulder.
+
+### PANEL 2
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Ellie turns. From her point of view, Ansa's pale, translucent fingers are waving a little greeting. The baby's eyes follow them.
+
+ELLIE<br />Aden?
+
+### PANEL 3
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Aden comes to her side. Ansa pauses. The baby's gaze stays fixed on the suspended hand.
+
+ELLIE<br />Watch.
+
+### PANEL 4
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Ansa draws her hand slowly to the other side. The baby turns and reaches for her outstretched finger before it touches the skin. Echo Ellie's reach toward the spirit hand on 18.5.
+
+### PANEL 5
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+The tiny fist closes around Ansa's pale finger. Aden sits down beside Ellie.
+
+ELLIE<br />The baby can see her.
+
+### PANEL 6
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Ansa eases her finger free. The baby's eyes follow it away. Ellie kisses the little fist.
+
+## PAGE 43A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. Ellie's maternal grandmother (the baby's great-grandmother), same face and plain undyed veil as 41J4A, is the child's primary caregiver. A wet nurse in plain linen assists; she does not replace Grandma. The signed agreement permits parental visits and temple oversight. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. Aden remains bound to Ansa until she has taken the child into her care. Keep the rattle clear of the infant. Show the new charge before the release.
+
+### PANEL 1
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+CAPTION: WHEN THEY BROUGHT THE BABY TO THE CONVENT.
+
+Ellie holds the baby against her shoulder. Grandma waits beside a cradle, with the wet nurse at her side. The Antistes has brought his bronze seal and the signed agreement. He regards the tiny child with genuine surprise. The wax impression beneath the signatures is the one made before the wedding.
+
+### PANEL 2
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+Ellie passes the baby into Grandma's waiting arms. For a moment her fingers still hold a corner of the yellow blanket.
+
+ELLIE<br />The little fist comes out. You'll tuck it in a dozen times.
+
+### PANEL 3
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+Grandma settles the baby in the convent cradle. A fist works its way out. Grandma smiles and leaves it free.
+
+GRANDMOTHER<br />Your mother used to do that.
+
+### PANEL 4
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+Aden sets the familiar wooden rattle on the table beside the cradle.
+
+ADEN<br />Ansa, will you take this child into your care?
+
+### PANEL 5
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+The rattle rises above the table. A faint white shimmer settles close around the cradle, which begins to rock. A thread of blue still runs to Aden's open hand. They wait until the child settles. Silent.
+
+### PANEL 6
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+Only now does Aden speak. As he releases her, the last blue thread slips from his fingers. The cradle goes on rocking.
+
+ADEN<br />Then I release you, Ansa.
+
+ADEN<br />Thank you.
+
+## PAGE 43B
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. Ellie's maternal grandmother (the baby's great-grandmother), same face and plain undyed veil as 41J4A, is the child's primary caregiver. A wet nurse in plain linen assists; she does not replace Grandma. The signed agreement permits parental visits and temple oversight. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. After the transfer. The severed blue thread and the continuing care of the child carry the scene. No test or new spell. The child stays here with Grandma and Ansa. The wet nurse assists. Ellie and Aden may visit; this is the loss of daily care, not a permanent severance of family contact.
+
+### PANEL 1
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+Aden looks down at the empty hand where the blue thread had been. His fingers slowly close.
+
+### PANEL 2
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+Ellie takes his hand. The Antistes turns back to the agreement. The cradle goes on rocking behind him.
+
+### PANEL 3
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+He seals the record of the handoff on a new line below the original agreement. Both wax impressions remain visible.
+
+ANTISTES<br />You've kept your word, my lord.
+
+ELLIE<br />See that you keep yours.
+
+### PANEL 4
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+At the nursery door Aden waits for Ellie. The baby lies in the cradle, Grandma sitting beside it. Ellie looks back.
+
+GRANDMOTHER<br />Come back tomorrow, my dear.
+
+ELLIE<br />Ansa?
+
+### PANEL 5
+
+INT. CONVENT NURSERY NEAR CORVARA - MORNING
+
+The breeze lifts a lock of Ellie's hair and tucks it behind her ear. Beside the cradle the rattle still hangs in the air.
 
 CAPTION: She would stay with this child from cradle to grave. When her service was done, she would have her soul.
+
+## PAGE 43C
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. Home at the Warden's house by Corvara's north gate after walking back from the temple. The street door opens into a short passage visible from the kitchen. Use the same green door, bronze dolphin knocker and worn stone step as 9.1 and 41A.5. No travel bags. The baby and Ansa remain at the temple. Silent page. No captions, words, sound effects or end lettering. Hide the new cat entirely until the last panel. No glimpse, silhouette, paw or reflection earlier. Final panel takes the lower half of the sheet.
+
+### PANEL 1
+
+EXT. WARDEN'S HOUSE, CORVARA - NIGHT
+
+From the street, repeat the angle of 9.1. The shutters stand open. A bronze dolphin gleams on the green door as Aden holds it for Ellie. They go inside empty-handed.
+
+### PANEL 2
+
+INT. WARDEN'S HOUSE, CORVARA - NIGHT
+
+Beyond the short passage a small fire burns beside the empty wooden cradle. Ellie sits in her usual chair. Aden draws his up beside hers. Neither has taken off a cloak.
+
+### PANEL 3
+
+INT. WARDEN'S HOUSE, CORVARA - NIGHT
+
+Their hands find each other on the arm of her chair. Both turn toward the open door.
+
+### PANEL 4
+
+INT. WARDEN'S HOUSE, CORVARA - NIGHT
+
+From the passage, looking out toward the market arch. A young, long-legged ginger cat sits on the worn stone step just outside the open green door. The green door opens inward, its bronze dolphin knocker visible on the outer face. The light from the hearth catches its white blaze and four ginger paws. It looks straight at them. Keep the cradle out of this panel. No glow. No one speaks. End here.
 
 END.

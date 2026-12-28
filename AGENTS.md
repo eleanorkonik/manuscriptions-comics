@@ -17,3 +17,12 @@ Every unfinished production task must have an open issue in this repository. Thi
 The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
 
 Follow the [production guide](lighthouse-roses/README.md). Claim one script page at a time on the [production board](https://github.com/eleanorkonik/manuscriptions-comics/issues/1) and link its issue. Keep the board current when claiming, releasing or handing off work. Use script page IDs, since reader positions and asset numbers can differ.
+
+## Comic Page QA Checklist
+
+Visually inspect every newly generated or edited comic page before accepting or committing it:
+
+- **Speaker attribution & balloon tails:** Confirm every speech-bubble tail points unambiguously to the correct speaking head (or indicated off-panel edge) and never to a listener.
+- **Reading order:** Verify balloons and captions read cleanly left-to-right, top-to-bottom in scripted order without overlapping faces or borders.
+- **No leaked script metadata:** Check that zero scene sluglines (`INT.`/`EXT.`), panel headers, stage directions, or unscripted extra words appear in the artwork.
+- **Visual & cast continuity:** Verify character likenesses, clothing colors, ages, curse state (e.g., cursed stone/bark vs. post-curse scarred human Aden), background geography (no lighthouse visible from Corvara), and that all speaking characters remain visible in multi-person scenes.
