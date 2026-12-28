@@ -27,11 +27,17 @@ The Antistes of Corvara heads the local temple. The clerk calls him the Antistes
 - 34–38. Preserve the order pink, white, gold. The graft is a magical conduit immediately, without requiring a living plant to heal in seconds. Show the first current waiting before Ellie's signal. Her father's scar stays closed. Let Aden call her back from the temptation without explaining it for her.
 - 39–43. No caption announcing freedom. Show the bare fingers and then the step over the threshold. 41A–I follow the bond. Clara arranges a later assembly after the missed dance. Vedast is a sympathetic future lead. Keep his refusal private. 41J1–41J5 cover the Antistes’s terms, the couple’s decision and Ansa’s freely given promise on the slate. The marriage agreement pledges their firstborn to the temple with Ansa for life. Ellie and Aden marry at the first spring feast in 41K, then Clara marries later that spring. Retain the former 41.4–5 courtyard art as 41K.4–5. Bianca marries the next spring and the baby arrives that summer. Keep the rattle on the blanket before it rises. On 43 Ansa is still bound to Aden. The child’s own gift remains unknown.
 
+## The Warden's house
+
+On 9.1 Ellie passes the shuttered Warden's house inside Corvara's north market gate. Keep it silent. A green door, bronze dolphin knocker and one worn stone step recur in 41A.5 and 43C. Aden moves back on the evening of the winter settlement. The shutters stand open when he receives Clara's invitation. In 41J Ellie recognizes the house. They live there after marriage.
+
+42.1–2 revisit the distant lighthouse and surviving roses. Cut back to the Warden's town study on 42.3. The cradle on 43 and the final return from the temple on 43C are in Corvara. Preserve the two-day walk and never show the beacon from town.
+
 ## The handoff
 
 Boots was Tommaso’s cat. His spirit left when Boots died. Ellie could work through Ansa’s bridge. The couple’s gifts lie dormant once both spirits have gone. Aden cannot release Ansa until she finds and takes another child into her care. A promise, a marriage and a birth are each insufficient. On 43A the parents give their firstborn to the temple. Ansa takes charge of that child before Aden releases her. Show the cradle rocking before and after his thread disappears. Ansa stays with the baby when the parents leave on 43B. Keep the soul caption here.
 
-43C is silent. The first and only appearance of the new ginger cat is the final panel, seated outside on the stone doorstep in the light from the open kitchen door. The cradle stays empty and out of the final panel. Distinguish it visually from Boots. No explanation, captions, end title or further story panels.
+43C is silent. The first and only appearance of the new ginger cat is the final panel, seated outside on the stone doorstep in the light from the open green street door. The cradle stays empty and out of the final panel. Distinguish it visually from Boots. No explanation, captions, end title or further story panels.
 
 ## The money
 
