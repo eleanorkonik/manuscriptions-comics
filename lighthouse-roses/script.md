@@ -1232,9 +1232,9 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Ellie looks directly at Aden across the table, level and unsmiling. At the mention of the temple, his mouth tightens.
 
-ELLIE<br />How did you escape the temple? I thought they took every child with a gift.
+ELLIE<br />How did you escape the temple? I thought they took every child with a connection to the spirit realm.
 
-ADEN<br />(frostily)<br />My father kept my gift a secret while I was growing up.
+ADEN<br />(frostily)<br />My father kept mine a secret while I was growing up.
 
 ### SHEET 18.5
 
@@ -1304,7 +1304,7 @@ ADEN<br />A lot of good men would have died.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Same supper, immediately after Aden speaks of the guardsmen. Keep their chairs together, plates and open returns on the table. Allow each question a separate beat. Ellie has never admitted her gift. Aden offers a theory, not a diagnosis. No flashback or magical effects.
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Same supper, immediately after Aden speaks of the guardsmen. Keep their chairs together, plates and open returns on the table. Allow each question a separate beat. Ellie has never admitted her connection to the spirit realm. Aden offers a theory, not a diagnosis. No flashback or magical effects.
 
 ### PANEL 1
 
@@ -1314,7 +1314,7 @@ Ellie turns her glass slowly by the stem. She has been thinking about his choice
 
 ELLIE<br />What makes you think mages can be bred?
 
-ELLIE<br />The temple teaches that a mage's child is no more likely to have the gift than anyone else's.
+ELLIE<br />The temple teaches that a connection to the spirit realm can't be inherited.
 
 ### PANEL 2
 
@@ -1374,11 +1374,11 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Ellie sits back, considering that. Then she returns to the question he sidestepped. He counts off three on his fingers. Her eyes drop to his hand.
 
-ELLIE<br />You still haven't told me why you think the gift runs in families.
+ELLIE<br />You still haven't told me why you think it runs in families.
 
 ADEN<br />My father used to show me the temple registers. The same families turn up again and again.
 
-ADEN<br />A man has three daughters. Only one has the gift. Then it turns up in a grandchild by one of the other two.
+ADEN<br />A man has three daughters. Only one can see spirits. Then one of her sisters has a child who can see them too.
 
 ### SHEET 19B
 
@@ -2132,7 +2132,7 @@ Seen from the doorway, he has drawn the empty chair up beside him again.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Two days after the guild notice and after the mounted round trip/funeral: Ellie adult in gold with black mourning ribbon at wrist, charcoal and notary's bond. Aden sea green, progressive stone/bark plating. These are new training diagrams after she confessed her talent, not an early personal spell paper. Two circles on opposite sides of the thick boundary line; exactly three roses on the outer one. Show overturned cup and remaining guard lattice, then clear turn-taking as they agree to disclose every page. Keep the father's dark scar closed in the pattern. Ansa moves the open volume; Ellie can see a faint pale-white spirit outline if visible in this shot. The woodcut is an illustration, not her physical body.
+**Continuity and composition:** Two days after the guild notice and after the mounted round trip/funeral: Ellie adult in gold with black mourning ribbon at wrist, charcoal and notary's bond. Aden sea green, progressive stone/bark plating. These are new training diagrams after she revealed her connection to the spirit realm, not an early personal spell paper. Two circles on opposite sides of the thick boundary line; exactly three roses on the outer one. Show overturned cup and remaining guard lattice, then clear turn-taking as they agree to disclose every page. Keep the father's dark scar closed in the pattern. Ansa moves the open volume; Ellie can see a faint pale-white spirit outline if visible in this shot. The woodcut is an illustration, not her physical body.
 
 ### PANEL 1
 
@@ -2214,7 +2214,9 @@ The outline has dissolved. Ellie looks at the spot where the hand rested.
 
 ELLIE<br />Boots had a spirit living in him. Papa could talk to it as easily as he talked to me. Is Ansa something like that?
 
-ADEN<br />Boots was a possessed cat. Being able to form a bond like that was a sign of your father's gift. You came by yours honestly.
+ADEN<br />Your father's bond with the spirit in Boots was a sign of his connection to the spirit realm.
+
+ADEN<br />I think that's where yours comes from.
 
 ADEN<br />Ansa's a daughter of the air. Long ago she was a mermaid. She loved a prince who married somebody else.
 
@@ -2696,7 +2698,7 @@ Hand in hand, Aden and Ellie walk back through the stone archway toward the open
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** The same day as the release, at the end of the ride. Ellie 22, dark waves, yellow wool under gold cloak, hands freshly bandaged. Aden 32, clean-shaven, sea green, fine scars on human hands and jaw. Both mounted on the horses from 40. The road above Corvara is empty. No lighthouse visible. Keep this conversation private. The settlement is tomorrow. Do not reveal Ellie’s gift to anyone.
+**Continuity and composition:** The same day as the release, at the end of the ride. Ellie 22, dark waves, yellow wool under gold cloak, hands freshly bandaged. Aden 32, clean-shaven, sea green, fine scars on human hands and jaw. Both mounted on the horses from 40. The road above Corvara is empty. No lighthouse visible. Keep this conversation private. The settlement is tomorrow. Keep Ellie's connection to the spirit realm private.
 
 ### PANEL 1
 
@@ -3342,7 +3344,7 @@ Aden starts to speak. Ellie lays a hand on his.
 
 ELLIE<br />I helped him.
 
-ANTISTES<br />What spirit woke your gift, signorina?
+ANTISTES<br />When did you first notice your connection to the spirit realm, signorina?
 
 ### PANEL 3
 
@@ -3350,7 +3352,7 @@ INT. CORVARA TEMPLE - MORNING
 
 She meets his eyes.
 
-ELLIE<br />The one in my father's cat, Boots. When I was four, I could stir water without touching it.
+ELLIE<br />I was four. I stirred a bowl of water without touching it. Boots, Papa's cat, had a spirit in him. He saw me do it.
 
 ELLIE<br />When Boots died, the spirit went with him. After that I could still see magic.
 
@@ -3408,23 +3410,21 @@ INT. CORVARA TEMPLE - MORNING
 
 The Antistes draws a separate sheet of parchment toward him.
 
-ANTISTES<br />Then there remains the question of your firstborn.
+ANTISTES<br />Then there's the matter of your children.
 
-ELLIE<br />What question?
+ELLIE<br />What about them?
 
 ### PANEL 4
 
 INT. CORVARA TEMPLE - MORNING
 
-He looks directly at Ellie.
+He looks directly at Ellie. He believes the odds are the same as for any other marriage and expects the nursery to stay empty.
 
-ANTISTES<br />If the two of you have a child with the gift, who do you suppose will teach it?
+ANTISTES<br />Any child who shows a connection to the spirit realm must be raised here.
 
-ANTISTES<br />The temple will raise your firstborn.
+ELLIE<br />And if they all do?
 
-ELLIE<br />Even if the child has no gift?
-
-ANTISTES<br />Even then.
+ANTISTES<br />All of them. But you needn't expect it, signorina. Children don't inherit these connections.
 
 ### PANEL 5
 
@@ -3445,6 +3445,10 @@ ELLIE<br />Come away, Aden.
 INT. CORVARA TOWNHOUSE - NIGHT
 
 Ellie has been turning the same spoon over and over in her fingers.
+
+ELLIE<br />He thinks we'll never have to give up a single child.
+
+ADEN<br />I wish I believed him.
 
 ELLIE<br />We could leave Corvara.
 
@@ -3484,7 +3488,7 @@ INT. CORVARA TOWNHOUSE - NIGHT
 
 A stick of chalk taps softly against the slate on the table. A single sentence has appeared. They both turn.
 
-SLATE: I could go with the child.
+SLATE: If they take a child, I could go too.
 
 ## PAGE 41J4
 
@@ -3506,7 +3510,7 @@ INT. CORVARA TOWNHOUSE - NIGHT
 
 An unseen hand wipes the slate with a cloth. The chalk rises and writes again. He watches the point move.
 
-SLATE: I've chosen.
+SLATE: I'll wait for one of yours.
 
 ### PANEL 3
 
@@ -3542,7 +3546,11 @@ INT. CORVARA TOWNHOUSE - DAWN
 
 He turns to face her. She is crying again.
 
-ELLIE<br />If they'll let her go with our baby, I'll agree.
+ELLIE<br />She can only go with one of them.
+
+ADEN<br />I know.
+
+ELLIE<br />If they'll let her stay with that child for life, I'll agree.
 
 ADEN<br />So will I.
 
@@ -3558,7 +3566,7 @@ INT. CORVARA TEMPLE - MORNING
 
 The Antistes reads the proposed terms twice.
 
-ANTISTES<br />You mean to send a spirit into my nursery?
+ANTISTES<br />If a child of yours comes here, you mean to send a spirit into my nursery?
 
 ELLIE<br />She means to go. We want your word that she can stay.
 
@@ -3568,9 +3576,9 @@ INT. CORVARA TEMPLE - MORNING
 
 The Antistes looks from one to the other.
 
-ANTISTES<br />And until then, my lord, you keep your magic.
+ANTISTES<br />And if none of your children show a connection? Do you mean to keep Ansa forever?
 
-ADEN<br />I have no choice. Ansa must have another child in her care before I can release her.
+ADEN<br />No. I'll release her as soon as she takes another child into her care. I can't do it sooner.
 
 ### PANEL 3
 
@@ -3578,7 +3586,7 @@ INT. CORVARA TEMPLE - MORNING
 
 Ellie holds the unsigned agreement down with two fingers.
 
-ELLIE<br />Wherever you send our firstborn, Ansa goes too. Write it down.
+ELLIE<br />Ansa goes with the first child you take from us. Wherever you send that child. Write it down.
 
 ANTISTES<br />For how long?
 
@@ -3590,7 +3598,7 @@ INT. CORVARA TEMPLE - MORNING
 
 The Antistes adds a line and turns the parchment toward them.
 
-ANTISTES<br />You will bring the child here yourselves. I shall witness the transfer.
+ANTISTES<br />If any of your children show a connection, you will bring them here yourselves. I'll witness the transfer when the time comes.
 
 ### PANEL 5
 
@@ -3598,7 +3606,7 @@ INT. CORVARA TEMPLE - MORNING
 
 Ellie signs. Aden signs beneath her. The Antistes presses his bronze seal into the wax below their names. The separate marriage register lies open beside it.
 
-ANTISTES<br />I'll marry you. But only because both your gifts will lie dormant once the spirits are gone.
+ANTISTES<br />I'll marry you. But only because your magic will lie dormant once the spirits are gone.
 
 ## PAGE 41K
 
@@ -3737,19 +3745,69 @@ INT. WARDEN'S HOUSE, CORVARA - EVENING
 
 A small carved wooden rattle hovers above the cradle rail in a quiet shimmer of firelit dust. The cradle rocks gently by itself. Ansa helps Aden settle the baby as she has so often helped him at home. Aden's bond with Ansa remains intact.
 
+## PAGE 43R
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** One morning in the Warden's house by Corvara's north gate. Ellie about 23 in gold, Aden about 33 in sea green with fine scars. Their young baby is awake, wrapped in the same yellow wool. Echo Ellie's childhood on 18.5. Establish the baby's own connection to the spirit realm before the visit to the temple. Ansa is still bound to Aden. No floating rattle, adult spell, wind or contact with the water. Keep the basin on a separate, steady table. The baby is held securely throughout.
+
+### PANEL 1
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Ellie is seated beside the washstand, her baby cradled in the crook of one arm. The tiny fist that always works free of the blanket opens toward an earthenware bowl. A little ring spreads across the water directly below it.
+
+### PANEL 2
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Ellie looks sharply toward the doorway.
+
+ELLIE<br />Ansa?
+
+ADEN (OFF)<br />She's up here with me. What is it?
+
+### PANEL 3
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Aden stands beside Ellie now. The baby's fist has closed. The water is perfectly still. Both adults' hands are well away from the bowl.
+
+ELLIE<br />Watch.
+
+### PANEL 4
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Repeat the composition of four-year-old Ellie's hand over the bowl on 18.5. This time it is the baby's little hand. The fingers uncurl. The same clear concentric ripples spread beneath them. Leave daylight between fingertips and water.
+
+### PANEL 5
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+Aden sits down beside her. Ellie folds the tiny hand in hers.
+
+ELLIE<br />I was four before I could do that.
+
+### PANEL 6
+
+INT. WARDEN'S HOUSE, CORVARA - MORNING
+
+They sit together in silence. The water settles. Ellie kisses the little fist.
+
 ## PAGE 43A
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The firstborn is a small baby in the familiar yellow blanket. No indication of the baby's magical ability. Ansa is invisible, evident only through touch, wind and the rattle. Aden remains bound to Ansa until she has taken the child into her care. Keep the rattle clear of the infant. Show the new charge before the release.
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. Aden remains bound to Ansa until she has taken the child into her care. Keep the rattle clear of the infant. Show the new charge before the release.
 
 ### PANEL 1
 
 INT. CORVARA TEMPLE NURSERY - MORNING
 
-CAPTION: WHEN THEY BROUGHT THEIR FIRSTBORN TO THE TEMPLE.
+CAPTION: WHEN THEY BROUGHT THE BABY TO THE TEMPLE.
 
-Ellie holds the baby against her shoulder. The nurse waits beside a cradle. The Antistes has brought his bronze seal and the signed agreement. The wax impression beneath the signatures is the one made before the wedding.
+Ellie holds the baby against her shoulder. The nurse waits beside a cradle. The Antistes has brought his bronze seal and the signed agreement. He regards the tiny child with genuine surprise. The wax impression beneath the signatures is the one made before the wedding.
 
 ### PANEL 2
 
@@ -3795,7 +3853,7 @@ ADEN<br />Thank you.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The firstborn is a small baby in the familiar yellow blanket. No indication of the baby's magical ability. Ansa is invisible, evident only through touch, wind and the rattle. After the transfer. A bowl of still water recalls Ellie's childhood. Show the result for both adults, never test the child. The child stays here with the nurse and Ansa.
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. After the transfer. A bowl of still water recalls Ellie's childhood. Show the result for both adults, never test the child. The child stays here with the nurse and Ansa.
 
 ### PANEL 1
 
@@ -3809,7 +3867,7 @@ INT. CORVARA TEMPLE NURSERY - MORNING
 
 Ellie takes her turn. Her fingers hover above the surface in the same gesture she made at four. No ripples.
 
-ANTISTES<br />Both gifts dormant, now that your spirits are gone.
+ANTISTES<br />Neither of you can stir the water now. Your magic lies dormant.
 
 ### PANEL 3
 
