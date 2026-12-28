@@ -874,7 +874,7 @@ The library door stands open a hand's breadth. From the dark stairwell Aden look
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Silent. Moments after 15.5 in the same circular library. Ellie 22, dark waves, plain gold dress, untrained. Aden 32, sea-green cloak, grey stone and olive bark on jaw and forearms. Cold light before dawn. The little saucer barely clears the candle stub. Only one corner of a paper leaf in the thick borrowed primer catches. Keep the plain charcoal notebook separate and intact. No magic, dialogue, sound effects or captions.
+**Continuity and composition:** Silent. Moments after 15.5 in the same circular library. Ellie 22, dark waves, plain gold dress, untrained. Aden 32, sea-green cloak, grey stone and olive bark on jaw and forearms. Cold light before dawn. The little saucer barely clears the candle stub. The shield she used on the stairs is set aside on the far end of the desk. Only one corner of a paper leaf in the thick borrowed primer catches. Keep the plain charcoal notebook separate and intact. No magic, dialogue, sound effects or captions.
 
 ### PANEL 1
 
@@ -910,7 +910,7 @@ They peer down at the reopened, extinguished book. A small black scallop is miss
 
 INT. LIGHTHOUSE LIBRARY - PRE-DAWN
 
-Aden slides the little saucer a good handspan away. Ellie follows it with her eyes. Without moving the candle back, she pulls the book toward it again. He stops the book with one stone finger. She looks up at him.
+Aden slides the little saucer a handspan away. Ellie squints at the book, now in shadow. His stone finger stops the book as she edges it toward the light again. She looks up at him.
 
 ## PAGE 16
 
@@ -1140,7 +1140,7 @@ Silent. Both have put the day's work aside. The hearth is lit; two supper plates
 
 INT. LIGHTHOUSE STUDY - SUPPER
 
-Ellie pours the wine. Aden has turned the harbor chart so she can read it. He sets his knife across the mouth of the north quay.
+Ellie sets the unopened wine bottle aside. Aden has turned the harbor chart so she can read it. He sets his knife across the mouth of the north quay.
 
 ADEN<br />Where would your father put the dredger?
 
@@ -1168,7 +1168,7 @@ ADEN<br />Your father berths on the other side.
 
 INT. LIGHTHOUSE STUDY - SUPPER
 
-She takes a sip. He catches on.
+She eats the crumb. He catches on.
 
 ELLIE<br />You see why I asked.
 
@@ -1432,7 +1432,7 @@ ELLIE<br />I thought I heard the plates.
 
 INT. LIGHTHOUSE STUDY - DUSK
 
-Ellie pulls his chair beside hers as he closes the door. The last sunlight has barely touched the high window.
+Ellie pulls his chair beside hers as he closes the door. Her open book shows a ship at sea with a thread trailing through the waves. No readable text. The last sunlight has barely touched the high window.
 
 ADEN<br />So did I.
 
@@ -1446,7 +1446,7 @@ Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, hum
 
 EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
-CAPTION: ON THE FOURTH DAY AFTER THAT SUPPER.
+CAPTION: FOUR DAYS AFTER THE AUDIT.
 
 ADEN<br />I sent your father a letter the day after we went through those accounts.
 
@@ -2108,7 +2108,7 @@ Ellie between Clara in white and Bianca in pink, all three wearing black ribbons
 
 INT. CORVARA TOWNHOUSE - DUSK
 
-On the table beside the folded notarial bond lie Aden's research books. Ellie has reached the very last leaf. She puts her finger on a passage and turns with a sudden eager smile toward the chair beside her.
+On the table beside the folded notarial bond lie Aden's research notebooks. Ellie has reached the very last leaf of the top notebook. She puts her finger on a passage and turns with a sudden eager smile toward the chair beside her.
 
 ### PANEL 3
 
@@ -2250,13 +2250,13 @@ A stick of chalk hangs in the air beside Aden's slate. Ansa has copied the air-c
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, gold, dark waves, black mourning ribbon at wrist. Aden 32, sea green, stone jaw, stiffening left hand. Ansa is invisible except for light, chalk or air movement. No view of town. First night back. The overturned practice cup, charcoal slate and Ansa’s bridge diagram remain. The paper marker comes from Ellie’s night at home. Keep the scar closed.
+**Continuity and composition:** Ellie 22, gold, dark waves, black mourning ribbon at wrist. Aden 32, sea green, stone jaw, stiffening left hand. Ansa is invisible except for light, chalk or air movement. No view of town. First night back. The overturned practice cup, charcoal slate and Ansa’s bridge diagram remain. The paper marker comes from Ellie’s night at home. She marked a warning about a failing grip in his old notes, before they devised Ansa’s bridge. Keep the scar closed.
 
 ### PANEL 1
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
 
-Aden has got as far as the door. He comes back and lays a leaf of his notes flat beneath the lamp.
+Aden has got as far as the door. He comes back and opens his research notebook at the slip of paper Ellie put there in Corvara.
 
 ADEN<br />Ellie. There's something I'd sooner you didn't see.
 
@@ -2304,7 +2304,7 @@ ELLIE<br />Thank you for telling me. Sit down. I think I know how to warn you be
 
 INT. LIGHTHOUSE LIBRARY - EVENING
 
-CAPTION: WHILE THEY PRACTICED...
+CAPTION: OVER THE NEXT TEN DAYS...
 
 Ellie floats a thread of gold light just above the water. Aden watches the water rock against the rim.
 
@@ -2354,7 +2354,7 @@ EXT. LIGHTHOUSE GARDEN TERRACE - AFTERNOON
 
 COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid color.
 
-CAPTION: TEN DAYS LATER.
+CAPTION: TWO DAYS BEFORE THE WINTER SETTLEMENT.
 
 Cold wind sweeps the terrace. Aden sits on a low stone bench beside an ordinary coastal briar, grey limestone now plating his left shoulder and locking his left hand nearly rigid. Beside him, Ellie kneels with a sharp pruning knife, damp clay and strips of waxed linen. A fresh rose cutting with a tapered stem lies across her knee.
 
@@ -2868,7 +2868,7 @@ CAPTION: THE WARDEN'S HOUSE, BY THE NORTH GATE.
 
 Same approach as on page 9. The bronze dolphin knocker on the green door is freshly polished. The market arch is just beyond. The shutters now stand wide. Frame Aden through the lit ground-floor study window, down to his feet under the desk.
 
-Aden has unfolded the invitation. Beside him a tedious spread of accounts. Under the desk his feet are already trying out the steps.
+Aden has unfolded the invitation tucked inside Ellie's letter. Beside him a tedious spread of accounts. Under the desk his feet are already trying out the steps.
 
 ## PAGE 41B
 
@@ -3262,7 +3262,7 @@ INT. CORVARA TOWNHOUSE - SUPPER
 
 CAPTION: THE NEXT EVENING.
 
-Aden stands in the door with a new brass candlestick on a comically broad drip tray. Ellie holds the door wide.
+Aden stands in the door with a new brass candlestick on a comically broad drip tray and a book tucked under his other arm. The tray repeats the wide circle of the saucer he left in the library. Ellie holds the door wide.
 
 ELLIE<br />Are you expecting me to set fire to something?
 
@@ -3274,7 +3274,7 @@ INT. CORVARA TOWNHOUSE - SUPPER
 
 CAPTION: BY THE LAST DARK MOON OF WINTER...
 
-On a later visit, supper is long over. The candle has burned low in its brass holder. They sit side by side with a well-thumbed book between them.
+On a later visit, supper is long over. The candle has burned low in its brass holder. They sit side by side with a well-thumbed book between them. This time the broad tray keeps the pages well clear of the flame.
 
 ELLIE<br />If I marry you, where shall we live?
 
@@ -3308,7 +3308,7 @@ ADEN<br />At my house by the north gate.
 
 ELLIE<br />The one with the dolphin on the door? I used to wonder why nobody ever opened the shutters.
 
-ADEN<br />I opened every one of them the evening I came home.
+ADEN<br />The evening of the settlement I went home and opened every one of them.
 
 ### PANEL 6
 
@@ -3328,7 +3328,9 @@ INT. CORVARA TEMPLE - MORNING
 
 The Antistes has set his pen down across the blank line in the marriage register.
 
-ANTISTES<br />I have a letter here in which you tell me it would take a second mage to get you out of that lighthouse.
+ANTISTES<br />You spent seven years trying to undo that binding. Then you walked into the guildhall.
+
+ANTISTES<br />Someone helped you.
 
 ANTISTES<br />Who was it?
 
@@ -3340,7 +3342,7 @@ Aden starts to speak. Ellie lays a hand on his.
 
 ELLIE<br />I helped him.
 
-ANTISTES<br />And where is your spirit now, signorina?
+ANTISTES<br />What spirit woke your gift, signorina?
 
 ### PANEL 3
 
@@ -3348,7 +3350,9 @@ INT. CORVARA TEMPLE - MORNING
 
 She meets his eyes.
 
-ELLIE<br />The spirit was in my father's cat, Boots. He died when I was a little girl. The spirit went with him.
+ELLIE<br />The one in my father's cat, Boots. When I was four, I could stir water without touching it.
+
+ELLIE<br />When Boots died, the spirit went with him. After that I could still see magic.
 
 ### PANEL 4
 
@@ -3356,9 +3360,9 @@ INT. CORVARA TEMPLE - MORNING
 
 The Antistes looks to Aden.
 
-ANTISTES<br />Then how did she manage it?
+ANTISTES<br />Seeing a binding is one thing. How did she undo it?
 
-ADEN<br />Ansa held the bridge between us. Ellie could work through her.
+ADEN<br />Ansa lent her the strength to work it. She held the bridge between us.
 
 ### PANEL 5
 
@@ -3368,7 +3372,7 @@ He shuts the book.
 
 ANTISTES<br />So long as you have Ansa, there are two mages in your house.
 
-ADEN<br />I can give Ansa up as soon as she finds another child. Would you marry us then?
+ADEN<br />I can give Ansa up once she's taken another child into her care. Would you marry us then?
 
 ## PAGE 41J2
 
@@ -3434,7 +3438,7 @@ ELLIE<br />Come away, Aden.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ansa is invisible. She writes with floating chalk on a slate as on 32. Letter her words on the slate only, no speech balloon. Brass candlestick with broad tray. The lamp burns low over supper for two, untouched. No child present. Only Ellie and Aden speak.
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ansa is invisible. She writes with floating chalk on a slate as on 32. Letter her words on the slate only, no speech balloon. Brass candlestick with broad tray. The candle burns low over supper for two, untouched. No child present. Only Ellie and Aden speak.
 
 ### PANEL 1
 
@@ -3486,7 +3490,7 @@ SLATE: I could go with the child.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ansa is invisible. She writes with floating chalk on a slate as on 32. Letter her words on the slate only, no speech balloon. Brass candlestick with broad tray. Same night. First light by the last panel. Show only the current slate message each time. The promise is Ansa’s to make.
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ansa is invisible. She writes with floating chalk on a slate as on 32. Letter her words on the slate only, no speech balloon. Brass candlestick with broad tray. Same night. First light reaches the shutters in panel 5. Show only the current slate message each time. The promise is Ansa’s to make.
 
 ### PANEL 1
 
@@ -3500,7 +3504,7 @@ ADEN<br />You could choose any child, Ansa. You've nearly ninety years of servic
 
 INT. CORVARA TOWNHOUSE - NIGHT
 
-The chalk wipes the slate and writes again. He watches the point move.
+An unseen hand wipes the slate with a cloth. The chalk rises and writes again. He watches the point move.
 
 SLATE: I've chosen.
 
@@ -3524,7 +3528,7 @@ SLATE: I promise you both. I will watch over your child from cradle to grave.
 
 ### PANEL 5
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVARA TOWNHOUSE - DAWN
 
 Dawn at the shutters. They sit hand in hand. The chalk rests on the table.
 
@@ -3534,7 +3538,7 @@ ELLIE<br />I know.
 
 ### PANEL 6
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVARA TOWNHOUSE - DAWN
 
 He turns to face her. She is crying again.
 
@@ -3592,7 +3596,7 @@ ANTISTES<br />You will bring the child here yourselves. I shall witness the tran
 
 INT. CORVARA TEMPLE - MORNING
 
-Ellie signs. Aden signs beneath her. The Antistes opens the marriage register.
+Ellie signs. Aden signs beneath her. The Antistes presses his bronze seal into the wax below their names. The separate marriage register lies open beside it.
 
 ANTISTES<br />I'll marry you. But only because both your gifts will lie dormant once the spirits are gone.
 
@@ -3745,7 +3749,7 @@ INT. CORVARA TEMPLE NURSERY - MORNING
 
 CAPTION: WHEN THEY BROUGHT THEIR FIRSTBORN TO THE TEMPLE.
 
-Ellie holds the baby against her shoulder. The nurse waits beside a cradle. The Antistes has brought the agreement with its bronze seal.
+Ellie holds the baby against her shoulder. The nurse waits beside a cradle. The Antistes has brought his bronze seal and the signed agreement. The wax impression beneath the signatures is the one made before the wedding.
 
 ### PANEL 2
 
@@ -3781,7 +3785,7 @@ The rattle rises above the table. A faint white shimmer settles close around the
 
 INT. CORVARA TEMPLE NURSERY - MORNING
 
-Only now does Aden speak. The last blue thread slips from his fingers. The cradle goes on rocking.
+Only now does Aden speak. As he releases her, the last blue thread slips from his fingers. The cradle goes on rocking.
 
 ADEN<br />Then I release you, Ansa.
 
@@ -3811,7 +3815,7 @@ ANTISTES<br />Both gifts dormant, now that your spirits are gone.
 
 INT. CORVARA TEMPLE NURSERY - MORNING
 
-He presses the seal into wax.
+He seals the record of the handoff on a new line below the original agreement. Both wax impressions remain visible.
 
 ANTISTES<br />You've kept your word, my lord.
 
