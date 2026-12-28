@@ -1190,7 +1190,7 @@ Ellie looks directly at Aden across the table, level and unsmiling. At the menti
 
 ELLIE<br />How did you escape the temple? I thought they took every child with a gift.
 
-ADEN<br />(frostily)<br />My father saw to it they never found out.
+ADEN<br />(frostily)<br />My father kept my gift a secret while I was growing up.
 
 ### SHEET 18.5
 
@@ -1280,37 +1280,45 @@ Aden sets down his glass.
 
 ADEN<br />The temple is motivated to use very specific reasoning.
 
+ADEN<br />Its job is to keep the great houses in check. Imagine one of them raising six mages strong enough to turn back a Leviathan.
+
 ### PANEL 3
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-She waits. He gestures toward the harbor accounts between them.
+Ellie glances down at the Warden's dispatches between them.
 
-ADEN<br />The temple's job is to keep the great houses in check. Suppose one of them could raise six mages strong enough to turn back a Leviathan.
+ELLIE<br />Then how did you get to be Lord Warden of Corvara if you were hiding from the temple?
+
+ADEN<br />The Crown appointed me before the Leviathan came. Until then, nobody at court knew I was a mage.
 
 ### PANEL 4
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-Ellie looks straight at him.
+Ellie looks straight at him. Aden turns one of the letters over in his hand.
 
-ELLIE<br />How much say would the temple have in who ran Corvara?
+ELLIE<br />But everybody knows you killed the Leviathan!
 
-ADEN<br />About as much as the city guard.
+ADEN<br />Yes. The prelates wrote to commend my decision to withdraw from court and spend the rest of my days in solitude.
 
 ### PANEL 5
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-She leans an elbow on the table.
+She leans forward. He meets her eyes, perfectly deadpan. Leave a beat after his answer.
 
-ELLIE<br />That explains why they'd rather nobody tried. What makes you think it would work?
+ELLIE<br />Didn't you tell them you couldn't leave?
+
+ADEN<br />That was their reply.
 
 ### PANEL 6
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-He counts off three on his fingers. Her eyes drop to his hand.
+Ellie sits back, considering that. Then she returns to the question he sidestepped. He counts off three on his fingers. Her eyes drop to his hand.
+
+ELLIE<br />You still haven't told me why you think the gift runs in families.
 
 ADEN<br />My father used to show me the temple registers. The same families turn up again and again.
 
