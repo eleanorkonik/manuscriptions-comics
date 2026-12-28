@@ -35,7 +35,7 @@ On 9.1 Ellie passes the shuttered Warden's house inside Corvara's north market g
 
 ## The handoff
 
-Use “connection to the spirit realm” for the underlying ability. Distinguish perception from working magic with a spirit’s help.
+Use “connection to the spirit realm” for the underlying ability. On 19S, tasting truffle and Clara and Mama tasting soap in cilantro illustrate differences in perception. Seeing a spirit comes naturally to some people. Working magic with one takes instruction. Ellie does not reveal her own perception at supper.
 
 Boots was Tommaso’s cat. The spirit left when Boots died. Ellie could still perceive magic and follow the cord. At the lighthouse Ansa enabled active work, including the bridge. The Antistes infers help from the public return. Ellie names herself. The prelates’ letter about retirement never identified a second mage. The Antistes seals the agreement before the wedding and confirms the handoff separately in the nursery. The couple’s magic lies dormant once both spirits have gone. The thread slips free and the Antistes records the transfer without a test. The practice cup in 31–32B is solely a lesson in coordination. Aden cannot release Ansa until she finds and takes another child into her care. A promise, a marriage and a birth are each insufficient. On 43A the parents bring the baby to the temple because the baby can see Ansa on 43R. Ansa takes charge of that child before Aden releases her. Show the cradle rocking before and after his thread disappears. Ansa stays with the baby when the parents leave on 43B. Keep the soul caption here.
 
