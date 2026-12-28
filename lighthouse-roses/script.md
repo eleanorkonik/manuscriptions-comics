@@ -1816,7 +1816,7 @@ ELLIE<br />In fourteen days the guild can take control of the firm's warehouse. 
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22 in gold, face red from grief; Aden's human face and bark/stone plates on jaw and arms, fresh limestone creeping up his neck under sea-green wool. Both stay inside the yard during the conversation. Ellie chooses her father's funeral, then speaks her talent aloud for the first time. Her three lines in panel 2 come in order, with room for the emotional beat between them. Aden names the concrete risk. Both stop short of declaring love; his bark-ridged right hand cups her face, then forehead kiss. No romantic caption or premature cure; they still have fourteen days.
+**Continuity and composition:** Ellie 22 in gold, face red from grief; Aden's human face and bark/stone plates on jaw and arms, fresh limestone creeping up his neck under sea-green wool. Both stay inside the yard during the conversation. Ellie proposes the guarantor herself. She opens panel 1 from just out of frame. Give the three short replies in panel 2 distinct tails. His question in panel 3 follows her hint. Both stop short of declaring love; his bark-ridged right hand cups her face, then forehead kiss. No romantic caption or premature cure; they still have fourteen days.
 
 ### PANEL 1
 
@@ -1826,7 +1826,11 @@ COLOR: Ellie gold; Aden sea green.
 
 Aden stares down at her, grim.
 
-ADEN<br />What do you expect me to do? The lighthouse is in Corvara's district. I qualify as a resident patron. I can't get past my own gate!
+ELLIE (OFF)<br />You could post the bond.
+
+ADEN<br />I'd have to appear in person.
+
+ELLIE (OFF)<br />I know.
 
 ### PANEL 2
 
@@ -1834,11 +1838,11 @@ EXT. LIGHTHOUSE YARD - MORNING
 
 Ellie stands at the gate with both hands flat against the front of Aden's sea-green wool coat. Her eyes are still red from crying. She lifts her chin to look him in the face.
 
-ELLIE<br />I'll go to Papa's funeral. Then I'm coming back. I've left his home for good.
+ELLIE<br />You said you needed another mage.
 
-ELLIE<br />I have the talent.
+ADEN<br />Yes.
 
-ELLIE<br />Stop leaving me primers in the dark. Teach me how to break this curse.
+ELLIE<br />Would an untrained one do?
 
 ### PANEL 3
 
@@ -1846,9 +1850,11 @@ EXT. LIGHTHOUSE YARD - MORNING
 
 Close on Aden's face, torn between fear for her and the plain truth of their clock.
 
-ADEN<br />I'd give every acre I own to walk through that gate with you. If we get this wrong, it'll burn straight through you.
+ADEN<br />You saw the knot, didn't you?
 
-ELLIE<br />Then teach me properly. I'm not burying two men in one winter.
+ELLIE<br />I saw the whole cord. I followed it here from Corvara.
+
+ADEN<br />Why didn't you tell me?
 
 ### PANEL 4
 
@@ -1858,15 +1864,21 @@ Aden cups the side of Ellie's face with his bark-ridged right hand. Tears have s
 
 ELLIE<br />Boots told me once I admitted to magic I'd never see Papa again. I've been afraid to say it since I was four.
 
-ADEN<br />He saw that you'd be parted, Ellie. You didn't cause it by saying those words.
+ADEN<br />Oh, Ellie.
 
 ### PANEL 5
 
 EXT. LIGHTHOUSE YARD - MORNING
 
-He leans down and kisses her forehead, then rests his brow against hers beneath the dripping olive branches.
+She speaks first. He leans down and kisses her forehead, then rests his brow against hers beneath the dripping olive branches.
 
-ADEN<br />Fourteen days, then. Come back as soon as you can. Bring your charcoal and a pruning knife.
+ELLIE<br />When I come back from the funeral, will you teach me?
+
+ADEN<br />If we get this wrong, it'll burn straight through you.
+
+ELLIE<br />Then teach me properly. I'm not burying two men in one winter.
+
+ADEN<br />Bring your charcoal and a pruning knife.
 
 ## PAGE 30A
 
