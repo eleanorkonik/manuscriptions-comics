@@ -3793,7 +3793,7 @@ CAPTION: She would stay with this child from cradle to grave. When her service w
 
 INT. LIGHTHOUSE KITCHEN - NIGHT
 
-The kitchen door stands open. Aden carries in their travel bags and sets the small counting-house cashbox down just inside the door. Ellie has stopped just inside. The wooden cradle stands empty beside the cold hearth.
+The kitchen door stands open. Aden carries in their travel bags. Ellie has stopped just inside. The wooden cradle stands empty beside the cold hearth.
 
 ### PANEL 2
 
@@ -3811,6 +3811,6 @@ Their hands find each other on the arm of her chair. Both turn toward the open d
 
 INT. LIGHTHOUSE KITCHEN - NIGHT
 
-A new cat has walked in and settled itself on the counting-house cashbox beside the door, just as Boots once did. A young, long-legged ginger cat with a white blaze and four ginger paws, quite distinct from the old scarred torbie. It looks straight at them. No glow. No one speaks. End here.
+From inside the kitchen, looking out. A young, long-legged ginger cat sits on the stone doorstep just outside the open door. The light from the hearth catches its white blaze and four ginger paws. It looks straight at them. Keep the cradle out of this panel. No glow. No one speaks. End here.
 
 END.
