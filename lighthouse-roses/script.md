@@ -1530,7 +1530,7 @@ ADEN<br />Yes.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words.
 
-**Continuity and composition:** Five-panel wordless flashback (except one establishing caption in Panel 1) set seven winters before the main story. Aden is uncursed human in dark sea-green wool until Panel 5. Ansa appears only as a faint translucent pale-white wind-shimmer, never a solid person. Mermaids have scaled fish-tails swimming in the storm swells.
+**Continuity and composition:** Five-panel flashback set seven winters before the main story, narrated by present-day Aden telling Ellie what happened. Aden is uncursed human in dark sea-green wool until Panel 5. Ansa appears only as a faint translucent pale-white wind-shimmer, never a solid person. Mermaids have scaled fish-tails swimming in the storm swells.
 
 ### PANEL 1
 
@@ -1540,11 +1540,15 @@ CAPTION: SEVEN WINTERS AGO.
 
 A colossal, barnacle-scaled sea-dragon Leviathan surges up the storm-tossed deep-water channel toward Corvara's distant merchant sails, mermaid silhouettes darting in the foam ahead of it.
 
+ADEN (CAPTION)<br />It came up the deep-water channel at dusk, driven off the outer reefs straight for the harbor chain.
+
 ### PANEL 2
 
 EXT. LIGHTHOUSE HEADLAND ROCKS - STORM
 
 Uncursed human Aden in dark sea-green wool stands on the dark rocky headland beneath the lighthouse, Ansa's faint pale-white translucent wind-shimmer beside him carrying his signal out over the surf.
+
+ADEN (CAPTION)<br />The mermaids couldn't kill it alone—so Ansa carried my word out over the surf to her sisters.
 
 ### PANEL 3
 
@@ -1552,17 +1556,23 @@ EXT. HEADLAND SWELLS - STORM
 
 Mermaid sisters flash and call through the foaming swells, peeling the sea-dragon away from the distant sails and round the rocky point.
 
+ADEN (CAPTION)<br />They sang and flashed through the swells to peel it away from the ships and round the headland.
+
 ### PANEL 4
 
 EXT. LIGHTHOUSE SHOALS - STORM
 
 Aden drives a blinding spear of blue magic from his outstretched hands into the Leviathan as it crashes onto the lighthouse shoals amid towering spray.
 
+ADEN (CAPTION)<br />I met it on the shoals below us with everything I had.
+
 ### PANEL 5
 
 EXT. LIGHTHOUSE SHOALS - STORM
 
 The dying Leviathan unleashes a green-grey blast of cursed mist that slams into both kneeling Aden and Ansa's pale translucent shimmer, grey limestone and olive bark creeping across Aden's forearm.
+
+ADEN (CAPTION)<br />Its dying breath locked me to these rocks—and caught Ansa beside me.
 
 ## PAGE 19A
 
