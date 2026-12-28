@@ -1058,6 +1058,54 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Silent. Both have put the day's work aside. The hearth is lit; two supper plates and a stoppered bottle stand on the table. Aden sets the day's dispatches face up on the table rather than hiding them, then gestures for Ellie to take her place. She settles into the chair and reaches for the wine. Their shared work has made the room feel inhabited by two people.
 
+## PAGE 17C
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Same first shared supper after the audit. Face-up dispatches, fish, wine, hearth. No spellcasting. End on their shared amusement.
+
+### PANEL 1
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+Ellie pours the wine. Aden has turned the harbor chart so she can read it. He sets his knife across the mouth of the north quay.
+
+ADEN<br />Where would your father put the dredger?
+
+ELLIE<br />Do you want his answer or mine?
+
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+He slides the knife across to her, handle first.
+
+ADEN<br />Yours.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+She lays the knife along the inner wall. A crumb stands for a ship.
+
+ELLIE<br />Here. The little boats can unload while the men dig.
+
+ADEN<br />Your father berths on the other side.
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+She takes a sip. He catches on.
+
+ELLIE<br />You see why I asked.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - SUPPER
+
+Aden laughs outright. Ellie watches, delighted by the sound. In the foreground a second bread crumb sails serenely past the knife on a faint breath of air. No visible hand.
+
 ## PAGE 18
 
 **Production layout:** Two portrait sheets: panels 1–4 (present-day supper), then panel 5 (flashback). Preserve the script heading and panel identifiers.
@@ -1128,7 +1176,7 @@ BOOTS<br />Never let anyone know you can see it until you have left your father'
 
 ## PAGE 19
 
-**Production layout:** Two portrait sheets: panels 1–2 (supper conversation), then panels 3–5 (gallery four days later). Preserve the panel identifiers.
+**Production layout:** Three portrait sheets: panels 1–2 (supper), insert 19B (three evenings), then panels 3–5 (gallery on the fourth day after supper). Preserve the panel identifiers.
 
 ### SHEET 19.1–2
 
@@ -1160,6 +1208,62 @@ ELLIE<br />You don't think it breeds true every time, though. Even with two tale
 
 ADEN<br />No. A man can have three daughters and only one with the gift. Then it turns up in a grandchild whose mother never showed a trace of it. I think it runs in families. Most of my fellow mages disagree.
 
+### SHEET 19B
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Three successive evenings after the conversation about children. Repeat the angle on the hearth with the chairs drawing closer. Ansa is an almost invisible glimmer. No visible magic from Ellie.
+
+### PANEL 1
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+CAPTION: THE NEXT EVENING.
+
+Aden waits over two covered plates. He looks up at the opening door. Only a floating salt cellar comes in.
+
+ADEN<br />Oh. It's you.
+
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+The salt cellar tips a very deliberate little heap onto his sleeve.
+
+ADEN<br />I beg your pardon.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STAIR - DUSK
+
+CAPTION: THE EVENING AFTER THAT.
+
+In the library doorway Ellie has been waiting with a finger in her primer. Down the stair Aden is still reading a dispatch. She leans out.
+
+ELLIE<br />Is the harbor on fire?
+
+ADEN<br />No.
+
+ELLIE<br />Then come and eat.
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+CAPTION: BY THE THIRD EVENING...
+
+Both arrive at the study door together, each carrying an open book for the other. The table beyond is still bare.
+
+ELLIE<br />I thought I heard the plates.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+He holds the door for her. Beyond them the last sunlight has barely touched the high window.
+
+ADEN<br />So did I.
+
 ### SHEET 19.3–5
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
@@ -1170,7 +1274,7 @@ Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, hum
 
 EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
-CAPTION: FOUR DAYS LATER.
+CAPTION: ON THE FOURTH DAY AFTER THAT SUPPER.
 
 ADEN<br />I sent your father a letter the day after we went through those accounts. I've set aside part of my own rents for you and your sisters. Whatever happens to him, you'll have enough to live on.
 
@@ -1333,6 +1437,56 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 Back to the present. Close on Aden's face in the lantern light, raw with guilt, making no excuse for himself.
 
 ADEN<br />I was trying to help. But I didn't expect him to pick the roses. I doomed him.
+
+## PAGE 22A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Ellie in gold cloak with lantern, Aden in open-throated sea-green shirt. The three cut roses stay in the basin. Her fingertips are white with frost. First drops of rain only.
+
+### PANEL 1
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+He reaches for her frostbitten fingers. She takes a step back.
+
+ELLIE<br />When I asked you for a book on curses, did you know which three roses he'd picked?
+
+ADEN<br />Yes.
+
+### PANEL 2
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+Close on her white fingertips against the lantern handle.
+
+ELLIE<br />And when we sat up till the fire went out, looking for a curse that travels over water?
+
+### PANEL 3
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+His hand falls.
+
+ADEN<br />I meant to tell you that night.
+
+ELLIE<br />What stopped you?
+
+### PANEL 4
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+He looks up at the warm study window.
+
+ADEN<br />You'd set my chair beside yours.
+
+### PANEL 5
+
+EXT. LIGHTHOUSE ROSE GARDEN - NIGHT
+
+She follows his gaze. Their two chairs are just visible through the glass.
+
+ELLIE<br />I could have spent those nights with Papa.
 
 ## PAGE 23
 
@@ -1662,7 +1816,7 @@ ELLIE<br />In fourteen days the guild can take control of the firm's warehouse. 
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22 in gold, face red from grief; Aden's human face and bark/stone plates on jaw and arms, fresh limestone creeping up his neck under sea-green wool. Both stay inside the yard during the conversation. Ellie chooses her father's funeral, then speaks her talent aloud for the first time. Her three lines in panel 2 come in order, with room for the emotional beat between them. Aden declares love and the concrete risk before she answers; his bark-ridged right hand cups her face, then forehead kiss. No romantic caption or premature cure; they still have fourteen days.
+**Continuity and composition:** Ellie 22 in gold, face red from grief; Aden's human face and bark/stone plates on jaw and arms, fresh limestone creeping up his neck under sea-green wool. Both stay inside the yard during the conversation. Ellie chooses her father's funeral, then speaks her talent aloud for the first time. Her three lines in panel 2 come in order, with room for the emotional beat between them. Aden names the concrete risk. Both stop short of declaring love; his bark-ridged right hand cups her face, then forehead kiss. No romantic caption or premature cure; they still have fourteen days.
 
 ### PANEL 1
 
@@ -1692,9 +1846,9 @@ EXT. LIGHTHOUSE YARD - MORNING
 
 Close on Aden's face, torn between fear for her and the plain truth of their clock.
 
-ADEN<br />I love you, Ellie. I'd give every acre I own to walk through that gate with you. If we get this wrong, it'll burn straight through you.
+ADEN<br />I'd give every acre I own to walk through that gate with you. If we get this wrong, it'll burn straight through you.
 
-ELLIE<br />I love you, you stubborn block of limestone. I'm not burying two men in one winter.
+ELLIE<br />Then teach me properly, you stubborn block of limestone. I'm not burying two men in one winter.
 
 ### PANEL 4
 
@@ -1713,6 +1867,42 @@ EXT. LIGHTHOUSE YARD - MORNING
 He leans down and kisses her forehead, then rests his brow against hers beneath the dripping olive branches.
 
 ADEN<br />Fourteen days, then. Come back as soon as you can. Bring your charcoal and a pruning knife.
+
+## PAGE 30A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:**  Cut between Corvara and the lighthouse, two days apart on foot. Ellie 22, dark waves, gold dress and black ribbon. Aden 32, sea green, stone and bark on jaw and arms. No tower visible from town. No spoken words.
+
+### PANEL 1
+
+EXT. CORVARA BURIAL GROUND - AFTERNOON
+
+Ellie between Clara in white and Bianca in pink, all three wearing black ribbons. The last spadeful of earth falls. Ellie has a sister's hand in each of hers.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - DUSK
+
+On the table beside the folded notarial bond lie Aden's research books. Ellie has reached the very last leaf. She puts her finger on a passage and turns with a sudden eager smile toward the chair beside her.
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - DUSK
+
+The chair stands empty. Her smile fades. She tears a narrow strip from the edge of her notes and marks the place.
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+Aden eats alone. A single plate. The chair Ellie drew up beside his has been put back against the wall.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - DUSK
+
+Seen from the doorway, he has drawn the empty chair up beside him again.
 
 ## PAGE 31
 
@@ -1819,6 +2009,102 @@ ADEN<br />(a faint, wry smile)<br />Enough to see one more child all the way fro
 INT. LIGHTHOUSE LIBRARY - AFTERNOON
 
 A stick of chalk hangs in the air beside Aden's slate. Ansa has copied the air-circle from the woodcut into the gap between the two mages' circles and drawn a firm line connecting all three across the boundary.
+
+## PAGE 32A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, gold, dark waves, black mourning ribbon at wrist. Aden 32, sea green, stone jaw, stiffening left hand. Ansa is a faint pale shimmer. No view of town. First night back. The overturned practice cup, charcoal slate and Ansa’s bridge diagram remain. The paper marker comes from Ellie’s night at home. Keep the scar closed.
+
+### PANEL 1
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+Aden has got as far as the door. He comes back and lays a leaf of his notes flat beneath the lamp.
+
+ADEN<br />Ellie. There's something I'd sooner you didn't see.
+
+### PANEL 2
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+She recognizes her own torn paper marker.
+
+ELLIE<br />I was going to ask you about that.
+
+### PANEL 3
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+He lays his stone fingers over one of the two chalk circles.
+
+ADEN<br />If my hand locks before I let go, you'll feel me pulling you in. You can still break the bridge.
+
+ELLIE<br />What happens to you?
+
+### PANEL 4
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+He takes his hand away. The chalk circle beneath has been rubbed out.
+
+ADEN<br />What would have happened if you'd stayed in Corvara.
+
+### PANEL 5
+
+INT. LIGHTHOUSE LIBRARY - NIGHT
+
+Ellie shifts the lamp so they can both see. She draws his chair up beside hers.
+
+ELLIE<br />Thank you for telling me. Now sit down. I think I've found a way to give you some warning.
+
+## PAGE 32B
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, gold, dark waves, black mourning ribbon at wrist. Aden 32, sea green, stone jaw, stiffening left hand. Ansa is a faint pale shimmer. No view of town. A selection from the ten days of practice before the final graft lesson. A small cup of water, no curse or live rose. His right hand still moves freely. Blue for Aden, gold for Ellie. Ansa steadies a faint white bridge.
+
+### PANEL 1
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+CAPTION: OVER THE NEXT TEN DAYS...
+
+Ellie floats a thread of gold light just above the water. Aden watches the water rock against the rim.
+
+ELLIE<br />A pilot feels the shoal through the end of his pole. Try resting your current on mine. Lightly.
+
+### PANEL 2
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+A ripple sends a bead of water over the rim. Aden draws his blue thread back just before her gold one tightens.
+
+ADEN<br />There. I felt you pull before I saw it.
+
+### PANEL 3
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+Another evening. Both currents lie easy together on still water. Their fingers rest against opposite sides of the cup.
+
+ADEN<br />You can let go now.
+
+ELLIE<br />I did.
+
+### PANEL 4
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+They look down. Gold is gone. His blue light still curls round her fingertips.
+
+ADEN<br />Ah.
+
+### PANEL 5
+
+INT. LIGHTHOUSE LIBRARY - EVENING
+
+He withdraws the light. Ellie reaches across the little space and hooks her bare little finger round his. Hold on the two hands. Silent.
 
 ## PAGE 33
 
