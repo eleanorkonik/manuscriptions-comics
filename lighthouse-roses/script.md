@@ -1254,7 +1254,7 @@ BOOTS<br />Never let anyone know you can see it until you have left your father'
 
 ## PAGE 19
 
-**Production layout:** Four portrait sheets: panels 1–2 (supper), insert 19T (temple debate), insert 19B (three evenings), then panels 3–5 (gallery on the fourth day after supper). Preserve the panel identifiers.
+**Production layout:** Five portrait sheets: panels 1–2 (supper), insert 19T (temple debate), insert 19S (the senses), insert 19B (three evenings), then panels 3–5 (gallery on the fourth day after supper). Preserve the panel identifiers.
 
 ### SHEET 19.1–2
 
@@ -1368,17 +1368,63 @@ ADEN<br />Why would they? From their perspective it's a perfect solution to a ro
 
 ELLIE (THOUGHT)<br />No wonder Boots warned me not to say anything.
 
-### PANEL 7
+### SHEET 19S
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Continue the same supper. Ellie 22 in gold, dark waves. Aden 32 in sea green, stone and bark on jaw and forearms. Two supper plates, fish, bread, herb butter and face-up dispatches. Keep the room private. Ellie is testing an idea without admitting what she can see. No spell, spirit, vision or flashback. Let the reader notice the butter only when Aden offers the bread.
+
+### PANEL 1
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-Ellie sits back, considering that. Then she returns to the question he sidestepped. He counts off three on his fingers. Her eyes drop to his hand.
+Ellie sits back, considering what he told her about the temple. Then she returns to the question he sidestepped.
 
-ELLIE<br />You still haven't told me why you think it runs in families.
+ELLIE<br />You still haven't told me why you think a connection to the spirit realm runs in families.
 
 ADEN<br />My father used to show me the temple registers. The same families turn up again and again.
 
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+He counts off three on his fingers. Her eyes drop to his hand.
+
 ADEN<br />A man has three daughters. Only one can see spirits. Then one of her sisters has a child who can see them too.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+He passes her the last of the bread. She takes a bite.
+
+ADEN<br />Can you taste the truffle in the butter?
+
+ELLIE<br />There's truffle in the butter?
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+She examines the butter on the torn edge of the bread. He smiles.
+
+ADEN<br />I could taste it in the first mouthful. Some people can't taste it at all.
+
+ELLIE<br />Like cilantro. Clara says it tastes of soap. So did Mama.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Ellie puts the bread down. Her glance strays to the books beside them.
+
+ELLIE<br />So seeing a spirit is like tasting the truffle?
+
+ADEN<br />Yes. I can give you the recipe. I can't teach you to taste it.
+
+ELLIE<br />Then what did your father spend all those years teaching you?
+
+ADEN<br />How to work magic with one.
 
 ### SHEET 19B
 
