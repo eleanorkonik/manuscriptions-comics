@@ -108,7 +108,9 @@ CAPTION: SIX WEEKS LATER.
 
 Rain lashes the shuttered windows. CAPTAIN MORETTI, soaked, gaunt, and wearing a fresh bandage across his brow, stands inside the parlor holding his wool cap in both hands. Bianca, Clara, and Ellie face him across the hearth.
 
-MORETTI<br />We'd bought the silk and put out again when the gale caught us, signorine. The mainmast snapped halfway up. We couldn't repair her at sea. A passing carrack came alongside to take us off. She brought us straight back to Corvara.
+MORETTI<br />We'd bought the silk and put out again when the gale caught us, signorine. The mainmast snapped halfway up. We couldn't repair her at sea.
+
+MORETTI<br />A passing carrack came alongside to take us off. She brought us straight back to Corvara.
 
 ### PANEL 2
 
@@ -118,7 +120,9 @@ Clara clutches Bianca's arm, pale with dread. Ellie stands rigid beside the tabl
 
 BIANCA<br />Then where is my father?
 
-MORETTI<br />I told him, ‘I swear to you, sir, this ship will sink.’ He gave me leave to abandon her and ordered every man onto the carrack. Then he lashed himself to the wheel and refused to come with us.
+MORETTI<br />I told him, ‘I swear to you, sir, this ship will sink.’ He gave me leave to abandon her and ordered every man onto the carrack.
+
+MORETTI<br />Then he lashed himself to the wheel and refused to come with us.
 
 ### PANEL 3
 
@@ -176,7 +180,9 @@ INT. CORVARA COUNTING HOUSE - DAY
 
 The CHANDLER lays his bill and the reports of Captain Moretti and the captain of the carrack beside the fitting-out contract. ELLIE has the contract open under her hand.
 
-CHANDLER<br />These two captains' reports were enough for the harbor master to write your father dead. They're proof of the ship's loss under our contract, signorina. My fitting-out bill's due today.
+CHANDLER<br />These two captains' reports were enough for the harbor master to write your father dead.
+
+CHANDLER<br />They're proof of the ship's loss under our contract, signorina. My fitting-out bill's due today.
 
 ELLIE<br />Moretti saw the mainmast snap. By dawn both captains had lost sight of her in the squall. Neither saw her wrecked. Neither saw my father die.
 
@@ -272,7 +278,11 @@ INT. CORVARA COUNTING HOUSE - DAY
 
 The next morning. Through the counting-house doorway, Ellie watches Tommaso spread a coastal chart before two amazed MERCHANT PARTNERS. His finger rests on a narrow cove beneath the lighthouse headland, two days' walk north of Corvara by the winding cliff road. The chart is a close view of the coast, with the road following the bays and climbing inland around the steepest cliffs. The seawater extends off the edge of the chart toward the open ocean; show no enclosing shoreline that makes Corvara's sea into a landlocked lake. If a wider regional map is visible, a navigable strait leads out to the ocean and long-distance trade routes. The green illness cord runs from his ribs and out of the room toward the road north.
 
-TOMMASO<br />She's hard aground below the old lighthouse. Her keel's broken. The hold was dry when I left her. Send the underwriters' surveyor out with two lighters before the next dark moon tide. Have ox-teams waiting on our quay to haul the rest of the silk to the sheds.
+TOMMASO<br />She's hard aground below the old lighthouse. Her keel's broken. The hold was dry when I left her.
+
+TOMMASO<br />Send the underwriters' surveyor out with two lighters before the next dark moon tide.
+
+TOMMASO<br />Have ox-teams waiting on our quay to haul the rest of the silk to the sheds.
 
 ## PAGE 6
 
@@ -300,7 +310,11 @@ INT. TOWNHOUSE DINING ROOM - EVENING
 
 Tommaso sets his fork down, breathing shallowly. The yellow-green illness cord shines clearly at his ribs.
 
-TOMMASO<br />Clara, if he's any sense he'll ask you for the first dance. And if he asks me about your dowry, I can give him good news. The underwriters paid for the hull, less salvage. We've paid the chandler and the rent. Once we sell the silk and pay the lightermen, you and Bianca will have your dowries.
+TOMMASO<br />Clara, if he's any sense he'll ask you for the first dance. And if he asks me about your dowry, I can give him good news.
+
+TOMMASO<br />The underwriters paid for the hull, less salvage. We've paid the chandler and the rent.
+
+TOMMASO<br />Once we sell the silk and pay the lightermen, you and Bianca will have your dowries.
 
 ELLIE<br />Papa, you haven't touched your soup. You're shivering even by the fire.
 
@@ -354,7 +368,9 @@ ELLIE does not step aside from the doorway.
 
 ELLIE<br />Papa is alive. You have authority to carry on the business while he's ill.
 
-SECOND PARTNER<br />While he lives, yes. If he dies, the guild will put your share of the warehouse in trust unless a resident patron posts bond. Neither of us can put up that security.
+SECOND PARTNER<br />While he lives, yes. If he dies, the guild will put your share of the warehouse in trust unless a resident patron posts bond.
+
+SECOND PARTNER<br />Neither of us can put up that security.
 
 ### PANEL 3
 
@@ -870,7 +886,9 @@ COLOR: Ellie gold; Aden sea green; Ansa: translucent pale shimmer, no solid colo
 
 A uniformed PORT COURIER stands outside the low boundary wall, his horse's reins looped over one arm. He hands a leather dispatch pouch across the boundary stones to Aden. The kitchen window beside the gate stands open.
 
-COURIER<br />The syndics say the southern alum pit flooded after the rain at the last spring tide, Lord Warden. They want leave to raise the port toll two denari a cask. And Master Bellini on the council is grumbling again that a Warden who hasn't set foot in Corvara in seven years shouldn't be running the port by letter.
+COURIER<br />The syndics say the southern alum pit flooded after the rain at the last spring tide, Lord Warden. They want leave to raise the port toll two denari a cask.
+
+COURIER<br />And Master Bellini on the council is grumbling again that a Warden who hasn't set foot in Corvara in seven years shouldn't be running the port by letter.
 
 ### PANEL 2
 
@@ -878,13 +896,17 @@ EXT. LIGHTHOUSE GATE - MORNING
 
 Aden breaks the wax seal, scanning the letter with quick, practiced eyes, bark cracking faintly across his knuckles as he folds the parchment.
 
-ADEN<br />Tell Bellini I'm still Lord Warden until the Crown says otherwise. Tell the syndics I won't raise the toll. The eastern buyers would load down the coast instead. Pay the men working the pumps out of my share of the customs receipts. Send me the tally by the next spring tide.
+ADEN<br />Tell Bellini I'm still Lord Warden until the Crown says otherwise.
+
+ADEN<br />Tell the syndics I won't raise the toll. The eastern buyers would load down the coast instead.
+
+ADEN<br />Pay the men working the pumps out of my share of the customs receipts. Send me the tally by the next spring tide.
 
 ### SHEET 16.3–5
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Same morning and gate, same brown-uniformed courier outside with his horse, Aden inside the boundary in sea-green, Ellie at the kitchen window in gold. Allow room for the courier's offer and grave warning before Ellie declines; separate tails and preserve the geography. In the kitchen Ellie can see Ansa's faint pale-white translucent outline accompanying the flatbread; never a solid body. Match the previous sheet's faces, costumes and props, but vary angle, expression and gesture with the changing emotion. No visible Corvara or lighthouse beyond the immediate grounds.
+**Continuity and composition:** Same morning and gate, same brown-uniformed courier outside with his horse, Aden inside the boundary in sea-green, Ellie at the kitchen window in gold. Give Ellie a reply before the warning and a firm refusal after it; separate tails and preserve the geography. In the kitchen Ellie can see Ansa's faint pale-white translucent outline accompanying the flatbread; never a solid body. Match the previous sheet's faces, costumes and props, but vary angle, expression and gesture with the changing emotion. No visible Corvara or lighthouse beyond the immediate grounds.
 
 ### PANEL 3
 
@@ -894,7 +916,11 @@ Just inside the stones, Aden points to the kitchen window. The courier sits in t
 
 COURIER<br />Going down to Corvara, miss?
 
-COURIER<br />They call it the Leviathan's curse. People die if they stay up here too long. Shall I wait while you pack?
+ELLIE<br />I'd like to stay a few days. Is something wrong?
+
+COURIER<br />Haven't you heard of the Leviathan's curse? People die if they stay up here too long.
+
+COURIER<br />Shall I wait while you pack?
 
 ELLIE<br />No, thank you.
 
@@ -914,7 +940,9 @@ INT. LIGHTHOUSE KITCHEN - MORNING
 
 Ellie leans forward on her elbows, studying the grey stone ridges along his forearm where his sea-green sleeve is rolled back.
 
-ELLIE<br />Seven winters ago, when the Leviathan tried to break the harbor chain, people said the Warden drew it out to the headland and killed it. Then you retired from court. Or did you? Is that why you stayed inside the gate just now? Can you cross those stones?
+ELLIE<br />Seven winters ago you drew the Leviathan away from the harbor chain and killed it here. They said you'd retired from court.
+
+ELLIE<br />But you made the courier stop at the gate. Can you cross those stones?
 
 ADEN<br />(dry, guarded)<br />No. And I can't walk into Corvara to look at your father either. Eat your breakfast.
 
@@ -1126,7 +1154,13 @@ Two supper plates, a picked fishbone and one stoppered bottle between them. Aden
 
 ADEN<br />Remind me never to let your father audit my customs house.
 
-ELLIE<br />He'd do it for free just to see if the columns balanced. His father was a whitesmith with too many mouths to feed. Papa was the middle boy. He left home at fourteen with a tin whistle and a silver tongue. Then he met Boots. Between them they built a business good enough for him to marry Mama.
+ELLIE<br />He'd do it for free just to see if the columns balanced.
+
+ADEN<br />Was his father a merchant too?
+
+ELLIE<br />A whitesmith. Papa was the middle boy. Too many mouths to feed. He left home at fourteen with a tin whistle and a silver tongue.
+
+ELLIE<br />Then he met Boots. Between them they built a business good enough for him to marry Mama.
 
 ### PANEL 2
 
@@ -1136,7 +1170,7 @@ Ellie's expression sobers as she looks down into her glass. She does not smile a
 
 ELLIE<br />Magical problems have a way of finding my father.
 
-ADEN<br />(with a little bow)<br />That cargo might still be at the bottom of the sea if I hadn't helped.
+ADEN<br />(with a little bow)<br />Magical solutions, too. Without me, that silk would be at the bottom of the sea.
 
 ### PANEL 3
 
@@ -1176,13 +1210,13 @@ BOOTS<br />Never let anyone know you can see it until you have left your father'
 
 ## PAGE 19
 
-**Production layout:** Three portrait sheets: panels 1–2 (supper), insert 19B (three evenings), then panels 3–5 (gallery on the fourth day after supper). Preserve the panel identifiers.
+**Production layout:** Four portrait sheets: panels 1–2 (supper), insert 19T (temple debate), insert 19B (three evenings), then panels 3–5 (gallery on the fourth day after supper). Preserve the panel identifiers.
 
 ### SHEET 19.1–2
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Adult Ellie in gold and Aden in sea green, human face and stone/bark. Keep the supper conversation and relationship arc; Aden's account of his parents and the temple is sober, with dry bitterness rather than uproarious laughter. Then four days later, use the outdoor iron gallery and clear cold sea wind. The remote lighthouse overlooks desolate shoals and open sea; Corvara is two days' walk away and never visible here. No villas, town or settled coastline. Aden points with one hand while the other meets Ellie's; keep their joined hands on the rail and his stone plating through the next page. The hand clasp follows her inference about the curse. Exact script text.
+**Continuity and composition:** Adult Ellie in gold and Aden in sea green, human face and stone/bark. Same supper after the memory of Boots. Keep both original panel compositions. Set the short exchanges in reading order. Aden speaks soberly of his parents. Let the hint of a smile at the thought of children fade as they remember the harbor. End on the loss he averted. The question of inheritance opens the next sheet.
 
 ### PANEL 1
 
@@ -1190,23 +1224,93 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 COLOR: Ellie gold; Aden sea green.
 
-Back to the present. Ellie stays carefully still, giving nothing away, as Aden leans back in his chair and exhales, his expression restrained and grave. He speaks of his parents without laughing; a trace of dry bitterness is visible in his brow and mouth.
+Back at the table, Aden leans back in his chair. Ellie listens.
 
-ADEN<br />My father was a temple prelate. My mother was a foreign noblewoman whose family had lost everything. She earned her living as a courtesan. The temple takes mage children, and it's where families send their bastards to keep them from having children of their own. Father taught me himself. He wanted grandchildren.
+ADEN<br />My father was a temple prelate. My mother was a foreign noblewoman who'd lost everything. She made her living as a courtesan.
 
-ELLIE<br />Do you think mages ought to marry, then?
+ELLIE<br />And he kept you out of the temple?
 
-ADEN<br />Mages should have six children apiece. Magic is good. Breed more of it, I say. When the Leviathan came up the channel, I was the only trained mage on this stretch of coast.
+ADEN<br />That's where men like him send their bastards to make sure they never have children.
+
+ADEN<br />Father taught me himself. He wanted grandchildren.
 
 ### PANEL 2
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-Over Ellie's shoulder, Aden's face is warm in the lamplight. The stone and bark make a hard line along his jaw, but his eyes soften as he speaks. In profile at the edge of the image, Ellie watches him with a small, unguarded smile.
+Ellie smiles at him across the table. His eyes soften in the lamplight.
 
-ELLIE<br />If both parents had the gift, would all six children have it?
+ELLIE<br />Do you think mages ought to marry, then?
 
-ADEN<br />No. A man can have three daughters and only one with the gift. Then it turns up in a grandchild whose mother never showed a trace of it. I think it runs in families. Most of my fellow mages disagree.
+ADEN<br />Mages should have six children apiece. Magic is good. Breed more of it, I say.
+
+ADEN<br />When the Leviathan came up the channel, I was the only trained mage.
+
+ADEN<br />The city guard certainly wasn't equipped to handle the problem.
+
+ELLIE<br />What would have happened if they tried?
+
+ADEN<br />A lot of good men would have died.
+
+### SHEET 19T
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves, gold dress. Aden 32, sea-green wool, human face with stone and bark on jaw and forearms. Remote lighthouse, no town in sight. Same supper, immediately after Aden speaks of the guardsmen. Keep their chairs together, plates and open returns on the table. Allow each question a separate beat. Ellie has never admitted her gift. Aden offers a theory, not a diagnosis. No flashback or magical effects.
+
+### PANEL 1
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Ellie turns her glass slowly by the stem. She has been thinking about his choice of words.
+
+ELLIE<br />What makes you think mages can be bred?
+
+ELLIE<br />The temple teaches that a mage's child is no more likely to have the gift than anyone else's.
+
+### PANEL 2
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Aden sets down his glass.
+
+ADEN<br />The temple is motivated to use very specific reasoning.
+
+### PANEL 3
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+She waits. He gives in.
+
+ADEN<br />Suppose a prelate told you the gift ran in families. What's the first thing you'd ask him?
+
+### PANEL 4
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+Ellie looks straight at him.
+
+ELLIE<br />Why he takes every child with the gift and sees to it they never have children of their own.
+
+ADEN<br />Precisely.
+
+### PANEL 5
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+She leans an elbow on the table.
+
+ELLIE<br />That tells me why the prelate might lie. What makes you think you're right?
+
+### PANEL 6
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+He counts off three on his fingers. Her eyes drop to his hand.
+
+ADEN<br />My father used to show me the temple registers. The same families turn up again and again.
+
+ADEN<br />A man has three daughters. Only one has the gift. Then it turns up in a grandchild by one of the other two.
 
 ### SHEET 19B
 
@@ -1268,7 +1372,7 @@ ADEN<br />So did I.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the desolate shoals on a cold clear day, open sea and low uninhabited rocky headlands; Corvara is two days' walk away and out of sight. Tiny merchant sails may be visible in the distant deep-water passage, well clear of breaking reefs. No town, villas, canal walls or large ships close to shore. Give Ellie and Aden fresh angles and emotionally distinct performances for the promise, explanation and hand clasp; never transpose a face or expression from other artwork. Reserve room for the three ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
+Ellie adult 22, long dark wavy hair and gold cloak; Aden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the desolate shoals on a cold clear day, open sea and low uninhabited rocky headlands; Corvara is two days' walk away and out of sight. Tiny merchant sails may be visible in the distant deep-water passage, well clear of breaking reefs. No town, villas, canal walls or large ships close to shore. Give Ellie and Aden fresh angles and emotionally distinct performances for the promise, explanation and hand clasp; never transpose a face or expression from other artwork. Reserve room for the four ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
 
 ### PANEL 3
 
@@ -1276,7 +1380,9 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 CAPTION: ON THE FOURTH DAY AFTER THAT SUPPER.
 
-ADEN<br />I sent your father a letter the day after we went through those accounts. I've set aside part of my own rents for you and your sisters. Whatever happens to him, you'll have enough to live on.
+ADEN<br />I sent your father a letter the day after we went through those accounts.
+
+ADEN<br />I've set aside part of my own rents for you and your sisters. Whatever happens to him, you'll have enough to live on.
 
 ELLIE<br />Aden, you hardly knew us.
 
@@ -1290,7 +1396,11 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Aden points seaward beyond the shoals with one hand. His other hand rests on the iron rail an inch from Ellie's. A few tiny sails travel in the broad deep-water route well offshore; the channel is a navigable passage between shoals indicated by natural water and reef contours, not a constructed canal or narrow walled waterway.
 
-ADEN<br />It started seven winters ago. See those sails beyond the shoals? That's the deep-water route to Corvara. The Leviathan came up that way, straight for the wharves. I used my own blood to draw it round the point and killed it on the rocks below us.
+ADEN<br />It started seven winters ago. See those sails beyond the shoals? That's the deep-water route to Corvara.
+
+ADEN<br />The Leviathan came up that way, straight for the wharves.
+
+ADEN<br />I used my own blood to draw it round the point and killed it on the rocks below us.
 
 ELLIE<br />And it spent its dying breath tying you to them.
 
@@ -1306,7 +1416,7 @@ ADEN<br />Yes.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Continue the gallery: Aden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for Aden's one complete answer, including the script's exact wording. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption. Corvara and all other villas/houses are out of sight; beyond the remote headland show only desolate shoals and open sea. The garden belongs to the lighthouse, not a surrounding settlement.
+**Continuity and composition:** Continue the gallery: Aden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for the three short parts of Aden's answer in reading order. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption. Corvara and all other villas/houses are out of sight; beyond the remote headland show only desolate shoals and open sea. The garden belongs to the lighthouse, not a surrounding settlement.
 
 ### PANEL 1
 
@@ -1324,7 +1434,11 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Wide across the bay. Leave open sky above Aden for his answer. He turns to face her.
 
-ADEN<br />When you sent the courier away, I thought of you asleep over that primer. I'd been through every book in that room, and there you were, starting at the beginning. I thought you might see something I'd missed. Some way to break the hold my garden has on your father.
+ADEN<br />When you sent the courier away, I thought of you asleep over that primer.
+
+ADEN<br />I'd been through every book in that room, and there you were, starting at the beginning.
+
+ADEN<br />I thought you might see something I'd missed. Some way to break the hold my garden has on your father.
 
 ### PANEL 3
 
@@ -1390,7 +1504,11 @@ COLOR: Ellie gold; Aden sea green; Tommaso emerald green.
 
 Ellie spins on him, lantern shaking slightly in her hand, anger and hurt cutting clean through the warmth of the past week.
 
-ELLIE<br />One pink, one white, one yellow. One for Bianca, one for Clara, and one for me. Papa picked them. That's how he scratched his hand. You let me spend ten days hunting through your books. You knew all along what had happened to him!
+ELLIE<br />One pink, one white, one yellow. One for Bianca, one for Clara, and one for me.
+
+ELLIE<br />Papa picked them. That's how he scratched his hand.
+
+ELLIE<br />You let me spend ten days hunting through your books. You knew all along what had happened to him!
 
 ### PANEL 2
 
@@ -1420,7 +1538,9 @@ EXT. LIGHTHOUSE GALLERY - NIGHT (FLASHBACK)
 
 Rain lashes the iron walkway. Pale blue light threads through the bark of Aden's hand where it grips the rail. Below him, a merchant brig with her mainmast snapped halfway up and her foremast still standing rides a curling blue-lit current clear of the foaming reefs toward the shingle cove.
 
-ADEN (CAPTION)<br />My magic was on the ship when the mast went. Through it I could see your father at the wheel and hear the captain begging him to leave. For six days I kept her afloat as best I could. When she came within reach of the point, I turned the current to carry her clear of the reefs.
+ADEN (CAPTION)<br />My magic was on the ship when the mast went. Through it I could see your father at the wheel and hear the captain begging him to leave.
+
+ADEN (CAPTION)<br />For six days I kept her afloat as best I could. When she came within reach of the point, I turned the current to carry her clear of the reefs.
 
 ### PANEL 5
 
@@ -1428,7 +1548,9 @@ EXT. LIGHTHOUSE GARDEN TERRACE - MORNING (FLASHBACK)
 
 Tommaso, soaked and exhausted after six days alone aboard the brig, stands beside the south terrace wall. The empty courtyard and broken gate are behind him. He holds a freshly picked pink rose and a white one. As he breaks the yellow rose from its living stem, the green-grey magic in the rose canes flashes and the incomplete working recoils into him. Thorns rake the back of his right hand. A green cord catches at his ribs. The roses are rooted in soil, not stone; no carved symbols or split ward-stones.
 
-ADEN (CAPTION)<br />I'd spent three years growing those roses to draw the Leviathan's curse into the plants. Your father picked three before I'd sealed the working. He had just enough magic of his own for the hook to catch in him.
+ADEN (CAPTION)<br />I'd spent three years growing those roses to draw the Leviathan's curse into the plants.
+
+ADEN (CAPTION)<br />Your father picked three before I'd sealed the working. He had just enough magic of his own for the hook to catch in him.
 
 ### PANEL 6
 
@@ -1516,7 +1638,9 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 
 Ellie looks down at the three cut roses floating in the rainwater, then back at Aden's stone-plated hands clenched at his sides.
 
-ELLIE<br />If there's nothing in your books that can save him, I'm going home at first light. I want to be with him when he dies. And Bianca and Clara ought to know it isn't a winter fever.
+ELLIE<br />If there's nothing in your books that can save him, I'm going home at first light.
+
+ELLIE<br />I want to be with him when he dies. And Bianca and Clara ought to know it isn't a winter fever.
 
 ### PANEL 3
 
@@ -1694,7 +1818,9 @@ Warm afternoon light, fifteen years earlier. A younger TOMMASO (30, clean-shaven
 
 TOMMASO (CAPTION)<br />No. Before he died, Boots told me this.
 
-BOOTS (CAPTION)<br />"One day a storm will come and a captain will swear to you that the ship will sink. Give him permission to abandon ship, but stay aboard. You will risk your life twice over, but if you love your daughters, you won't regret it."
+BOOTS (CAPTION)<br />"One day a storm will come and a captain will swear to you that the ship will sink. Give him permission to abandon ship, but stay aboard.
+
+BOOTS (CAPTION)<br />You will risk your life twice over, but if you love your daughters, you won't regret it."
 
 ### PANEL 4
 
@@ -1702,7 +1828,11 @@ INT. LIGHTHOUSE HALL - NIGHT
 
 Back to the present. Tommaso reaches weakly toward Aden, a faint shadow of his old sharp grin touching his mouth. Aden kneels beside the settle and takes the merchant's thin hand between both of his bark-plated palms. The green illness cord shows at Tommaso's ribs.
 
-TOMMASO<br />You didn't force my hand onto those roses. It was freely done, and I have no regrets. I love my daughters. The sale of the silk will provide Bianca's and Clara's dowries. Will you watch over them? And look after Ellie for me. She never did have any sense about staying out of trouble.
+TOMMASO<br />You didn't force my hand onto those roses. It was freely done, and I have no regrets. I love my daughters.
+
+TOMMASO<br />The sale of the silk will provide Bianca's and Clara's dowries. Will you watch over them?
+
+TOMMASO<br />And look after Ellie for me. She never did have any sense about staying out of trouble.
 
 ADEN<br />On my word, Tommaso. All three of them.
 
@@ -1754,11 +1884,19 @@ INT. LIGHTHOUSE HALL - NIGHT
 
 Aden stares at his own hand, realization dawning cold and sharp in his eyes.
 
-ADEN<br />A death curse is a dying creature's last working. The Leviathan spent its own life on this one. It bound me to the post and caught Ansa with me. Your father was tied to it through the roses. When he died, that part of the working closed and the shell cracked.
+ADEN<br />A death curse is a dying creature's last working. The Leviathan spent its own life on this one.
+
+ADEN<br />It bound me to the post and caught Ansa with me.
+
+ADEN<br />Your father was tied to it through the roses. When he died, that part of the working closed and the shell cracked.
 
 ELLIE<br />Then you're free?
 
-ADEN<br />No. The Leviathan's dead. I can't make it undo what it cast. Look at my arm. The binding's closing up again, and it's pulling me further into the rock. I need another mage outside the curse to help me untie it. I won't last until spring.
+ADEN<br />No. The Leviathan's dead. I can't make it undo what it cast.
+
+ADEN<br />Look at my arm. The binding's closing up again, and it's pulling me further into the rock.
+
+ADEN<br />I need another mage outside the curse to help me untie it. I won't last until spring.
 
 ## PAGE 29
 
@@ -1782,7 +1920,9 @@ EXT. LIGHTHOUSE GATE - MORNING
 
 Aden hands a packet of sealed port orders across the boundary wall. The courier holds out a folded notice bearing the guild seal.
 
-COURIER<br />I'll deliver these, my lord. Your letter went straight to the exchange yesterday. Before the ink was dry in the death register, Bellini had petitioned to put the silk warehouse under guild trustees.
+COURIER<br />I'll deliver these, my lord. Your letter went straight to the exchange yesterday.
+
+COURIER<br />Before the ink was dry in the death register, Bellini had petitioned to put the silk warehouse under guild trustees.
 
 ### PANEL 3
 
@@ -1792,7 +1932,9 @@ Ellie steps up beside the wall, face going tight and sharp.
 
 ELLIE<br />My father's barely cold. What right has Bellini to interfere with the firm?
 
-COURIER<br />When a merchant dies leaving only unmarried daughters, the guild takes his interest in the warehouse in trust unless a resident patron posts bond in person at the winter settlement. That's fourteen days from today.
+COURIER<br />When a merchant leaves only unmarried daughters, the guild takes his share of the warehouse in trust.
+
+COURIER<br />Unless a resident patron posts bond in person at the winter settlement. That's fourteen days from today.
 
 COURIER<br />Bellini's offered to serve as trustee. His fee's a share of the sale price.
 
@@ -1934,7 +2076,11 @@ CAPTION: TWO DAYS LATER.
 
 Every lamp in the circular library burns bright. Ellie's black mourning ribbon is tied around one wrist. Her riding cloak hangs drying. She sits across from Aden at the broad map table, sleeves rolled up. A bond drawn up by the Corvara notary lies beside her charcoal. On a slate, Aden has drawn two separate circles on opposite sides of a thick line marking the boundary wall. Three little roses mark the outer circle.
 
-ADEN<br />The crack gives us a way into the binding. I'll hold the anchor from inside and release it when you're ready. You'll be outside, following the pattern through the roses and undoing it a strand at a time. The power we free has to go somewhere. We'll run it through living roots into the sea.
+ADEN<br />The crack gives us a way into the binding. I'll hold the anchor from inside and release it when you're ready.
+
+ADEN<br />You'll be outside, following the pattern through the roses and undoing it a strand at a time.
+
+ADEN<br />The power we free has to go somewhere. We'll run it through living roots into the sea.
 
 ### PANEL 2
 
@@ -1942,7 +2088,9 @@ INT. LIGHTHOUSE LIBRARY - AFTERNOON
 
 Aden taps the gap between the circles. A cup lies on its side beside Ellie's elbow, water spreading across the table. A little lattice of gold light is still clenched around the empty space above it.
 
-ADEN<br />You felt me take the cup and held on tighter. See how it tipped? When we pass power across the boundary, neither of us can keep a guard up. If I shut you out, you burn. If you shut me out, the rock takes me whole.
+ADEN<br />You felt me take the cup and held on tighter. See how it tipped?
+
+ADEN<br />When we pass power across the boundary, neither of us can keep a guard up. If I shut you out, you burn. If you shut me out, the rock takes me whole.
 
 ELLIE<br />No more holding back, then. If you find something you think I oughtn't to know, will you tell me?
 
@@ -1956,7 +2104,9 @@ Ellie taps the three small rose sketches Aden drew along the outer circle.
 
 ELLIE<br />And the roses?
 
-ADEN<br />The roses carry the pattern of the curse. You can follow it through those three broken stems. Graft each one into a living briar just outside the wall. The roots reach down into cracks the sea washes through.
+ADEN<br />The roses carry the pattern of the curse. You can follow it through those three broken stems.
+
+ADEN<br />Graft each one into a living briar just outside the wall. The roots reach down into cracks the sea washes through.
 
 ADEN<br />There's a scar where your father's cord broke away. Leave that part closed.
 
@@ -1998,7 +2148,9 @@ ELLIE<br />Boots had a spirit living in him. Papa could talk to it as easily as 
 
 ADEN<br />Boots was a possessed cat. Being able to form a bond like that was a sign of your father's gift. You came by yours honestly.
 
-ADEN<br />Ansa's a daughter of the air. Long ago she was a mermaid. She loved a prince who married somebody else. When she gave up her life in the sea, the daughters of the air took her in.
+ADEN<br />Ansa's a daughter of the air. Long ago she was a mermaid. She loved a prince who married somebody else.
+
+ADEN<br />When she gave up her life in the sea, the daughters of the air took her in.
 
 ### PANEL 3
 
@@ -2006,7 +2158,9 @@ INT. LIGHTHOUSE LIBRARY - AFTERNOON
 
 Aden rests his palm lightly on the open book, voice softening.
 
-ADEN<br />She'll earn an immortal soul after three hundred years of service to good children. She'd served a hundred and eighty-six years when she came to me. I was eight then, twenty-four years ago. It was our bond that woke my magic.
+ADEN<br />She'll earn an immortal soul after three hundred years of service to good children.
+
+ADEN<br />She'd served a hundred and eighty-six years when she came to me. I was eight then, twenty-four years ago. It was our bond that woke my magic.
 
 ### PANEL 4
 
@@ -2166,7 +2320,9 @@ EXT. LIGHTHOUSE GARDEN TERRACE - AFTERNOON
 
 Aden looks out toward the grey winter sea where dark clouds are stacking along the horizon.
 
-ADEN<br />Low tide at dawn tomorrow. That's when the water draws back far enough to expose the cracks under those roots. I've sent for horses. If we're to reach Corvara before the guild bell rings, we have to break it then.
+ADEN<br />Low tide at dawn tomorrow. That's when the water draws back far enough to expose the cracks under those roots.
+
+ADEN<br />I've sent for horses. If we're to reach Corvara before the guild bell rings, we have to break it then.
 
 # ACT THREE
 
@@ -2190,7 +2346,9 @@ EXT. LIGHTHOUSE GATE - DAWN
 
 Just inside the boundary stones, Aden sits on a low bench in the middle of a wide chalk circle, his sea-green cloak open at the collar and his staff beside him. Ellie kneels at the edge with the chalk. Beyond the gate, a second circle is traced in the clay around three closely spaced briars.
 
-ADEN<br />I'll hold the inner anchor here. As you seat each graft, I'll send you the next strand through Ansa's bridge. When the third's ready, tell me and I'll release the anchor. Keep your line steady, Ellie.
+ADEN<br />I'll hold the inner anchor here. As you seat each graft, I'll send you the next strand through Ansa's bridge.
+
+ADEN<br />When the third's ready, tell me and I'll release the anchor. Keep your line steady, Ellie.
 
 ELLIE<br />I won't let go.
 
@@ -2482,7 +2640,9 @@ CAPTION: THE FOLLOWING MORNING. WINTER SETTLEMENT.
 
 The crowded timber-beamed guildhall of Corvara. MASTER BELLINI stands behind the syndics' bench with a brass gavel raised over the firm's silk ledgers. Clara and Bianca sit together on a side bench, holding hands.
 
-BELLINI<br />No resident patron has yet posted bond for Tommaso's three unmarried daughters. Under the guild statute, I move that the trustees take control of the firm's silk warehouse...
+BELLINI<br />No resident patron has yet posted bond for Tommaso's three unmarried daughters.
+
+BELLINI<br />Under the guild statute, I move that the trustees take control of the firm's silk warehouse...
 
 ### PANEL 2
 
