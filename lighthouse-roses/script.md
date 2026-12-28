@@ -1228,11 +1228,11 @@ Back at the table, Aden leans back in his chair. Ellie listens.
 
 ADEN<br />My father was a temple prelate. My mother was a foreign noblewoman who'd lost everything. She made her living as a courtesan.
 
-ELLIE<br />And he kept you out of the temple?
+ELLIE<br />A prelate's bastard and a mage? They'd have wanted you twice over.
 
-ADEN<br />That's where men like him send their bastards to make sure they never have children.
+ADEN<br />A duke's bastard can swear he'll never claim his father's seat. His sons haven't sworn a thing.
 
-ADEN<br />Father taught me himself. He wanted grandchildren.
+ADEN<br />So the great houses send us to the temple, where we can't have sons. Father wanted grandchildren. He taught me himself.
 
 ### PANEL 2
 
@@ -1280,9 +1280,9 @@ ADEN<br />The temple is motivated to use very specific reasoning.
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-She waits. He gives in.
+She waits. He gestures toward the harbor accounts between them.
 
-ADEN<br />Suppose a prelate told you the gift ran in families. What's the first thing you'd ask him?
+ADEN<br />The temple's job is to keep the great houses in check. Suppose one of them could raise six mages strong enough to turn back a Leviathan.
 
 ### PANEL 4
 
@@ -1290,9 +1290,9 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Ellie looks straight at him.
 
-ELLIE<br />Why he takes every child with the gift and sees to it they never have children of their own.
+ELLIE<br />How much say would the temple have in who ran Corvara?
 
-ADEN<br />Precisely.
+ADEN<br />About as much as the city guard.
 
 ### PANEL 5
 
@@ -1300,7 +1300,7 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 She leans an elbow on the table.
 
-ELLIE<br />That tells me why the prelate might lie. What makes you think you're right?
+ELLIE<br />That explains why they'd rather nobody tried. What makes you think it would work?
 
 ### PANEL 6
 
