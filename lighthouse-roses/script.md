@@ -1226,13 +1226,17 @@ COLOR: Ellie gold; Aden sea green.
 
 Back at the table, Aden leans back in his chair. Ellie listens.
 
-ADEN<br />My father was a temple prelate. My mother was a foreign noblewoman who'd lost everything. She made her living as a courtesan.
+ADEN<br />Father was a temple prelate. Mother was a foreign noblewoman who'd lost everything. She earned her living as a courtesan.
 
 ELLIE<br />A prelate's bastard and a mage? They'd have wanted you twice over.
 
 ADEN<br />A duke's bastard can swear he'll never claim his father's seat. His sons haven't sworn a thing.
 
-ADEN<br />So the great houses send us to the temple, where we can't have sons. Father wanted grandchildren. He taught me himself.
+ADEN<br />So the great houses send us to the temple to take vows of chastity.
+
+ELLIE<br />Like your father?
+
+ADEN<br />Quite. He wanted grandchildren, too. He taught me himself.
 
 ### PANEL 2
 
