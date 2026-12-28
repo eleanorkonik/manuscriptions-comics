@@ -300,7 +300,7 @@ INT. TOWNHOUSE DINING ROOM - EVENING
 
 Tommaso sets his fork down, breathing shallowly. The yellow-green illness cord shines clearly at his ribs.
 
-TOMMASO<br />Clara, the surveyor proved the wreck. The underwriters paid for the hull, less its salvage value. The chandler's paid. So's the rent. The silk's safe in our sheds. Once we sell it and pay the lightermen, you and Bianca will have your dowries.
+TOMMASO<br />Clara, if he's any sense he'll ask you for the first dance. And if he asks me about your dowry, I can give him good news. The underwriters paid for the hull, less salvage. We've paid the chandler and the rent. Once we sell the silk and pay the lightermen, you and Bianca will have your dowries.
 
 ELLIE<br />Papa, you haven't touched your soup. You're shivering even by the fire.
 
@@ -894,7 +894,7 @@ Just inside the stones, Aden points to the kitchen window. The courier sits in t
 
 COURIER<br />Going down to Corvara, miss?
 
-COURIER<br />People die if they stay up here too long. They call it the Leviathan's curse.
+COURIER<br />They call it the Leviathan's curse. People die if they stay up here too long. Shall I wait while you pack?
 
 ELLIE<br />No, thank you.
 
@@ -1154,9 +1154,9 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Ellie looks directly at Aden across the table, level and unsmiling. At the mention of the temple, his mouth tightens.
 
-ELLIE<br />I thought the temple took every child with a gift. Who taught you?
+ELLIE<br />How did you escape the temple? I thought they took every child with a gift.
 
-ADEN<br />(frostily)<br />My father thought it best to ensure the temple never learned of me.
+ADEN<br />(frostily)<br />My father saw to it they never found out.
 
 ### SHEET 18.5
 
@@ -1192,9 +1192,9 @@ COLOR: Ellie gold; Aden sea green.
 
 Back to the present. Ellie stays carefully still, giving nothing away, as Aden leans back in his chair and exhales, his expression restrained and grave. He speaks of his parents without laughing; a trace of dry bitterness is visible in his brow and mouth.
 
-ADEN<br />My father was a temple prelate. My mother was a foreign noblewoman whose family had lost everything. She earned her living as a courtesan. The temple takes mage children, and it's where families send their bastards to keep them from having children of their own. Father kept my gift quiet and taught me himself.
+ADEN<br />My father was a temple prelate. My mother was a foreign noblewoman whose family had lost everything. She earned her living as a courtesan. The temple takes mage children, and it's where families send their bastards to keep them from having children of their own. Father taught me himself. He wanted grandchildren.
 
-ELLIE<br />You're saying mages should marry?
+ELLIE<br />Do you think mages ought to marry, then?
 
 ADEN<br />Mages should have six children apiece. Magic is good. Breed more of it, I say. When the Leviathan came up the channel, I was the only trained mage on this stretch of coast.
 
@@ -1204,7 +1204,7 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Over Ellie's shoulder, Aden's face is warm in the lamplight. The stone and bark make a hard line along his jaw, but his eyes soften as he speaks. In profile at the edge of the image, Ellie watches him with a small, unguarded smile.
 
-ELLIE<br />You don't think it breeds true every time, though. Even with two talented parents.
+ELLIE<br />If both parents had the gift, would all six children have it?
 
 ADEN<br />No. A man can have three daughters and only one with the gift. Then it turns up in a grandchild whose mother never showed a trace of it. I think it runs in families. Most of my fellow mages disagree.
 
@@ -1260,7 +1260,7 @@ ELLIE<br />I thought I heard the plates.
 
 INT. LIGHTHOUSE STUDY - DUSK
 
-He holds the door for her. Beyond them the last sunlight has barely touched the high window.
+Ellie pulls his chair beside hers as he closes the door. The last sunlight has barely touched the high window.
 
 ADEN<br />So did I.
 
@@ -1280,7 +1280,7 @@ ADEN<br />I sent your father a letter the day after we went through those accoun
 
 ELLIE<br />Aden, you hardly knew us.
 
-ADEN<br />I knew what had happened to him.
+ADEN<br />I knew what had happened to him. I'm the one who brought his ship here.
 
 Clear, cold wind off the sea. Ellie and Aden stand together on the iron gallery outside the lantern room, her yellow cloak billowing beside his dark sea-green wool. From this height they can make out submerged reefs and the white water breaking over them, with a broad stretch of navigable open sea beyond. No city, houses or villas visible. Ellie holds a copy of a letter bearing Aden's seal.
 
@@ -1290,7 +1290,7 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Aden points seaward beyond the shoals with one hand. His other hand rests on the iron rail an inch from Ellie's. A few tiny sails travel in the broad deep-water route well offshore; the channel is a navigable passage between shoals indicated by natural water and reef contours, not a constructed canal or narrow walled waterway.
 
-ADEN<br />See those sails out beyond the shoals? They're following the deep-water route to Corvara. The Leviathan came up that way, straight for the wharves. I used my own blood to draw it round the point and killed it on the rocks below us.
+ADEN<br />It started seven winters ago. See those sails beyond the shoals? That's the deep-water route to Corvara. The Leviathan came up that way, straight for the wharves. I used my own blood to draw it round the point and killed it on the rocks below us.
 
 ELLIE<br />And it spent its dying breath tying you to them.
 
@@ -1324,7 +1324,7 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Wide across the bay. Leave open sky above Aden for his answer. He turns to face her.
 
-ADEN<br />Because you had a cat that could read ledgers, and your father is already tied to the garden. Either he sent you, or you figured out how to get here on your own. Either way I owed you the chance to try. I never meant for your father to get caught up in the leviathan's death curse
+ADEN<br />When you sent the courier away, I thought of you asleep over that primer. I'd been through every book in that room, and there you were, starting at the beginning. I thought you might see something I'd missed. Some way to break the hold my garden has on your father.
 
 ### PANEL 3
 
@@ -1406,7 +1406,7 @@ EXT. LIGHTHOUSE GARDEN TERRACE - NIGHT
 
 Ellie steps closer, voice tight and fierce.
 
-ELLIE<br />Was that your doing too? Did you bring his ship into this cove so he'd walk straight into your trap?
+ELLIE<br />You said you brought his ship here. Did you mean for him to walk straight into your trap?
 
 ### SHEET 22.4–6
 
@@ -1810,7 +1810,9 @@ EXT. LIGHTHOUSE YARD - MORNING
 
 Ellie turns back to face him, eyes red-rimmed yet clear and fierce.
 
-ELLIE<br />In fourteen days the guild can take control of the firm's warehouse. If Bellini holds out for a better price, we pay the rent while he waits. Clara could wait a year for her dowry. Will Signor Ferri wait too?
+ELLIE<br />I'll ask. But if Bellini holds out for a better price, we pay rent while he waits. Clara could wait a year for her dowry. Will Signor Ferri wait too?
+
+ELLIE<br />The lighthouse is still in Corvara's district...
 
 ## PAGE 30
 
@@ -1866,13 +1868,13 @@ ELLIE<br />Boots told me once I admitted to magic I'd never see Papa again. I've
 
 ADEN<br />Oh, Ellie.
 
+ELLIE<br />When I come back from the funeral, will you teach me?
+
 ### PANEL 5
 
 EXT. LIGHTHOUSE YARD - MORNING
 
-She speaks first. He leans down and kisses her forehead, then rests his brow against hers beneath the dripping olive branches.
-
-ELLIE<br />When I come back from the funeral, will you teach me?
+After her reply he leans down and kisses her forehead, then rests his brow against hers beneath the dripping olive branches.
 
 ADEN<br />If we get this wrong, it'll burn straight through you.
 
@@ -1940,9 +1942,9 @@ INT. LIGHTHOUSE LIBRARY - AFTERNOON
 
 Aden taps the gap between the circles. A cup lies on its side beside Ellie's elbow, water spreading across the table. A little lattice of gold light is still clenched around the empty space above it.
 
-ADEN<br />You held on after I took the weight. We pulled the cup in two directions. When we pass power across the boundary, neither of us can keep a guard up. If I shut you out, you burn. If you shut me out, the rock takes me whole.
+ADEN<br />You felt me take the cup and held on tighter. See how it tipped? When we pass power across the boundary, neither of us can keep a guard up. If I shut you out, you burn. If you shut me out, the rock takes me whole.
 
-ELLIE<br />If you find something you think I oughtn't to know, will you tell me?
+ELLIE<br />No more holding back, then. If you find something you think I oughtn't to know, will you tell me?
 
 ADEN<br />I'll tell you first.
 
@@ -2060,7 +2062,7 @@ INT. LIGHTHOUSE LIBRARY - NIGHT
 
 He takes his hand away. The chalk circle beneath has been rubbed out.
 
-ADEN<br />What would have happened if you'd stayed in Corvara.
+ADEN<br />The rock takes me. You must break it anyway.
 
 ### PANEL 5
 
@@ -2068,7 +2070,7 @@ INT. LIGHTHOUSE LIBRARY - NIGHT
 
 Ellie shifts the lamp so they can both see. She draws his chair up beside hers.
 
-ELLIE<br />Thank you for telling me. Now sit down. I think I've found a way to give you some warning.
+ELLIE<br />Thank you for telling me. Sit down. I think I know how to warn you before your hand locks.
 
 ## PAGE 32B
 
@@ -2084,13 +2086,13 @@ CAPTION: WHILE THEY PRACTICED...
 
 Ellie floats a thread of gold light just above the water. Aden watches the water rock against the rim.
 
-ELLIE<br />A pilot feels the shoal through the end of his pole. Try resting your current on mine. Lightly.
+ELLIE<br />A pilot feels the shoal through the end of his pole. Try it with your current. Just touch mine with the tip.
 
 ### PANEL 2
 
 INT. LIGHTHOUSE LIBRARY - EVENING
 
-A ripple sends a bead of water over the rim. Aden draws his blue thread back just before her gold one tightens.
+Ellie draws her thread toward her. A ripple sends a bead of water over the rim. Aden draws his blue thread back just before her gold one tightens.
 
 ADEN<br />There. I felt you pull before I saw it.
 
@@ -2534,7 +2536,7 @@ INT. TOWNHOUSE COUNTING ROOM - DUSK
 
 CAPTION: A MOON AFTER THE WINTER SETTLEMENT.
 
-Ellie seals a letter beside a stack of opened letters in Aden's hand. Clara leans over her shoulder.
+Ellie folds her reply beside a stack of opened letters in Aden's hand. The wax is still warming. Clara leans over her shoulder.
 
 CLARA<br />Another mistake in the customs?
 
@@ -2546,7 +2548,7 @@ INT. TOWNHOUSE COUNTING ROOM - DUSK
 
 Clara lifts the long first leaf by one corner. The writing is too small to read.
 
-CLARA<br />It took him three sheets to say so?
+CLARA<br />It took him three sheets to say so? And what's this, a goose?
 
 ELLIE<br />He draws very badly. That's a cormorant.
 
@@ -2558,9 +2560,9 @@ Clara has a little stack of invitations under her arm.
 
 CLARA<br />I've got the assembly rooms for the full moon. This time I'm going to dance with Signor Ferri.
 
-ELLIE<br />Did he ever get his first invitation?
+ELLIE<br />Did he call that first full moon?
 
-CLARA<br />Yes. He came and sat with Papa while I slept.
+CLARA<br />Yes. We missed the dancing. He sat with Papa while I slept.
 
 ### PANEL 4
 
@@ -2570,7 +2572,7 @@ Ellie takes Clara's hand.
 
 ELLIE<br />I'll come. You can leave the matrons to me.
 
-CLARA<br />Good. Will you put this in with your cormorant?
+CLARA<br />Good. Slip this in with your reply, would you?
 
 ### PANEL 5
 
@@ -2784,7 +2786,7 @@ EXT. ASSEMBLY LOGGIA - NIGHT
 
 A weathered boatman on the quay cups a hand to his mouth.
 
-BOATMAN<br /> Signor Vedast! Will your father let us have the boat?
+BOATMAN<br />Signor Vedast! Will your father take the last shares?
 
 ### PANEL 3
 
@@ -2792,7 +2794,7 @@ EXT. ASSEMBLY LOGGIA - NIGHT
 
 Vedast leans over, interested despite himself.
 
-VEDAST<br />He won't. How much are you short?
+VEDAST<br />He won't. How many have you left?
 
 ### PANEL 4
 
@@ -2800,7 +2802,7 @@ EXT. ASSEMBLY LOGGIA - NIGHT
 
 The boatman holds up three fingers.
 
-BOATMAN<br /> Three shares. And a man to take her round the cape.
+BOATMAN<br />Three. And we still need a man to take her round the cape.
 
 ### PANEL 5
 
@@ -2830,7 +2832,7 @@ INT. CORVARA ASSEMBLY ROOM - NIGHT
 
 She gives him her hand.
 
-ELLIE<br />Have we quarreled?
+ELLIE<br />Signorina? Have we quarreled?
 
 ADEN<br />I thought we might be about to.
 
@@ -2922,7 +2924,7 @@ INT. CORVARA ASSEMBLY ROOM - NIGHT
 
 Ellie draws him a little nearer.
 
-ELLIE<br />Do you remember the night we went in to supper before Ansa had laid the table?
+ELLIE<br />I wanted your company. Do you remember the night we went in to supper before Ansa had laid the table?
 
 ADEN<br />I remember being very hungry.
 
@@ -2974,7 +2976,7 @@ Aden stands in the door with a new brass candlestick on a comically broad drip t
 
 ELLIE<br />Are you expecting me to set fire to something?
 
-ADEN<br />I hope so. I've brought a book.
+ADEN<br />Only the wick. I've brought a book.
 
 ### PANEL 2
 
@@ -3012,9 +3014,9 @@ INT. CORVARA TOWNHOUSE - SUPPER
 
 He traces two points on her open palm with a scarred fingertip.
 
-ADEN<br />The port needs us here when the fleet comes in.
+ADEN<br />Here, when the fleet comes in. The port will need us both.
 
-ELLIE<br />And the roses need us there in time to prune them.
+ELLIE<br />And at the lighthouse when it's time to prune the roses.
 
 ADEN<br />Both, then.
 
