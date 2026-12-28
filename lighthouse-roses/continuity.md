@@ -31,7 +31,7 @@ The Antistes of Corvara heads the local temple. The clerk calls him the Antistes
 
 Boots was Tommaso’s cat. His spirit left when Boots died. Ellie could work through Ansa’s bridge. The couple’s gifts lie dormant once both spirits have gone. Aden cannot release Ansa until she finds and takes another child into her care. A promise, a marriage and a birth are each insufficient. On 43A the parents give their firstborn to the temple. Ansa takes charge of that child before Aden releases her. Show the cradle rocking before and after his thread disappears. Ansa stays with the baby when the parents leave on 43B. Keep the soul caption here.
 
-43C is silent. The first and only appearance of the new ginger cat is the final panel, seated on the cashbox. Distinguish it visually from Boots. No explanation, captions, end title or further story panels.
+43C is silent. The first and only appearance of the new ginger cat is the final panel, seated outside on the stone doorstep in the light from the open kitchen door. The cradle stays empty and out of the final panel. Distinguish it visually from Boots. No explanation, captions, end title or further story panels.
 
 ## The money
 
