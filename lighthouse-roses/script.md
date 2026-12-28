@@ -3268,6 +3268,286 @@ INT. CORVARA TOWNHOUSE - SUPPER
 
 They kiss. In the foreground, a generous pool of wax has collected safely in the tray.
 
+## PAGE 41J1
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. The Antistes heads the local temple. Older man, iron-grey curls, plain russet robes, bronze seal. Seated across a table from the couple. No other officials. Late winter, after their engagement. The open marriage register stays unsigned.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes has set his pen down across the blank line in the marriage register.
+
+ANTISTES<br />I have a letter here in which you tell me it would take a second mage to get you out of that lighthouse.
+
+ANTISTES<br />Who was it?
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+Aden starts to speak. Ellie lays a hand on his.
+
+ELLIE<br />I helped him.
+
+ANTISTES<br />And where is your spirit now, signorina?
+
+### PANEL 3
+
+INT. CORVARA TEMPLE - MORNING
+
+She meets his eyes.
+
+ELLIE<br />The spirit was in my father's cat, Boots. He died when I was a little girl. The spirit went with him.
+
+### PANEL 4
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes looks to Aden.
+
+ANTISTES<br />Then how did she manage it?
+
+ADEN<br />Ansa held the bridge between us. Ellie could work through her.
+
+### PANEL 5
+
+INT. CORVARA TEMPLE - MORNING
+
+He shuts the book.
+
+ANTISTES<br />So long as you have Ansa, there are two mages in your house.
+
+ADEN<br />I can give Ansa up as soon as she finds another child. Would you marry us then?
+
+## PAGE 41J2
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. The Antistes heads the local temple. Older man, iron-grey curls, plain russet robes, bronze seal. Seated across a table from the couple. No other officials. Same interview. Keep the register closed. The Antistes is matter-of-fact. Give the silence room.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes studies the Warden's scarred hands.
+
+ANTISTES<br />You were eight when she came to you. Do you remember what it was like before?
+
+ADEN<br />Yes.
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+Aden lays his hands flat.
+
+ADEN<br />I couldn't so much as stir a cup of water.
+
+ANTISTES<br />And you'd be willing to live that way again?
+
+ADEN<br />Yes.
+
+### PANEL 3
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes draws a separate sheet of parchment toward him.
+
+ANTISTES<br />Then there remains the question of your firstborn.
+
+ELLIE<br />What question?
+
+### PANEL 4
+
+INT. CORVARA TEMPLE - MORNING
+
+He looks directly at Ellie.
+
+ANTISTES<br />If the two of you have a child with the gift, who do you suppose will teach it?
+
+ANTISTES<br />The temple will raise your firstborn.
+
+ELLIE<br />Even if the child has no gift?
+
+ANTISTES<br />Even then.
+
+### PANEL 5
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie has risen. Aden is still sitting where he was, looking at the blank parchment.
+
+ELLIE<br />Come away, Aden.
+
+## PAGE 41J3
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ansa is invisible. She writes with floating chalk on a slate as on 32. Letter her words on the slate only, no speech balloon. Brass candlestick with broad tray. The lamp burns low over supper for two, untouched. No child present. Only Ellie and Aden speak.
+
+### PANEL 1
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Ellie has been turning the same spoon over and over in her fingers.
+
+ELLIE<br />We could leave Corvara.
+
+ADEN<br />Where would we go?
+
+ELLIE<br />I've been trying to think of a port where there isn't a temple.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+He puts his hand over hers to still the spoon.
+
+ADEN<br />I'll go if you find one.
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Across the room the long candle has burned down to a stub. Ellie leans against him on the settle.
+
+ELLIE<br />Papa used to come in and kiss us good night, even when he got home so late we were all asleep.
+
+ADEN<br />How did you know?
+
+### PANEL 4
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+She wipes her cheek with her sleeve.
+
+ELLIE<br />I used to lie awake for him.
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+A stick of chalk taps softly against the slate on the table. A single sentence has appeared. They both turn.
+
+SLATE: I could go with the child.
+
+## PAGE 41J4
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. Ansa is invisible. She writes with floating chalk on a slate as on 32. Letter her words on the slate only, no speech balloon. Brass candlestick with broad tray. Same night. First light by the last panel. Show only the current slate message each time. The promise is Ansa’s to make.
+
+### PANEL 1
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Aden has taken the slate onto his knees.
+
+ADEN<br />You could choose any child, Ansa. You've nearly ninety years of service left.
+
+### PANEL 2
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+The chalk wipes the slate and writes again. He watches the point move.
+
+SLATE: I've chosen.
+
+### PANEL 3
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Ellie kneels beside him.
+
+ELLIE<br />When they shut the doors at night, could you stay?
+
+SLATE: Who do you think stayed with him?
+
+### PANEL 4
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Aden covers his eyes with one hand. Ellie reads the freshly wiped slate as the chalk finishes.
+
+SLATE: I promise you both. I will watch over your child from cradle to grave.
+
+### PANEL 5
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+Dawn at the shutters. They sit hand in hand. The chalk rests on the table.
+
+ADEN<br />I've had her beside me since I was eight.
+
+ELLIE<br />I know.
+
+### PANEL 6
+
+INT. CORVARA TOWNHOUSE - NIGHT
+
+He turns to face her. She is crying again.
+
+ELLIE<br />If they'll let her go with our baby, I'll agree.
+
+ADEN<br />So will I.
+
+## PAGE 41J5
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie 22, dark waves and gold. Aden 32, clean-shaven, sea green, human with fine scars on face and hands. A later morning. The Antistes is an older man with iron-grey curls, plain russet robes and a bronze seal. A marriage register and a separate agreement. Ansa is still bound to Aden. No transfer or loss of magic before the birth.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes reads the proposed terms twice.
+
+ANTISTES<br />You mean to send a spirit into my nursery?
+
+ELLIE<br />She means to go. We want your word that she can stay.
+
+### PANEL 2
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes looks from one to the other.
+
+ANTISTES<br />And until then, my lord, you keep your magic.
+
+ADEN<br />I have no choice. Ansa must have another child in her care before I can release her.
+
+### PANEL 3
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie holds the unsigned agreement down with two fingers.
+
+ELLIE<br />Wherever you send our firstborn, Ansa goes too. Write it down.
+
+ANTISTES<br />For how long?
+
+ELLIE<br />For life.
+
+### PANEL 4
+
+INT. CORVARA TEMPLE - MORNING
+
+The Antistes adds a line and turns the parchment toward them.
+
+ANTISTES<br />You will bring the child here yourselves. I shall witness the transfer.
+
+### PANEL 5
+
+INT. CORVARA TEMPLE - MORNING
+
+Ellie signs. Aden signs beneath her. The Antistes opens the marriage register.
+
+ANTISTES<br />I'll marry you. But only because both your gifts will lie dormant once the spirits are gone.
+
 ## PAGE 41K
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
@@ -3357,7 +3637,7 @@ In the sunlit circular library, port ledgers stand beside botanical journals and
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** The summer after Bianca's wedding: Ellie about 23, gold shawl, dark long waves. Aden about 33 in sea-green shirtsleeves, clean-shaven, human and still scarred on face/hands. Newborn in yellow wool, sleeping, then lowered into carved cradle. Keep warm hearth, table, cradle and lantern beam spatially consistent. Their dialogue is affectionate and mutual, not teasing at her expense. Show the carved rattle resting on the blanket clear of baby's hands, then it rises with no hand, cradle gently rocking. Ansa is invisible; shimmer only. Put final caption after the reader sees this, no magical diagnosis of the baby or extra text.
+**Continuity and composition:** The summer after Bianca's wedding: Ellie about 23, gold shawl, dark long waves. Aden about 33 in sea-green shirtsleeves, clean-shaven, human and still scarred on face/hands. Newborn in yellow wool, sleeping, then lowered into carved cradle. Keep warm hearth, table, cradle and lantern beam spatially consistent. Keep the poses. They are trying to remember the small ordinary things about their child. Show the carved rattle resting on the blanket clear of baby's hands, then it rises with no hand, cradle gently rocking. Ansa is invisible; shimmer only. Ansa still serves Aden. This is familiar household help. The change of charge takes place only at the temple on 43A. No final caption here.
 
 ### PANEL 1
 
@@ -3375,9 +3655,9 @@ INT. LIGHTHOUSE KITCHEN - EVENING
 
 Aden bends over the carved wooden cradle beside Ellie's chair, carefully lowering the sleeping baby into it.
 
-ADEN<br />One down. Five to go, if I get my way.
+ADEN<br />I remember telling you I wanted six.
 
-ELLIE<br />Ask me again after this one sleeps through a whole night.
+ELLIE<br />You said six apiece.
 
 ### PANEL 3
 
@@ -3385,11 +3665,11 @@ INT. LIGHTHOUSE KITCHEN - EVENING
 
 Aden kisses the top of Ellie's head. She leans against him, smiling down at the cradle.
 
-ADEN<br />We'll decide together.
+ELLIE<br />Do you suppose Ansa knows the song Papa used to sing to us?
 
-ELLIE<br />Clara wants to know whether her baby will have the gift.
+ADEN<br />You sing it every night.
 
-ADEN<br />Tell her I haven't the faintest idea.
+ELLIE<br />I wish I'd asked him for the rest.
 
 ### PANEL 4
 
@@ -3401,10 +3681,136 @@ Close on the wooden cradle beside the warm hearth. The baby stirs slightly in th
 
 INT. LIGHTHOUSE KITCHEN - EVENING
 
-A small carved wooden rattle hovers above the cradle rail in a quiet shimmer of firelit dust. The cradle rocks gently by itself. Silent and invisible, Ansa takes up her watch over Aden's child.
+A small carved wooden rattle hovers above the cradle rail in a quiet shimmer of firelit dust. The cradle rocks gently by itself. Ansa helps Aden settle the baby as she has so often helped him at home. Aden's bond with Ansa remains intact.
 
-At the bottom, after the reader sees the unheld rattle and rocking cradle.
+## PAGE 43A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The firstborn is a small baby in the familiar yellow blanket. No indication of the baby's magical ability. Ansa is invisible, evident only through touch, wind and the rattle. Aden remains bound to Ansa until she has taken the child into her care. Keep the rattle clear of the infant. Show the new charge before the release.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+CAPTION: WHEN THEY BROUGHT THEIR FIRSTBORN TO CORVARA.
+
+Ellie holds the baby against her shoulder. The nurse waits beside a cradle. The Antistes has brought the agreement with its bronze seal.
+
+### PANEL 2
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+Ellie passes the baby into the nurse's waiting arms. For a moment her fingers still hold a corner of the yellow blanket.
+
+ELLIE<br />The little fist comes out. You'll tuck it in a dozen times.
+
+### PANEL 3
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+The nurse settles the baby in the temple cradle. A fist works its way out. The nurse smiles and leaves it free.
+
+NURSE<br />Then we'll leave it out.
+
+### PANEL 4
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+Aden sets the familiar wooden rattle on the table beside the cradle.
+
+ADEN<br />Ansa, will you take this child into your care?
+
+### PANEL 5
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+The rattle rises above the table. A faint white shimmer settles close around the cradle, which begins to rock. A thread of blue still runs to Aden's open hand. They wait until the child settles. Silent.
+
+### PANEL 6
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+Only now does Aden speak. The last blue thread slips from his fingers. The cradle goes on rocking.
+
+ADEN<br />Then I release you, Ansa.
+
+ADEN<br />Thank you.
+
+## PAGE 43B
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The firstborn is a small baby in the familiar yellow blanket. No indication of the baby's magical ability. Ansa is invisible, evident only through touch, wind and the rattle. After the transfer. A bowl of still water recalls Ellie's childhood. Show the result for both adults, never test the child. The child stays here with the nurse and Ansa.
+
+### PANEL 1
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+The Antistes sets a shallow bowl beside the signed agreement. Aden holds his hand above the water as he used to do over the practice cup. Nothing stirs.
+
+### PANEL 2
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+Ellie takes her turn. Her fingers hover above the surface in the same gesture she made at four. No ripples.
+
+ANTISTES<br />Both gifts dormant, now that your spirits are gone.
+
+### PANEL 3
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+He presses the seal into wax.
+
+ANTISTES<br />You've kept your word, my lord.
+
+ELLIE<br />See that you keep yours.
+
+### PANEL 4
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+At the nursery door Aden waits for Ellie. The baby lies in the cradle, the nurse sitting beside it. Ellie looks back.
+
+ELLIE<br />Ansa?
+
+### PANEL 5
+
+INT. CORVARA TEMPLE NURSERY - MORNING
+
+The breeze lifts a lock of Ellie's hair and tucks it behind her ear. Beside the cradle the rattle still hangs in the air.
 
 CAPTION: She would stay with this child from cradle to grave. When her service was done, she would have her soul.
+
+## PAGE 43C
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. Back at the lighthouse after the return journey. The baby and Ansa remain at the temple. Silent page. No captions, words, sound effects or end lettering. Hide the new cat entirely until the last panel. No glimpse, silhouette, paw or reflection earlier. Final panel takes the lower half of the sheet.
+
+### PANEL 1
+
+INT. LIGHTHOUSE KITCHEN - NIGHT
+
+The kitchen door stands open. Aden carries in their travel bags and sets the small counting-house cashbox down just inside the door. Ellie has stopped just inside. The wooden cradle stands empty beside the cold hearth.
+
+### PANEL 2
+
+INT. LIGHTHOUSE KITCHEN - NIGHT
+
+Later. A small fire burns. Ellie sits in her usual chair. Aden draws his up beside hers. Neither has taken off a cloak.
+
+### PANEL 3
+
+INT. LIGHTHOUSE KITCHEN - NIGHT
+
+Their hands find each other on the arm of her chair. Both turn toward the open door.
+
+### PANEL 4
+
+INT. LIGHTHOUSE KITCHEN - NIGHT
+
+A new cat has walked in and settled itself on the counting-house cashbox beside the door, just as Boots once did. A young, long-legged ginger cat with a white blaze and four ginger paws, quite distinct from the old scarred torbie. It looks straight at them. No glow. No one speaks. End here.
 
 END.
