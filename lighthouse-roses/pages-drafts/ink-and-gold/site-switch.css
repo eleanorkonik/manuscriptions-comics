@@ -1,0 +1,91 @@
+.art-choice {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  position: relative;
+  color: var(--ink);
+  background: var(--paper);
+}
+.art-choice::before {
+  content: "";
+  position: absolute;
+  left: .65rem;
+  width: .85rem;
+  height: .85rem;
+  border-radius: 50%;
+  pointer-events: none;
+  background: conic-gradient(from 30deg, #d67653 33%, #e1b74f 33% 66%, #3a7895 66%);
+  box-shadow: 0 0 0 1px #0002;
+}
+.art-choice[data-style="ink"]::before {
+  background: linear-gradient(120deg, #29271f 48%, #dcac44 48%);
+  outline: 1px solid #ffffff70;
+}
+.art-choice select {
+  margin: 0;
+  min-height: 2.35rem;
+  min-width: 7.5rem;
+  padding: 0 .25rem 0 1.8rem;
+  font: 550 .86rem/1.2 system-ui, sans-serif;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+  border: 1px solid var(--rule);
+  border-radius: 5px;
+}
+.art-choice select:focus-visible {
+  outline: 2px solid var(--ochre);
+  outline-offset: 1px;
+}
+.jump-nav .art-choice {
+  padding-right: .45rem;
+  margin-right: .25rem;
+  border-right: 1px solid var(--rule);
+}
+.folio-links {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: .1rem;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.folio-links a:focus-visible { outline-offset: -2px; }
+.zoom-bar .art-choice {
+  color-scheme: dark;
+  color: #f0e7d0;
+  background: #16140f;
+}
+.zoom-bar select { border-color: #b8ab8d; }
+.art-notice:not(:empty) {
+  position: fixed;
+  inset: auto 50% max(1rem, env(safe-area-inset-bottom)) auto;
+  transform: translateX(50%);
+  width: min(92%, 30rem);
+  text-align: center;
+  padding: .65rem 1rem;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--rule);
+  border-radius: .4rem;
+  z-index: 101;
+  box-shadow: 0 2px 12px #0004;
+}
+.art-notice:empty { margin: 0; flex: none; }
+@media (pointer: coarse) {
+  .art-choice select { font-size: max(1rem, 16px); }
+}
+@media (max-width: 39rem) {
+  .zoom-bar .zoom-caption { display: none; }
+  .zoom-bar .zoom-position { margin: auto; }
+}
+@media (max-width: 24rem) {
+  .art-choice::before { display: none; }
+  .art-choice select { padding-left: .35rem; min-width: 6.2rem; }
+  .zoom-bar { padding-inline: .35rem; gap: .3rem; }
+  .zoom-bar .zoom-position { font-size: .82rem; }
+  .zoom-bar .zoom-btn { padding-inline: .4rem; }
+}
+@media print {
+  .art-choice, .art-notice { display: none; }
+}
