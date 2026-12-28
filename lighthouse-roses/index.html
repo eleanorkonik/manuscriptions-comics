@@ -7,6 +7,7 @@
     <link rel="icon" href="data:," />
     <title>The Lighthouse Rose</title>
     <meta name="description" content="The Lighthouse Rose by Eleanor Konik." />
+    <link rel="alternate" type="application/rss+xml" title="The Lighthouse Rose" href="feed.xml" />
     <style>
       :root {
         --paper: #ebebeb;
@@ -171,6 +172,109 @@
         outline-offset: 2px;
       }
 
+      .page-spread { display: block; }
+      .companion { margin: 0.7rem 0 0; }
+      .companion-panel {
+        border: 1px solid var(--rule);
+        background: var(--sheet);
+      }
+      .companion-summary {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        grid-template-areas:
+          "kicker teaser"
+          "title title";
+        gap: 0.15rem 0.65rem;
+        align-items: baseline;
+        padding: 0.65rem 0.8rem;
+        cursor: pointer;
+        list-style: none;
+        text-align: left;
+      }
+      .companion-summary::-webkit-details-marker { display: none; }
+      .companion-summary::marker { content: ""; }
+      .companion-kicker {
+        grid-area: kicker;
+        font-size: 0.78rem;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ochre-dark);
+        white-space: nowrap;
+      }
+      .companion-title {
+        grid-area: title;
+        font-size: 1.02rem;
+        text-align: left;
+      }
+      .companion-teaser-line {
+        grid-area: teaser;
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        color: var(--ink-soft);
+        font-size: 0.95rem;
+      }
+      .companion-panel[open] .companion-teaser-line { display: none; }
+      .companion-article {
+        padding: 0 0.9rem 1rem;
+        font-size: 1rem;
+        line-height: 1.55;
+      }
+      .companion-article h1,
+      .companion-article h2,
+      .companion-article h3 {
+        font-weight: normal;
+        line-height: 1.3;
+        margin: 1.1rem 0 0.45rem;
+      }
+      .companion-article h1 { font-size: 1.28rem; }
+      .companion-article h2 { font-size: 1.12rem; }
+      .companion-article p, .companion-article ul, .companion-article ol {
+        margin: 0.55rem 0;
+      }
+      .companion-article ul, .companion-article ol { padding-left: 1.2rem; }
+      .companion-teaser { color: var(--ink-soft); }
+      .companion-draft-flag {
+        color: var(--ochre-dark);
+        font-style: italic;
+      }
+      .companion-summary:focus-visible {
+        outline: 2px solid var(--ochre-dark);
+        outline-offset: 2px;
+      }
+
+      @media (min-width: 960px) {
+        body.has-companion-pages { max-width: 1240px; }
+        body.has-companion-pages .page:not(.has-companion) {
+          max-width: 828px;
+          margin-left: auto;
+          margin-right: auto;
+        }
+        .page.has-companion .page-spread {
+          display: grid;
+          grid-template-columns: minmax(0, 2fr) minmax(16rem, 1fr);
+          gap: 1.25rem 1.5rem;
+          align-items: start;
+        }
+        .page.has-companion .companion {
+          margin: 0;
+          position: sticky;
+          top: 3.6rem;
+          max-height: calc(100vh - 4.4rem);
+          overflow: auto;
+        }
+        .page.has-companion .companion-summary {
+          cursor: default;
+          grid-template-columns: 1fr;
+          grid-template-areas:
+            "kicker"
+            "title";
+        }
+        .page.has-companion .companion-teaser-line { display: none; }
+        .page.has-companion .companion-title { font-size: 1.18rem; }
+      }
+
       /* Click-to-zoom overlay: the page image large in a full-screen
          layer that scrolls and pans; the reading scroll underneath
          stays exactly where it was. */
@@ -291,6 +395,21 @@
       }
       .site-footer a { display: inline-block; padding: 0.35rem 0.2rem; }
 
+      @media (max-width: 959px) {
+        .companion-summary {
+          grid-template-columns: minmax(0, 1fr);
+          grid-template-areas:
+            "kicker"
+            "teaser";
+        }
+        .companion-title { display: none; }
+        .companion-panel[open] .companion-summary {
+          grid-template-areas:
+            "kicker"
+            "title";
+        }
+        .companion-panel[open] .companion-title { display: block; }
+      }
       @media (max-width: 560px) {
         body { padding: 1.2rem 0.5rem 2rem; font-size: 16px; }
         .comic-title { font-size: 1.9rem; }
@@ -727,7 +846,7 @@
     </main>
 
     <footer class="site-footer">
-      <p><em>The Lighthouse Rose</em> by Eleanor Konik &middot; <a href="https://eleanorkonik.com">Manuscriptions</a></p>
+      <p><em>The Lighthouse Rose</em> by Eleanor Konik &middot; <a href="https://eleanorkonik.com">Manuscriptions</a> &middot; <a href="feed.xml">RSS</a></p>
     </footer>
 
     <div class="zoom-overlay" id="zoom-overlay" hidden role="dialog" aria-modal="true" aria-label="Enlarged comic page">
@@ -746,6 +865,43 @@
         <img class="zoom-img" id="zoom-img" alt="" />
       </div>
     </div>
+
+    <script>
+      /* Companion essays: desktop keeps the article open beside the
+         comic; mobile starts collapsed and opens from the teaser bar
+         or a #behind-<sheet> link. */
+      (function () {
+        "use strict";
+        var desktop = window.matchMedia("(min-width: 960px)");
+        function panels() {
+          return document.querySelectorAll("details.companion-panel");
+        }
+        function syncDesktop() {
+          Array.prototype.forEach.call(panels(), function (panel) {
+            if (desktop.matches) panel.open = true;
+          });
+        }
+        function openFromHash() {
+          var hash = window.location.hash || "";
+          if (hash.indexOf("#behind-") !== 0) return;
+          var target = document.getElementById(hash.slice(1));
+          if (!target) return;
+          var panel = target.querySelector("details.companion-panel");
+          if (panel) panel.open = true;
+          target.scrollIntoView();
+        }
+        syncDesktop();
+        openFromHash();
+        if (desktop.addEventListener) desktop.addEventListener("change", syncDesktop);
+        else if (desktop.addListener) desktop.addListener(syncDesktop);
+        window.addEventListener("hashchange", openFromHash);
+        Array.prototype.forEach.call(panels(), function (panel) {
+          panel.addEventListener("toggle", function () {
+            if (desktop.matches && !panel.open) panel.open = true;
+          });
+        });
+      })();
+    </script>
 
     <script>
       /* Old one-page-at-a-time permalinks (#/page/M, or #/issue/1/page/M)
