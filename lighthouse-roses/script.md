@@ -870,6 +870,48 @@ INT. LIGHTHOUSE LIBRARY - PRE-DAWN
 
 The library door stands open a hand's breadth. From the dark stairwell Aden looks down at the sleeping young woman in yellow. His hand may grip the real door edge, but the arm stays fully on the stairwell side, never passing through the solid door. Beside her elbow, the page of cramped vocabulary notes is plainly visible in the candlelight.
 
+## PAGE 15A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** Silent. Moments after 15.5 in the same circular library. Ellie 22, dark waves, plain gold dress, untrained. Aden 32, sea-green cloak, grey stone and olive bark on jaw and forearms. Cold light before dawn. The little saucer barely clears the candle stub. Only one corner of a paper leaf in the thick borrowed primer catches. Keep the plain charcoal notebook separate and intact. No magic, dialogue, sound effects or captions.
+
+### PANEL 1
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+Ellie stirs, blinks at her cramped notes and stubbornly goes back to reading. She draws the heavy open primer right up against the rim of her little saucer. Behind her, Aden is still at the partly open door.
+
+### PANEL 2
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+Ellie turns a thin page. Her eyes are already on the next line. The loose corner bows over the tiny saucer into the low flame. A crescent of brown creeps along the margin.
+
+### PANEL 3
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+A lick of flame runs up the corner. Ellie's eyes go wide. She jerks the book clear. Aden has pushed the door wide and is hurrying across the room.
+
+### PANEL 4
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+Ellie claps the book shut on the desk. A thin curl of smoke escapes between the boards. The candle stays upright, well clear of the book. Aden stops beside her.
+
+### PANEL 5
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+They peer down at the reopened, extinguished book. A small black scallop is missing from the blank margin. Ellie's fingertip still marks the line she was reading.
+
+### PANEL 6
+
+INT. LIGHTHOUSE LIBRARY - PRE-DAWN
+
+Aden slides the little saucer a good handspan away. Ellie follows it with her eyes. Without moving the candle back, she pulls the book toward it again. He stops the book with one stone finger. She looks up at him.
+
 ## PAGE 16
 
 **Production layout:** Two portrait sheets. First sheet panels 1–2 (warden dispatch); second sheet panels 3–5 (courier’s warning and breakfast). Preserve panel identifiers.
@@ -3701,7 +3743,7 @@ A small carved wooden rattle hovers above the cradle rail in a quiet shimmer of 
 
 INT. CORVARA TEMPLE NURSERY - MORNING
 
-CAPTION: WHEN THEY BROUGHT THEIR FIRSTBORN TO CORVARA.
+CAPTION: WHEN THEY BROUGHT THEIR FIRSTBORN TO THE TEMPLE.
 
 Ellie holds the baby against her shoulder. The nurse waits beside a cradle. The Antistes has brought the agreement with its bronze seal.
 
