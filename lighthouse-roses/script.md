@@ -1306,13 +1306,25 @@ ADEN<br />Yes. The prelates wrote to commend my decision to withdraw from court 
 
 INT. LIGHTHOUSE STUDY - EVENING
 
-She leans forward. He meets her eyes, perfectly deadpan. Leave a beat after his answer.
+She leans forward. He turns his stone-plated wrist up in the lamplight. Anyone can see the limestone. He has no reason to think she can see the magical cord.
 
 ELLIE<br />Didn't you tell them you couldn't leave?
 
-ADEN<br />That was their reply.
+ADEN<br />Temple mages can certainly see the curse as well as you can, Ellie.
+
+ELLIE<br />And they didn't try to help?
 
 ### PANEL 6
+
+INT. LIGHTHOUSE STUDY - EVENING
+
+He pulls his cuff back down. Ellie watches him. Give her thought a small private caption with no tail. She says nothing aloud here.
+
+ADEN<br />Why would they? From their perspective it's a perfect solution to a rogue mage.
+
+ELLIE (THOUGHT)<br />No wonder Boots warned me not to say anything.
+
+### PANEL 7
 
 INT. LIGHTHOUSE STUDY - EVENING
 
@@ -2636,6 +2648,62 @@ EXT. LIGHTHOUSE GATE - MORNING
 
 Hand in hand, Aden and Ellie walk back through the stone archway toward the open tower door. A warm yellow lamp glows in the kitchen window. Two saddled horses wait beside the gate with the port courier. His own horse stands tethered nearby.
 
+## PAGE 40A
+
+**Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
+
+**Continuity and composition:** The same day as the release, at the end of the ride. Ellie 22, dark waves, yellow wool under gold cloak, hands freshly bandaged. Aden 32, clean-shaven, sea green, fine scars on human hands and jaw. Both mounted on the horses from 40. The road above Corvara is empty. No lighthouse visible. Keep this conversation private. The settlement is tomorrow. Do not reveal Ellie’s gift to anyone.
+
+### PANEL 1
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+Below them the last light catches the temple roof above the harbor. Ellie reins in. Aden draws alongside.
+
+ELLIE<br />Aden. Before we go down there.
+
+### PANEL 2
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+She looks from the temple to the Warden's seal at his belt.
+
+ELLIE<br />Once you stand up for us in the guildhall, the whole city will know you're free.
+
+ADEN<br />Including the prelates.
+
+### PANEL 3
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+She turns in the saddle to face him.
+
+ELLIE<br />Let Bellini have his fee. We can pay another year's rent.
+
+ADEN<br />And Clara's dowry?
+
+ELLIE<br />She can wait. I won't ask you to make an enemy of the temple for us.
+
+### PANEL 4
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+Aden flexes the fingers of his left hand around the reins.
+
+ADEN<br />I could go back. Keep the courier at the gate. Run the port by letter.
+
+ADEN<br />I've spent seven years behind that gate, Ellie. I won't keep it shut for them.
+
+### PANEL 5
+
+EXT. ROAD ABOVE CORVARA - DUSK
+
+He turns his horse toward the lights below. He waits for her to draw level before they ride on together.
+
+ADEN<br />What time does the guild sit?
+
+ELLIE<br />At the morning bell.
+
 ## PAGE 41
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
@@ -2694,7 +2762,9 @@ ADEN<br />You've done your share, Ellie. Sleep as late as you like.
 
 EXT. CORVARA GUILDHALL - MORNING
 
-Ellie looks back. The clerks have just swept Aden away down the steps. Silent.
+Ellie looks back. The clerks have just swept Aden away down the steps. At the foot of the steps a temple clerk watches Aden walk away. He sends a runner up the street toward the same temple roof seen on 40A. Keep the words out of Aden's hearing. No one points at Ellie.
+
+TEMPLE CLERK<br />Tell the prelate the Warden's back. I saw him myself.
 
 ## PAGE 41A
 
