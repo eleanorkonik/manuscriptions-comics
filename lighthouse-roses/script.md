@@ -2670,7 +2670,7 @@ She looks from the temple to the Warden's seal at his belt.
 
 ELLIE<br />Once you stand up for us in the guildhall, the whole city will know you're free.
 
-ADEN<br />Including the prelates.
+ADEN<br />Including the Antistes of Corvara.
 
 ### PANEL 3
 
@@ -2764,7 +2764,7 @@ EXT. CORVARA GUILDHALL - MORNING
 
 Ellie looks back. The clerks have just swept Aden away down the steps. At the foot of the steps a temple clerk watches Aden walk away. He sends a runner up the street toward the same temple roof seen on 40A. Keep the words out of Aden's hearing. No one points at Ellie.
 
-TEMPLE CLERK<br />Tell the prelate the Warden's back. I saw him myself.
+TEMPLE CLERK<br />Tell the Antistes the Warden's back. I saw him myself.
 
 ## PAGE 41A
 
