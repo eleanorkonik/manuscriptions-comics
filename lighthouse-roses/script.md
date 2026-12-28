@@ -1186,7 +1186,7 @@ Aden marks her choice on the chart in ink and laughs outright. Ellie watches, de
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Adult Ellie in gold and Aden in sea green, with his human face and stone/bark jaw/forearms. Preserve their table positions, two supper plates, fishbone, bottle and face-up dispatches across panels 1–4. Ellie actually sets the glass down before speaking; her anger is about her father's life. The flashback is a separate time and sheet: Ellie age four, Boots an elderly normal-sized scarred torbie, white muzzle, pink nose, four white paws, gold eyes. Show ripples, paw touching hand, then the warning with one tail to Boots below their faces. Do not turn him into a giant cat or give the warning to Ellie.
+**Continuity and composition:** Adult Ellie in gold and Aden in sea green, with his human face and stone/bark jaw/forearms. Preserve their table positions, two supper plates, fishbone, bottle and face-up dispatches across panels 1–4. Ellie actually sets the glass down before speaking; her anger is about her father's life. The flashback is a separate time and sheet: Ellie age four, Boots an elderly normal-sized scarred torbie, white muzzle, pink nose, four white paws, gold eyes. Show Boots’s paw touching Ellie’s hand, her eyes following the spirit fingers, then his warning with one tail to Boots below their faces. Do not turn him into a giant cat or give the warning to Ellie.
 
 ### PANEL 1
 
@@ -1240,15 +1240,15 @@ ADEN<br />(frostily)<br />My father kept mine a secret while I was growing up.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-A full-page flashback, not a continuation of the supper. Ellie aged four, long dark hair, gold dress. Boots is an elderly normal-sized scarred grey-brown torbie with orange patches, white muzzle, pink nose, gold eyes and four white paws; preserve the physical sequence, the ripple then his paw with the translucent pale-white spirit hand emerging from it, then his warning at the bottom with one tail to him. The spirit hand is not an extra physical limb or a separate solid person.
+A full-page flashback, not a continuation of the supper. Ellie aged four, long dark hair, gold dress. Boots is an elderly normal-sized scarred grey-brown torbie with orange patches, white muzzle, pink nose, gold eyes and four white paws; show the translucent pale-white spirit hand emerging from his paw, Ellie noticing it, then his warning at the bottom with one tail to him. The spirit hand is not an extra physical limb or a separate solid person.
 
 ### PANEL 5
 
 INT. SMALL MERCHANT STUDY - DAY (FLASHBACK)
 
-ELLIE at four kneels on the hearthrug beside an aging, scarred torbie tomcat, BOOTS. A little ring of ripples spreads across a bowl of water beneath her hovering fingers. Boots rests one heavy white paw on her hand, gold eyes stern. A faint translucent, pale-white spirit hand emerges from that paw at the point of contact, visibly distinct from the cat's physical anatomy; his paw remains intact and grounded on Ellie's hand. Ellie can see the spirit hand and looks up at him, solemn and attentive.
+ELLIE at four kneels on the hearthrug beside an aging, scarred torbie tomcat, BOOTS. Boots rests one heavy white paw on her hand, gold eyes stern. A faint translucent, pale-white spirit hand emerges from that paw at the point of contact, visibly distinct from the cat's physical anatomy; his paw remains intact and grounded on Ellie's hand. Ellie reaches with her free hand for a translucent fingertip beyond the white paw. Boots follows her gaze.
 
-Place the balloon below their faces, after the reader sees the white paw stop the ripples. One tail to Boots.
+Place the balloon below their faces, after Boots notices that Ellie can see the spirit hand. One tail to Boots.
 
 BOOTS<br />Never let anyone know you can see it until you have left your father's home for good. Once you admit to magic, you will never see your father again.
 
@@ -3352,7 +3352,7 @@ INT. CORVARA TEMPLE - MORNING
 
 She meets his eyes.
 
-ELLIE<br />I was four. I stirred a bowl of water without touching it. Boots, Papa's cat, had a spirit in him. He saw me do it.
+ELLIE<br />I was four. Papa's cat, Boots, put his paw on my hand. I could see the fingers of the spirit inside him.
 
 ELLIE<br />When Boots died, the spirit went with him. After that I could still see magic.
 
@@ -3398,7 +3398,7 @@ INT. CORVARA TEMPLE - MORNING
 
 Aden lays his hands flat.
 
-ADEN<br />I couldn't so much as stir a cup of water.
+ADEN<br />Until Ansa came, I'd never worked a spell.
 
 ANTISTES<br />And you'd be willing to live that way again?
 
@@ -3749,29 +3749,27 @@ A small carved wooden rattle hovers above the cradle rail in a quiet shimmer of 
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** One morning in the Warden's house by Corvara's north gate. Ellie about 23 in gold, Aden about 33 in sea green with fine scars. Their young baby is awake, wrapped in the same yellow wool. Echo Ellie's childhood on 18.5. Establish the baby's own connection to the spirit realm before the visit to the temple. Ansa is still bound to Aden. No floating rattle, adult spell, wind or contact with the water. Keep the basin on a separate, steady table. The baby is held securely throughout.
+**Continuity and composition:** One morning in the Warden's house by Corvara's north gate. Ellie about 23 in gold, Aden about 33 in sea green with fine scars. Their young baby is awake, wrapped in the same yellow wool. Echo Ellie's childhood on 18.5. Establish the baby's own connection to the spirit realm before the visit to the temple. Ansa is still bound to Aden. Show Ansa's hand alone in the same faint outline Ellie sees on 32. No moving object, sound or breeze to attract the baby. The baby only sees and reaches. Keep the rattle out of sight.
 
 ### PANEL 1
 
 INT. WARDEN'S HOUSE, CORVARA - MORNING
 
-Ellie is seated beside the washstand, her baby cradled in the crook of one arm. The tiny fist that always works free of the blanket opens toward an earthenware bowl. A little ring spreads across the water directly below it.
+Ellie holds the baby in the crook of her arm. The little fist has worked free of the yellow blanket. The baby smiles at something just past Ellie's shoulder.
 
 ### PANEL 2
 
 INT. WARDEN'S HOUSE, CORVARA - MORNING
 
-Ellie looks sharply toward the doorway.
+Ellie turns. From her point of view, Ansa's pale, translucent fingers are waving a little greeting. The baby's eyes follow them.
 
-ELLIE<br />Ansa?
-
-ADEN (OFF)<br />She's up here with me. What is it?
+ELLIE<br />Aden?
 
 ### PANEL 3
 
 INT. WARDEN'S HOUSE, CORVARA - MORNING
 
-Aden stands beside Ellie now. The baby's fist has closed. The water is perfectly still. Both adults' hands are well away from the bowl.
+Aden comes to her side. Ansa pauses. The baby's gaze stays fixed on the suspended hand.
 
 ELLIE<br />Watch.
 
@@ -3779,21 +3777,21 @@ ELLIE<br />Watch.
 
 INT. WARDEN'S HOUSE, CORVARA - MORNING
 
-Repeat the composition of four-year-old Ellie's hand over the bowl on 18.5. This time it is the baby's little hand. The fingers uncurl. The same clear concentric ripples spread beneath them. Leave daylight between fingertips and water.
+Ansa draws her hand slowly to the other side. The baby turns and reaches for her outstretched finger before it touches the skin. Echo Ellie's reach toward the spirit hand on 18.5.
 
 ### PANEL 5
 
 INT. WARDEN'S HOUSE, CORVARA - MORNING
 
-Aden sits down beside her. Ellie folds the tiny hand in hers.
+The tiny fist closes around Ansa's pale finger. Aden sits down beside Ellie.
 
-ELLIE<br />I was four before I could do that.
+ELLIE<br />The baby can see her.
 
 ### PANEL 6
 
 INT. WARDEN'S HOUSE, CORVARA - MORNING
 
-They sit together in silence. The water settles. Ellie kisses the little fist.
+Ansa eases her finger free. The baby's eyes follow it away. Ellie kisses the little fist.
 
 ## PAGE 43A
 
@@ -3853,21 +3851,19 @@ ADEN<br />Thank you.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. After the transfer. A bowl of still water recalls Ellie's childhood. Show the result for both adults, never test the child. The child stays here with the nurse and Ansa.
+**Continuity and composition:** Ellie about 23, dark waves and gold. Aden about 33, clean-shaven in sea green with fine scars on face and hands. The Antistes is an older man with iron-grey curls, russet robes and a bronze seal. A kind wet nurse in plain undyed linen. The baby in the familiar yellow blanket has already shown a connection to the spirit realm at home on 43R. Ansa is invisible, evident only through touch, wind and the rattle. After the transfer. The severed blue thread and the continuing care of the child carry the scene. No test or new spell. The child stays here with the nurse and Ansa.
 
 ### PANEL 1
 
 INT. CORVARA TEMPLE NURSERY - MORNING
 
-The Antistes sets a shallow bowl beside the signed agreement. Aden holds his hand above the water as he used to do over the practice cup. Nothing stirs.
+Aden looks down at the empty hand where the blue thread had been. His fingers slowly close.
 
 ### PANEL 2
 
 INT. CORVARA TEMPLE NURSERY - MORNING
 
-Ellie takes her turn. Her fingers hover above the surface in the same gesture she made at four. No ripples.
-
-ANTISTES<br />Neither of you can stir the water now. Your magic lies dormant.
+Ellie takes his hand. The Antistes turns back to the agreement. The cradle goes on rocking behind him.
 
 ### PANEL 3
 
