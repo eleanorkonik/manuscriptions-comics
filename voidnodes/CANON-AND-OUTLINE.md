@@ -510,9 +510,8 @@ scavenger beast attacks" undecided. Proposed solution:
   build a home that outlives them.
 - **Turning point:** planting the Eliok House. The comic's thesis: a world
   worth living in is built by keeping, not by consuming.
-- **Exit state:** Tuft stage 5 (Arboreal); a real world with a magic system
-  and a society. Survivors complete: Varis, Emmy, Dax, Chris, Tilly, Lira,
-  Callum, Angya. Eliok House planted (kept); Frost Condenser and Seed Vault fed.
+- **Exit state:** Tuft stage 5 (Arboreal); 300 lifetime motes; a real world with a magic system
+  and a society. Survivors complete: Varis, Emmy, Dax, Chris, Tilly, Lira, Callum, Angya. Eliok House planted (kept); Frost Condenser and Seed Vault fed.
   Maudra and Sevarik's home, and the world, endure.
 - **Art notes:** void-ice, an ancient ship, Eliok inscriptions, the warm
   little house with smoke and a great tree; the mature world's daylight (the fed
