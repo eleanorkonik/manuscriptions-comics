@@ -311,8 +311,9 @@ scavenger beast attacks" undecided. Proposed solution:
 - **The Silver Slippers and "home."** Because Maudra never traveled (the spot
   broke away rather than her stepping across), the Silver Slippers do not
   reverse a journey. They open a way back to a thin place, a visit rather than
-  an undoing, used once in Chapter 7 to bring someone home from the Frozen
-  Wreck. **[INVENTION: for Eleanor]**
+  an undoing, used once in Chapter 7 to bring Callum home from the Frozen Wreck
+  (he is cut off by the collapsing vault and cannot make the void trip back).
+  **[INVENTION: for Eleanor]**
 
 ## 6. Act and chapter outline
 
@@ -328,6 +329,23 @@ scavenger beast attacks" undecided. Proposed solution:
 | 6 | Later Zones: Building a Larger World | 64 to 75 | 12 |
 | 7 | The Frozen Wreck and the Maturing World | 76 to 89 | 14 |
 | | **Total** | **1 to 89** | **89** |
+
+### 6.1a Act structure and file integration
+
+The comic runs in three acts. Each of the seven chapter drafts is its own file that
+begins with `# Voidnodes` and numbers its pages from that chapter's range in the table
+above (so Chapter 3 begins `## PAGE 27`); a chapter writer does **not** add an `# ACT`
+heading. The eighth assignment concatenates the seven files in order, keeps the first
+`# Voidnodes` and the last `END.`, and inserts the three act divisions.
+
+- **Act One — Arrival and the Empty Skerry** (Chapters 1 to 2, pages 1 to 26): Maudra
+  is pulled in, rescued, given the ring; the empty skerry; the first keep-or-feed.
+- **Act Two — Building the Household** (Chapters 3 to 6, pages 27 to 75): survivors
+  rescued and assigned, the skerry built and grafted, the world grown toward the
+  frozen wreck.
+- **Act Three — The Frozen Wreck and the Mature World** (Chapter 7, pages 76 to 89):
+  the Eliok revealed, the final keep-or-feed, the seed matures. **[INVENTION: for
+  Eleanor: confirm the three-act split.]**
 
 ### 6.2 Chapter 1: Act I: Arrival, Rescue, and the Empty Skerry (pages 1 to 14)
 
@@ -396,7 +414,8 @@ scavenger beast attacks" undecided. Proposed solution:
 - **Turning point:** feeding the Lodestone. They choose people over the
   ability to find their own way, and must now rely on Varis.
 - **Exit state:** Tuft stage 3 (Sapling); 75 lifetime motes (the Lodestone's 9
-  fed, the rest scavenged from the dying wreck); sphere holds a household.
+  fed, 15 with the White Feather; the rest scavenged, much of it from the dying
+  wreck); sphere holds a household.
   Survivors: Varis (watch), Emmy (salvage), Dax (build). Salvage Core and
   Stabilization Engine installed. Navigator's Lodestone fed.
 - **Art notes:** rusted hull, cold blue void-light, rats, ticking automatons;
@@ -443,7 +462,8 @@ scavenger beast attacks" undecided. Proposed solution:
   is solved. (7) The **Chloroplast Prism**, the **Mycorrhizal Nexus** and the
   **Bloom Catalyst** found. (8) The keep-or-feed decisions: keep the Growth
   Lattice (the community's heart), feed the Chime, the Censer, the Prism and the
-  Nexus. (9) The verdant biome grafts onto the sphere, now past the 75-mote
+  Nexus; the Bloom Catalyst is held for later use, neither kept nor fed, its
+  five charges saved. (9) The verdant biome grafts onto the sphere, now past the 75-mote
   grafting threshold the seed crossed in the Debris Field; Tuft surges into its
   fourth stage.
 - **Conflict:** how much to feed the growth of the world versus keep for the
@@ -451,10 +471,12 @@ scavenger beast attacks" undecided. Proposed solution:
 - **Turning point:** keeping the Growth Lattice. They value the bond of the
   community over the raw growth it could have been fed for.
 - **Exit state:** Tuft stage 4 (Verdant); 158 lifetime motes (the Chime,
-  Censer, Prism and Nexus fed for 38, the rest scavenged); a multi-biome sphere
-  (skerry, garden, coral, verdant). Survivors now include Chris (garden/watch),
-  Tilly (farming) and Lira (botany/science/healing). Growth Lattice installed;
-  Chime, Censer, Prism, Nexus fed.
+  Censer, Prism and Nexus fed for 38, carried just past the 150 threshold;
+  little was scavenged this chapter as the household focused on solving both
+  zones and grafting the verdant biome); a multi-biome sphere (skerry, garden,
+  coral, verdant). Survivors now include Chris (garden/watch), Tilly (farming)
+  and Lira (botany/science/healing). Growth Lattice installed; Chime, Censer,
+  Prism, Nexus fed.
 - **Art notes:** bioluminescent blues and greens, overgrown hydroponics,
   crystallized coral, roots the size of beams; the Bloom Catalyst's instant
   eruption of flowers and fruit.
@@ -476,17 +498,21 @@ scavenger beast attacks" undecided. Proposed solution:
   distant, a warning, not a destination.
 - **Conflict:** the move from shelter to society; the cost of each graft; the coming danger.
 - **Turning point:** the decision to seek the Frozen Wreck, knowing Varis's warning.
-- **Exit state:** Tuft stage 4, near stage 5; 240 lifetime motes (two later
-  drifts scavenged and fed; the Bloom Catalyst spent, not fed); several grafted
-  habitats; a functioning society of eight. The way to the Frozen Wreck is open.
+- **Exit state:** Tuft stage 4, still 60 short of the fifth stage; 240
+  lifetime motes (two later drifts scavenged for roughly 82 motes of material
+  and fed; the Bloom Catalyst spent, not fed). The seed growing mostly from
+  scavenged material over time rather than from fed artifacts is deliberate
+  (2.3). Several grafted habitats; a functioning society of eight (Maudra,
+  Sevarik, and six survivors). The way to the Frozen Wreck is open.
 - **Art notes:** a widening, busy world; graft-lines where new habitats join
   the bubble; the first signs of a society at work; the cold wrong lights of the
   frozen wreck on the horizon.
 
 ### 6.8 Chapter 7: The Frozen Wreck and the Maturing World (pages 76 to 89)
 
-- **Entry state:** Tuft stage 4, 240 lifetime motes, a society of eight,
-  several grafted habitats. The way to the Frozen Wreck open.
+- **Entry state:** Tuft stage 4, 240 lifetime motes, a society of eight
+  (Maudra, Sevarik, and six survivors), several grafted habitats. The way to
+  the Frozen Wreck open.
 - **Major scenes.** (1) The ancient ship locked in void-ice; the biggest
   challenges and choices. (2) **Angya**, a battle-hardened warrior of the old
   ships; recruited only after a combat demo. (3) **Callum**, a scholar
@@ -495,24 +521,33 @@ scavenger beast attacks" undecided. Proposed solution:
   Vault** in the quarters found. (5) Callum's translations reveal the Eliok: a
   precursor civilization that grew worlds from seeds to survive their dying
   universe, and that died out because they fed their seeds everything and kept
-  nothing, leaving vast empty worlds. (6) The **Eliok House** in the vault: a
-  house that fits in the palm, smoke at its grate, a great tree around the door;
-  the biggest decision. (7) The debate: feed it for 25 motes and mature the
-  world fast, or plant it and build a home that stays. (8) They plant it. It
-  sprouts roots by the shelter: two beds, a dryad that helps one crop grow each
-  day, "once it takes root, it stays." (9) The Frost Condenser and the Seed
-  Vault are fed; the seed matures. (10) Tuft reaches stage 5. The world is real:
-  its magic is growth-bonding (kept things retain and multiply their power; fed
-  things become the world's life-force), and its people are the rescued, each
-  bringing a craft. (11) The shell city is revealed as an Eliok ruin, the
-  warning made stone. (12) The household, now a society, in the world they kept.
+  nothing, leaving vast empty worlds. The wreck's inscriptions and star-charts
+  name the distant shell city as the Eliok's ruined colony. (6) The **Eliok
+  House** in the vault: a house that fits in the palm, smoke at its grate, a
+  great tree around the door; the biggest decision. (7) The debate: feed it for
+  25 motes and mature the world fast, or plant it and build a home that stays.
+  (8) They plant it. It sprouts roots by the shelter: two beds, a dryad that
+  helps one crop grow each day, "once it takes root, it stays." (9) The Frost
+  Condenser and the Seed Vault are fed; the seed matures. (10) Tuft reaches
+  stage 5. The world is real: its magic is growth-bonding (kept things retain
+  and multiply their power; fed things become the world's life-force), and its
+  people are the rescued, each bringing a craft. (11) The shell city is revealed
+  as an Eliok ruin, the warning made stone, the colony the wreck's charts named.
+  (12) Getting home: the vault fails as they leave. Callum, cut off by falling
+  ice, cannot survive the void trip back, so Maudra uses the Silver Slippers'
+  single charge (kept from Chapter 6) to open a way home to the skerry's thin
+  place and bring him through. That is the Slippers' one use. (13) The
+  household, now a society of ten, in the world they kept.
 - **Conflict:** consume the greatest treasure to mature fast, or plant it and
   build a home that outlives them.
 - **Turning point:** planting the Eliok House. The comic's thesis: a world
   worth living in is built by keeping, not by consuming.
-- **Exit state:** Tuft stage 5 (Arboreal); 300 lifetime motes; a real world with a magic system
-  and a society. Survivors complete: Varis, Emmy, Dax, Chris, Tilly, Lira, Callum, Angya. Eliok House planted (kept); Frost Condenser and Seed Vault fed.
-  Maudra and Sevarik's home, and the world, endure.
+- **Exit state:** Tuft stage 5 (Arboreal); 300 lifetime motes; a real world
+  with a magic system and a society of ten: Maudra, Sevarik, and the eight
+  survivors (Varis, Emmy, Dax, Chris, Tilly, Lira, Callum, Angya). Eliok House
+  planted (kept); Frost Condenser and Seed Vault fed. The Silver Slippers'
+  single return is spent bringing Callum home. Maudra and Sevarik's home, and
+  the world, endure.
 - **Art notes:** void-ice, an ancient ship, Eliok inscriptions, the warm
   little house with smoke and a great tree; the mature world's daylight (the fed
   Censer) and its protective winter-magic (the fed Condenser). The final page
@@ -571,7 +606,7 @@ Follow the canonical `lighthouse-roses/script.md` structure exactly.
    `COLOR:` line, then present-tense action.
 6. Lettering: `CAPTION:`, `SFX:`, and dialogue as `NAME<br />line`. Use `NAME (OFF)<br />line`,
    `NAME (THOUGHT)<br />line` and `NAME (CAPTION)<br />line` where needed. Text inside the
-   artwork is `<i>like this</i>`.
+   artwork is `<i>like this</i>`. A spoken line reads `Sevarik<br />Hold on to me.`
 7. `END.` only after the final panel of the whole comic.
 
 ### 8.1 Worked sample: Chapter 1, page 1
@@ -623,9 +658,8 @@ CAPTION: She checks the box she has checked for four years, though nothing ever 
 
 INT. POST OFFICE BOX ROOM - BEFORE DAWN
 
-Close on her phone screen in the dark. Her thumb hovers over a reply.
-
-LETTERING: HAL (text message): Mare foaled. Healthy colt, on its feet.
+Close on her phone screen in the dark. Her thumb hovers over a reply. The
+message reads: <i>Mare foaled. Healthy colt, on its feet.</i>
 
 CAPTION: Hal, before the sun is up, already at the barn.
 
@@ -666,6 +700,9 @@ CAPTION: The morning she stepped out, the yard was gone.
    (0, 30, 75, 150, 300 lifetime motes) and has the seed reach maturity (300) by feeding
    artifacts (91 motes) plus feeding scavenged materials over the months the story covers. The
    per-chapter lifetime totals in Section 6 reflect this. Confirm the intended scale.
+8. **Minor artifact placements.** Where the game leaves an artifact's provenance open, this
+   outline places it: the Red Clown Nose is found among the sorted salvage at the skerry, and
+   the Silver Slippers on a later drift. Both placements are the comic's, not the game's.
 
 ## 10. Sources
 
