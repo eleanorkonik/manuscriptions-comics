@@ -17,3 +17,14 @@ Every unfinished production task must have an open issue in this repository. Thi
 The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
 
 Follow the [production guide](lighthouse-roses/README.md). Claim one script page at a time on the [production board](https://github.com/eleanorkonik/manuscriptions-comics/issues/1) and link its issue. Keep the board current when claiming, releasing or handing off work. Use script page IDs, since reader positions and asset numbers can differ.
+
+## Comic Page QA Checklist
+
+Visually inspect every newly generated or edited comic page before accepting or committing it:
+
+- **Speaker attribution & balloon tails:** Confirm every speech-bubble tail points unambiguously to the correct speaking head (or indicated off-panel edge) and never to a listener.
+- **Reading order:** Verify balloons and captions read cleanly left-to-right, top-to-bottom in scripted order without overlapping faces or borders.
+- **No leaked script metadata:** Check that zero scene sluglines (`INT.`/`EXT.`), panel headers, stage directions, or unscripted extra words appear in the artwork.
+- **Visual & cast continuity:** Verify character likenesses, clothing colors, ages, curse state (e.g., cursed stone/bark vs. post-curse scarred human Haden), background geography (no lighthouse visible from Corvara), and that all speaking characters remain visible in multi-person scenes.
+- **Lettering font standard:** All deterministic relettering and caption overlays must use **PatrickHandSC-Regular.ttf** (see lighthouse-roses/lettering-audit-cc1e034.md), matched to page-01.webp / page-05.webp: 16-20px cap height, tall narrow uppercase proportions (about 0.84x horizontal condense), crisp deep-black ink, centered lines, generous box margins. Never mix AI-rendered and TTF caption fonts on the same page.
+- **Caption-box convention:** Neutral narrator/time captions use warm-white rectangles (#FDFCF9 fill, 2px #1A1A1A border). Spoken character voiceover over flashbacks uses tailless rounded bubbles (#F6FAF5 fill, speaker-colored 2px border such as #1F4A3C sea-green for Haden), alongside page-s42.webp's speaker-tinted caption boxes (pale sea-green for Haden; pale warm gold for Ellie).
