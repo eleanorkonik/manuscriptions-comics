@@ -4009,7 +4009,7 @@ They emerge into the sun hand in hand. A breeze lifts Ellie's veil clear of both
 
 EXT. TOWNHOUSE COURTYARD - AFTERNOON
 
-Ellie and Haden's wedding reception in the townhouse courtyard. Garlands of white and pink blossoms hang between the courtyard arches. Musicians play fiddle and lute. CLARA, laughing, dances with her suitor SIGNOR FERRI on the flagstones. At the open gate SIENNA sits astride her dappled bay mare, showing off the new tooled-leather reins.
+Ellie and Haden's wedding reception in the townhouse courtyard. Garlands of white and pink blossoms hang between the courtyard arches. Musicians play fiddle and lute. CLARA, laughing, dances with her suitor SIGNOR FERRI on the flagstones. At the right of the panel SIENNA stands on the flagstones in her muted brick-red dress, smiling as she watches Clara dance. Keep the courtyard free of horses and riding gear.
 
 Bottom of the panel, below the dancing couple.
 
