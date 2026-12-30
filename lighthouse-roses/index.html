@@ -243,7 +243,10 @@
         outline-offset: 2px;
       }
 
-      @media (min-width: 960px) {
+      @media (max-width: 959px), print {
+        .essay-toggle { display: none; }
+      }
+      @media screen and (min-width: 960px) {
         body.has-companion-pages { max-width: 1240px; }
         body.has-companion-pages .page:not(.has-companion) {
           max-width: 828px;
@@ -258,10 +261,19 @@
         }
         .page.has-companion .companion {
           margin: 0;
-          position: sticky;
-          top: 3.6rem;
-          max-height: calc(100vh - 4.4rem);
-          overflow: auto;
+          min-width: 0;
+          overflow-wrap: anywhere;
+        }
+        .companion-panel:not(.reading-full) .essay-rest { display: none; }
+        .essay-toggle {
+          margin: 0 0.9rem 1rem;
+          padding: 0;
+          border: none;
+          background: transparent;
+          font: inherit;
+          color: var(--ochre-dark);
+          text-decoration: underline;
+          cursor: pointer;
         }
         .page.has-companion .companion-summary {
           cursor: default;
@@ -2622,17 +2634,84 @@
             if (desktop.matches) panel.open = true;
           });
         }
+        // Measure the actual type and assigned image ratio, including lazy pages.
+        // Read all geometry together so each paragraph doesn't force a reflow.
+        var entries = Array.from(panels(), function (panel) {
+          var article = panel.querySelector("article");
+          var button = document.createElement("button");
+          button.type = "button";
+          button.className = "essay-toggle";
+          button.hidden = true;
+          article.id = panel.parentNode.id + "-text";
+          button.setAttribute("aria-controls", article.id);
+          panel.appendChild(button);
+          function expand(full) {
+            panel.classList.toggle("reading-full", full);
+            button.textContent = full ? "Show less" : "Read full essay";
+            button.setAttribute("aria-expanded", String(full));
+          }
+          expand(false);
+          button.addEventListener("click", function () {
+            var full = !panel.classList.contains("reading-full");
+            expand(full);
+            var target = full ? article.querySelector(".essay-rest") : panel.querySelector("summary");
+            if (target) {
+              target.tabIndex = -1;
+              target.focus({preventScroll: true});
+              target.scrollIntoView({block: "nearest"});
+              target.removeAttribute("tabindex");
+            }
+          });
+          return {panel: panel, article: article, button: button, expand: expand,
+            image: panel.closest(".page-spread").querySelector(".comic-page img"),
+            blocks: Array.from(article.children)};
+        });
+        function fitEssays() {
+          if (!desktop.matches) return;
+          entries.forEach(function (e) {
+            e.button.hidden = false;
+            e.blocks.forEach(function (block) { block.classList.remove("essay-rest"); });
+          });
+          var cuts = entries.map(function (e) {
+            var img = e.image;
+            var height = (img.offsetWidth - 2) * img.getAttribute("height") / img.getAttribute("width") + 2;
+            var box = e.panel.getBoundingClientRect();
+            var last = e.article.lastElementChild;
+            if (!last || box.height - e.button.offsetHeight <= height) return -1;
+            var limit = box.top + height - (box.bottom - last.getBoundingClientRect().bottom) - 2;
+            return e.blocks.findIndex(function (block, i) {
+              return i > 0 && block.getBoundingClientRect().bottom > limit;
+            });
+          });
+          entries.forEach(function (e, i) {
+            e.button.hidden = cuts[i] < 0;
+            if (!e.button.hidden) {
+              e.blocks.slice(cuts[i]).forEach(function (block) { block.classList.add("essay-rest"); });
+            }
+          });
+        }
         function openFromHash() {
           var hash = window.location.hash || "";
           if (hash.indexOf("#behind-") !== 0) return;
           var target = document.getElementById(hash.slice(1));
           if (!target) return;
           var panel = target.querySelector("details.companion-panel");
-          if (panel) panel.open = true;
+          if (panel) {
+            panel.open = true;
+            var entry = entries.find(function (e) { return e.panel === panel; });
+            if (entry) entry.expand(true);
+          }
           target.scrollIntoView();
         }
         syncDesktop();
+        fitEssays();
         openFromHash();
+        var frame;
+        window.addEventListener("resize", function () {
+          cancelAnimationFrame(frame);
+          frame = requestAnimationFrame(fitEssays);
+        });
+        if (document.fonts) document.fonts.ready.then(fitEssays);
         if (desktop.addEventListener) desktop.addEventListener("change", syncDesktop);
         else if (desktop.addListener) desktop.addListener(syncDesktop);
         window.addEventListener("hashchange", openFromHash);
