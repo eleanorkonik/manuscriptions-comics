@@ -6,6 +6,18 @@ The convent wolf is **Isabella**. Grandma, the sisters and the narrator use her 
 
 Ilvalis carries a hunting bow and the family axe. On the forest road, Sienna hits the ground. A white hound turns toward her. From the bank Ilvalis has a clear shot across the road with earth behind the hound. His arrow grazes its shoulder. The pack breaks at the huntsman's distant recall. He keeps the second arrow nocked until the last dog disappears. When he kneels beside Sienna she sees the axe still hanging at his belt. Later, at the prince’s kennels, she recognizes the white hound by the fresh dressing.
 
+### After the first hunt
+
+While they dance that evening, Ilvalis sounds her out about the next hunt.
+
+**ILVALIS**  
+Would you care to ride with us again?
+
+**SIENNA**  
+If I receive an invitation, I’d be delighted to.
+
+Leave it there. Sienna enjoys a good hunt. Ilvalis still has to wonder whether she enjoyed his company.
+
 ### The wolf in the axe
 
 The male wolf inhabits the iron head of the axe that killed him. The family has replaced the haft many times. The bond passes to one living blood relative when the bearer dies, independently of who owns the axe or holds the royal office. Anyone else can carry it safely. The binding survives distance. Leaving it behind cannot free the heir.
