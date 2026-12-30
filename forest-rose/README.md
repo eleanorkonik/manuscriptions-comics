@@ -22,7 +22,7 @@ Script files follow the numbered [outline](outline.md). Each beat can contain se
 
 | Beats | Story |
 | --- | --- |
-| 01–06 | Handoff, time jump, forest road and Grandma |
+| 01–06 | Sienna at twenty-one, forest road, the handoff shown in flashback, and Grandma |
 | 07–11 | First moon and first circuit |
 | 12–15 | Second moon, storm and estrangement |
 | 15a, 16–20 | Reconciliation, night hunt and dispatches |
