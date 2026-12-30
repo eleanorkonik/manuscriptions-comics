@@ -191,7 +191,11 @@ def opening_line(markdown):
 
 
 def teaser_line(essay):
-    return (essay.get('teaser') or '').strip() or (essay.get('opening') or '').strip() or essay['title']
+    # Preview the visible opening, keeping links in the expanded article only.
+    first = re.search(r'<p>(.*?)</p>', essay['html'], re.S)
+    if first:
+        return html_lib.unescape(re.sub(r'<[^>]+>', '', first.group(1)))
+    return essay.get('opening') or essay['title']
 
 
 def markdown_to_html(markdown, skip_title=None):
@@ -299,12 +303,10 @@ def companion_markup(number, essay, preview=False):
     sheet = essay['sheet']
     sheet_attr = html_lib.escape(sheet, quote=True)
     title = html_lib.escape(essay['title'])
-    teaser = html_lib.escape(essay['teaser']) if essay['teaser'] else ''
     bar = html_lib.escape(teaser_line(essay))
     draft_note = ''
     if preview and essay['status'] not in PUBLISHABLE_STATUSES:
         draft_note = '<p class="companion-draft-flag">Draft preview — not published.</p>'
-    teaser_html = f'<p class="companion-teaser">{teaser}</p>' if teaser else ''
     return f'''          <aside class="companion" id="behind-{sheet_attr}" aria-labelledby="behind-{sheet_attr}-title">
             <details class="companion-panel">
               <summary class="companion-summary">
@@ -313,8 +315,7 @@ def companion_markup(number, essay, preview=False):
                 <span class="companion-teaser-line">{bar}</span>
               </summary>
               <article class="companion-article">
-                {draft_note}{teaser_html}
-                {essay['html']}
+                {draft_note}{essay['html']}
               </article>
             </details>
           </aside>'''
