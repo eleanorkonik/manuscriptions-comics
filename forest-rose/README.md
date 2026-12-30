@@ -1,5 +1,7 @@
 # Forest Rose
 
+[Art bible and reference assignments](art/README.md) · [Coordinator review #140](https://github.com/eleanorkonik/manuscriptions-comics/issues/140)
+
 *Roses of Corvana · Book II*
 
 [Claim a task on #104](https://github.com/eleanorkonik/manuscriptions-comics/issues/104) · [Outline](outline.md) · [Continuity](continuity.md) · [Contributor instructions](AGENTS.md)
