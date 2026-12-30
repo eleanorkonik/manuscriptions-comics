@@ -6,6 +6,8 @@
 
 Sienna has no connection to the spirit realm and never sees spirits or their illusions. She sees their effects on ordinary things. A moving quilt, displaced flour and marks in oak are good evidence. Give her no secret magical awakening. Keep spirit-realm views distinct from her point of view.
 
+Ellie and Haden's daughter was declared a mage by a temple spirit that came by to check on her after she was weaned. Her parents never set out to prove she could see Ansa. The reader does not learn any of this until Sienna, explaining to Ilvalis why she is really going to the convent — to check on her niece on her pregnant-again sister Ellie's behalf — reaches it in flashback at beat 5.
+
 The convent is at least six hours on horseback from Corvana in each direction. Visitors stay overnight. Travel with a small child takes longer. The town cannot send and receive an answer in the course of an afternoon.
 
 The convent wolf is **Isabella**. Grandma, the sisters and the narrator use her name, even in the nursery. She once suckled the founding king. His successors still seek her acknowledgment.
