@@ -1,6 +1,10 @@
 # Manuscriptions Comics
 
-[The Lighthouse Rose](https://eleanorkonik.github.io/manuscriptions-comics/lighthouse-roses/) by Eleanor Konik
+## Roses of Corvana
+
+1. [Lighthouse Rose](https://eleanorkonik.github.io/manuscriptions-comics/lighthouse-roses/) by Eleanor Konik
+2. [Forest Rose](forest-rose/outline.md) · [Continuity](forest-rose/continuity.md)
+3. Title to come
 
 The static reader supports the GitHub Pages project path and the comics.manuscriptions.us site.
 

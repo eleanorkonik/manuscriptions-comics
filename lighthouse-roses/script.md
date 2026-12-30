@@ -1,4 +1,4 @@
-# The Lighthouse Rose
+# Lighthouse Rose
 
 # ACT ONE
 
@@ -10,11 +10,11 @@
 
 ### PANEL 1
 
-EXT. CORVARA HARBOR - MORNING
+EXT. CORVANA HARBOR - MORNING
 
 COLOR: Ellie gold; Clara white; Sienna soft rose-brown; others in muted work clothes.
 
-Wide establishing shot of Corvara, a terraced stone port city built between white-dusted alum hills and a steep bay. Barges piled with pale alum ore pole out toward waiting merchant vessels while dye-works chimneys send thin smoke inland.
+Wide establishing shot of Corvana, a terraced stone port city built between white-dusted alum hills and a steep bay. Barges piled with pale alum ore pole out toward waiting merchant vessels while dye-works chimneys send thin smoke inland.
 
 CAPTION: Once upon a time there was a widowed merchant with three beautiful daughters.
 
@@ -36,7 +36,7 @@ CAPTION: the middlest never tired of dancing,
 
 ### PANEL 4
 
-EXT. CORVARA RIDING YARD - MORNING
+EXT. CORVANA RIDING YARD - MORNING
 
 SIENNA (17, the shortest of the three sisters, sharp-featured, in a dark riding habit with a soft rose-brown waistcoat and matching hat ribbon) vaults easily onto a dappled bay mare, grinning as the horse sidesteps in the gravel.
 
@@ -46,11 +46,11 @@ CAPTION: and the youngest loved horses.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Keep the sisters' established ages, heights and colors (Ellie 22, tall, dark waves and gold; Clara 19, blonde and white; Sienna 17, shortest, brown ponytail and soft rose-brown). Tommaso is weathered, 45, clean-shaven in an emerald coat. His battered tin whistle is visible in his breast pocket before departure. Make the tiny departing brig the final beat; do not add a prophecy or a lighthouse to the Corvara skyline.
+**Continuity and composition:** Keep the sisters' established ages, heights and colors (Ellie 22, tall, dark waves and gold; Clara 19, blonde and white; Sienna 17, shortest, brown ponytail and soft rose-brown). Tommaso is weathered, 45, clean-shaven in an emerald coat. His battered tin whistle is visible in his breast pocket before departure. Make the tiny departing brig the final beat; do not add a prophecy or a lighthouse to the Corvana skyline.
 
 ### PANEL 1
 
-EXT. CORVARA QUAY - LATE MORNING
+EXT. CORVANA QUAY - LATE MORNING
 
 COLOR: Ellie gold; Clara white; Sienna soft rose-brown; Tommaso emerald green.
 
@@ -60,7 +60,7 @@ TOMMASO<br />The alum's fetching a good price at our first port. I'll put the pr
 
 ### PANEL 2
 
-EXT. CORVARA QUAY - LATE MORNING
+EXT. CORVANA QUAY - LATE MORNING
 
 Sienna adjusts her gloves, smiling easily. Clara loops her arm through Tommaso's.
 
@@ -70,7 +70,7 @@ CLARA<br />And a pair of silk slippers for dancing, if you see any, Papa.
 
 ### PANEL 3
 
-EXT. CORVARA QUAY - LATE MORNING
+EXT. CORVANA QUAY - LATE MORNING
 
 Tommaso turns to Ellie, who is tucking a fresh loaf and a parcel of cheese into his travel satchel.
 
@@ -80,7 +80,7 @@ ELLIE<br />Just come home with the ship still under you. You gambled half the ho
 
 ### PANEL 4
 
-EXT. CORVARA QUAY - LATE MORNING
+EXT. CORVANA QUAY - LATE MORNING
 
 Tommaso laughs, patting his breast pocket where the end of a battered tin whistle peeks out.
 
@@ -88,7 +88,7 @@ TOMMASO<br />I started with a tin whistle and a stray cat, and we did all right.
 
 ### PANEL 5
 
-EXT. CORVARA HARBOR - NOON
+EXT. CORVANA HARBOR - NOON
 
 Beyond the stone breakwater, the merchant brig is already a small spread of undyed canvas against the sea. Ellie stands watching from the quay as the harbor bell strikes noon.
 
@@ -110,7 +110,7 @@ Rain lashes the shuttered windows. CAPTAIN MORETTI, soaked, gaunt, and wearing a
 
 MORETTI<br />We'd bought the silk and put out again when the gale caught us, signorine. The mainmast snapped halfway up. We couldn't repair her at sea.
 
-MORETTI<br />A passing carrack came alongside to take us off. She brought us straight back to Corvara.
+MORETTI<br />A passing carrack came alongside to take us off. She brought us straight back to Corvana.
 
 ### PANEL 2
 
@@ -162,7 +162,7 @@ ELLIE<br />He didn't stay on that deck to throw his life away. Papa never gamble
 
 ### PANEL 1
 
-INT. CORVARA COUNTING HOUSE - DAY
+INT. CORVANA COUNTING HOUSE - DAY
 
 COLOR: Ellie gold; Vedast royal blue; others in muted work clothes.
 
@@ -176,7 +176,7 @@ ELLIE<br />The money's set aside. You'll have it by then.
 
 ### PANEL 2
 
-INT. CORVARA COUNTING HOUSE - DAY
+INT. CORVANA COUNTING HOUSE - DAY
 
 The CHANDLER lays his bill and the reports of Captain Moretti and the captain of the carrack beside the fitting-out contract. ELLIE has the contract open under her hand.
 
@@ -190,7 +190,7 @@ ELLIE<br />We owe you every penny. But there are only two things that bring the 
 
 ### PANEL 3
 
-INT. CORVARA COUNTING HOUSE - DAY
+INT. CORVANA COUNTING HOUSE - DAY
 
 ELLIE runs her finger down the contract to the date, just above her father's signature and the CHANDLER's. The CHANDLER leans across the desk to look. The WAREHOUSE MASTER has risen to go.
 
@@ -208,7 +208,7 @@ Ellie in gold at the counting-house ledger; Vedast enters in royal blue, broad-s
 
 ### PANEL 4
 
-INT. CORVARA COUNTING HOUSE - DAY
+INT. CORVANA COUNTING HOUSE - DAY
 
 The door flies open, cutting Ellie short. The CHANDLER straightens, leaving his bill on the desk. VEDAST shoulders in past the two men as they leave. He's a big, handsome young merchant with broad shoulders, a round face and thick dark curls, dressed in royal blue. He sweeps his hat off with a grin, entirely sure of his welcome.
 
@@ -216,7 +216,7 @@ VEDAST<br />Pressing you for payment already, Ellie? Marry me, and my father wil
 
 ### PANEL 5
 
-INT. CORVARA COUNTING HOUSE - DAY
+INT. CORVANA COUNTING HOUSE - DAY
 
 ELLIE closes the ledger, unhurried, and looks up at him — fond, and immovable.
 
@@ -274,9 +274,9 @@ TOMMASO<br />Not drowned. Just hungry. I was laid up for days in a lonely old li
 
 ### PANEL 5
 
-INT. CORVARA COUNTING HOUSE - DAY
+INT. CORVANA COUNTING HOUSE - DAY
 
-The next morning. Through the counting-house doorway, Ellie watches Tommaso spread a coastal chart before two amazed MERCHANT PARTNERS. His finger rests on a narrow cove beneath the lighthouse headland, two days' walk north of Corvara by the winding cliff road. The chart is a close view of the coast, with the road following the bays and climbing inland around the steepest cliffs. The seawater extends off the edge of the chart toward the open ocean; show no enclosing shoreline that makes Corvara's sea into a landlocked lake. If a wider regional map is visible, a navigable strait leads out to the ocean and long-distance trade routes. The green illness cord runs from his ribs and out of the room toward the road north.
+The next morning. Through the counting-house doorway, Ellie watches Tommaso spread a coastal chart before two amazed MERCHANT PARTNERS. His finger rests on a narrow cove beneath the lighthouse headland, two days' walk north of Corvana by the winding cliff road. The chart is a close view of the coast, with the road following the bays and climbing inland around the steepest cliffs. The seawater extends off the edge of the chart toward the open ocean; show no enclosing shoreline that makes Corvana's sea into a landlocked lake. If a wider regional map is visible, a navigable strait leads out to the ocean and long-distance trade routes. The green illness cord runs from his ribs and out of the room toward the road north.
 
 TOMMASO<br />She's hard aground below the old lighthouse. Her keel's broken. The hold was dry when I left her.
 
@@ -444,11 +444,11 @@ Beside the note Ellie leaves the counting-house keys. No caption.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Silent first day. Ellie wears her gold hooded cloak, brown travel satchel and boots; show unmistakable adult proportions. The single illness cord lies on the ground and leads her away from Corvara, never attached to her or her belongings. Show two genuinely distinct tracks at the fork, then the stream crossing with her satchel held above water, and lastly her overnight camp. Keep the lighthouse completely out of sight. No words or captions.
+**Continuity and composition:** Silent first day. Ellie wears her gold hooded cloak, brown travel satchel and boots; show unmistakable adult proportions. The single illness cord lies on the ground and leads her away from Corvana, never attached to her or her belongings. Show two genuinely distinct tracks at the fork, then the stream crossing with her satchel held above water, and lastly her overnight camp. Keep the lighthouse completely out of sight. No words or captions.
 
 ### PANEL 1
 
-EXT. CORVARA NORTH GATE - DAWN
+EXT. CORVANA NORTH GATE - DAWN
 
 COLOR: Ellie gold; others in muted work clothes.
 
@@ -460,7 +460,7 @@ Ellie slips out through the market gate alongside early mule-drivers heading tow
 
 EXT. COASTAL CLIFF PATH - MORNING
 
-Wide shot from behind Ellie as she walks away from Corvara along the narrow cliff track. The city lies behind her across the bay. Ahead, the green illness cord follows the track around a succession of rocky headlands. The lighthouse is still out of sight.
+Wide shot from behind Ellie as she walks away from Corvana along the narrow cliff track. The city lies behind her across the bay. Ahead, the green illness cord follows the track around a succession of rocky headlands. The lighthouse is still out of sight.
 
 ### PANEL 3
 
@@ -540,7 +540,7 @@ EXT. LIGHTHOUSE DOOR - AFTERNOON
 
 Ellie catches her breath at the sight of the stone and bark, yet she does not step back. She holds his gaze squarely, yellow cloak snapping in the coastal wind.
 
-HADEN<br />The cove is cleared. Your father's partners already took the silk. Go back to Corvara.
+HADEN<br />The cove is cleared. Your father's partners already took the silk. Go back to Corvana.
 
 ### PANEL 3
 
@@ -932,7 +932,7 @@ A uniformed PORT COURIER stands outside the low boundary wall, his horse's reins
 
 COURIER<br />The syndics say the southern alum pit flooded after the rain at the last spring tide, Lord Warden. They want leave to raise the port toll two denari a cask.
 
-COURIER<br />And Master Bellini on the council is grumbling again that a Warden who hasn't set foot in Corvara in seven years shouldn't be running the port by letter.
+COURIER<br />And Master Bellini on the council is grumbling again that a Warden who hasn't set foot in Corvana in seven years shouldn't be running the port by letter.
 
 ### PANEL 2
 
@@ -950,7 +950,7 @@ HADEN<br />Pay the men working the pumps out of my share of the customs receipts
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Same morning and gate, same brown-uniformed courier outside with his horse, Haden inside the boundary in sea-green, Ellie at the kitchen window in gold. Give Ellie a reply before the warning and a firm refusal after it; separate tails and preserve the geography. In the kitchen Ellie can see Ansa's faint pale-white translucent outline accompanying the flatbread; never a solid body. Match the previous sheet's faces, costumes and props, but vary angle, expression and gesture with the changing emotion. No visible Corvara or lighthouse beyond the immediate grounds.
+**Continuity and composition:** Same morning and gate, same brown-uniformed courier outside with his horse, Haden inside the boundary in sea-green, Ellie at the kitchen window in gold. Give Ellie a reply before the warning and a firm refusal after it; separate tails and preserve the geography. In the kitchen Ellie can see Ansa's faint pale-white translucent outline accompanying the flatbread; never a solid body. Match the previous sheet's faces, costumes and props, but vary angle, expression and gesture with the changing emotion. No visible Corvana or lighthouse beyond the immediate grounds.
 
 ### PANEL 3
 
@@ -958,7 +958,7 @@ EXT. LIGHTHOUSE YARD - MORNING
 
 Just inside the stones, Haden points to the kitchen window. The courier sits in the saddle outside the stones, holding his horse at a standstill on the road. Ellie leans out, her mug in hand. He looks at her gravely, the sound of the sea behind him.
 
-COURIER<br />Going down to Corvara, miss?
+COURIER<br />Going down to Corvana, miss?
 
 ELLIE<br />I'd like to stay a few days. Is something wrong?
 
@@ -974,7 +974,7 @@ INT. LIGHTHOUSE KITCHEN - MORNING
 
 Haden enters to find Ellie sitting at the oak table with a mug of cider. Ansa's faint pale-white outline slides a plate of warm flatbread in front of him; he murmurs a quiet thanks.
 
-ELLIE<br />You're the Lord Warden of Corvara.
+ELLIE<br />You're the Lord Warden of Corvana.
 
 HADEN<br />Still am, as long as the ink holds out.
 
@@ -988,7 +988,7 @@ ELLIE<br />Seven winters ago you drew the Leviathan away from the harbor chain a
 
 ELLIE<br />But you made the courier stop at the gate. Can you cross those stones?
 
-HADEN<br />(dry, guarded)<br />No. And I can't walk into Corvara to look at your father either. Eat your breakfast.
+HADEN<br />(dry, guarded)<br />No. And I can't walk into Corvana to look at your father either. Eat your breakfast.
 
 ## PAGE 17
 
@@ -1332,7 +1332,7 @@ INT. LIGHTHOUSE STUDY - EVENING
 
 Ellie glances down at the Warden's dispatches between them.
 
-ELLIE<br />Then how did you get to be Lord Warden of Corvara if you were hiding from the temple?
+ELLIE<br />Then how did you get to be Lord Warden of Corvana if you were hiding from the temple?
 
 HADEN<br />The Crown appointed me before the Leviathan came. Until then, nobody at court knew I was a mage.
 
@@ -1486,7 +1486,7 @@ HADEN<br />So did I.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-Ellie adult 22, long dark wavy hair and gold cloak; Haden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the desolate shoals on a cold clear day, open sea and low uninhabited rocky headlands; Corvara is two days' walk away and out of sight. Tiny merchant sails may be visible in the distant deep-water passage, well clear of breaking reefs. No town, villas, canal walls or large ships close to shore. Give Ellie and Haden fresh angles and emotionally distinct performances for the promise, explanation and hand clasp; never transpose a face or expression from other artwork. Reserve room for the four ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
+Ellie adult 22, long dark wavy hair and gold cloak; Haden 32, sea-green wool, human face and stone/bark plates. Iron gallery above the desolate shoals on a cold clear day, open sea and low uninhabited rocky headlands; Corvana is two days' walk away and out of sight. Tiny merchant sails may be visible in the distant deep-water passage, well clear of breaking reefs. No town, villas, canal walls or large ships close to shore. Give Ellie and Haden fresh angles and emotionally distinct performances for the promise, explanation and hand clasp; never transpose a face or expression from other artwork. Reserve room for the four ordered balloons at the first panel. Keep both hands anatomically consistent and their clasp on the rail at the end. No new narration.
 
 ### PANEL 3
 
@@ -1510,7 +1510,7 @@ EXT. LIGHTHOUSE GALLERY - LATE AFTERNOON
 
 Haden points seaward beyond the shoals with one hand. His other hand rests on the iron rail an inch from Ellie's. A few tiny sails travel in the broad deep-water route well offshore; the channel is a navigable passage between shoals indicated by natural water and reef contours, not a constructed canal or narrow walled waterway.
 
-HADEN<br />It started seven winters ago. See those sails beyond the shoals? That's the deep-water route to Corvara.
+HADEN<br />It started seven winters ago. See those sails beyond the shoals? That's the deep-water route to Corvana.
 
 HADEN<br />Mermaids drove the Leviathan off their reefs straight toward the wharves—they weren't strong enough to fight it.
 
@@ -1534,11 +1534,11 @@ HADEN<br />Yes.
 
 ### PANEL 1
 
-EXT. DEEP-WATER CHANNEL OFF CORVARA - STORM
+EXT. DEEP-WATER CHANNEL OFF CORVANA - STORM
 
 CAPTION: SEVEN WINTERS AGO.
 
-A colossal, barnacle-scaled sea-dragon Leviathan surges up the storm-tossed deep-water channel toward Corvara's distant merchant sails, mermaid silhouettes darting in the foam ahead of it.
+A colossal, barnacle-scaled sea-dragon Leviathan surges up the storm-tossed deep-water channel toward Corvana's distant merchant sails, mermaid silhouettes darting in the foam ahead of it.
 
 HADEN (CAPTION)<br />It came up the deep-water channel at dusk, driven off the outer reefs straight for the harbor chain.
 
@@ -1578,7 +1578,7 @@ HADEN (CAPTION)<br />Its dying breath locked me to these rocks—and caught Ansa
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Continue the gallery: Haden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for the three short parts of Haden's answer in reading order. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption. Corvara and all other villas/houses are out of sight; beyond the remote headland show only desolate shoals and open sea. The garden belongs to the lighthouse, not a surrounding settlement.
+**Continuity and composition:** Continue the gallery: Haden at left, Ellie at right, their hands joined on the iron rail, his stone-plated hand against hers. The gate is far below. Leave sky space for the three short parts of Haden's answer in reading order. In the final silent panel she looks down at the garden, fingers slack; he opens his hand. No explanatory caption. Corvana and all other villas/houses are out of sight; beyond the remote headland show only desolate shoals and open sea. The garden belongs to the lighthouse, not a surrounding settlement.
 
 ### PANEL 1
 
@@ -2074,7 +2074,7 @@ COLOR: Ellie gold; Haden sea green; Tommaso emerald green; others in muted work 
 
 CAPTION: TWO DAYS LATER.
 
-Under a pale, washed-out sky, a draped mule-cart from Corvara waits outside the boundary stones with two somber attendants, a priest and the PORT COURIER. Tommaso's shrouded body rests on the cart. The courier holds the reins of his own horse and a saddled mare for Ellie.
+Under a pale, washed-out sky, a draped mule-cart from Corvana waits outside the boundary stones with two somber attendants, a priest and the PORT COURIER. Tommaso's shrouded body rests on the cart. The courier holds the reins of his own horse and a saddled mare for Ellie.
 
 ### PANEL 2
 
@@ -2104,7 +2104,7 @@ COURIER<br />Bellini's offered to serve as trustee. The estate would pay the sis
 
 EXT. LIGHTHOUSE YARD - MORNING
 
-The mule-cart starts down the coastal road toward Corvara. Ellie's mare waits by the gate. Inside the yard, Haden pulls his sea-green cloak tight around the fresh limestone creeping up his neck.
+The mule-cart starts down the coastal road toward Corvana. Ellie's mare waits by the gate. Inside the yard, Haden pulls his sea-green cloak tight around the fresh limestone creeping up his neck.
 
 HADEN<br />Go with your father, Ellie. Have a notary draw up the surety. Ask your father's partners if they know a resident patron willing to stand surety in person.
 
@@ -2116,7 +2116,7 @@ Ellie turns back to face him, eyes red-rimmed yet clear and fierce.
 
 ELLIE<br />I'll ask. But if Bellini holds out for a better price, we pay rent while he waits. Clara could wait a year for her dowry. Will Signor Ferri wait too?
 
-ELLIE<br />The lighthouse is still in Corvara's district...
+ELLIE<br />The lighthouse is still in Corvana's district...
 
 ## PAGE 30
 
@@ -2158,7 +2158,7 @@ Close on Haden's face, torn between fear for her and the plain truth of their cl
 
 HADEN<br />You saw the knot, didn't you?
 
-ELLIE<br />I saw the whole cord. I followed it here from Corvara.
+ELLIE<br />I saw the whole cord. I followed it here from Corvana.
 
 HADEN<br />Why didn't you tell me?
 
@@ -2190,23 +2190,23 @@ HADEN<br />Bring your charcoal and a pruning knife.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:**  Cut between Corvara and the lighthouse, two days apart on foot. Ellie 22, dark waves, gold dress. Haden 32, sea green, stone and bark on jaw and arms. No tower visible from town. No spoken words. Panel 1: an ash-scattering ceremony at the three memorial rosebushes (pink, white, and yellow) in the townhouse garden; the three sisters scatter Tommaso's ashes from a small stoneware urn around the roots, solemn, no shovels, Sienna does not smile.
+**Continuity and composition:**  Cut between Corvana and the lighthouse, two days apart on foot. Ellie 22, dark waves, gold dress. Haden 32, sea green, stone and bark on jaw and arms. No tower visible from town. No spoken words. Panel 1: an ash-scattering ceremony at the three memorial rosebushes (pink, white, and yellow) in the townhouse garden; the three sisters scatter Tommaso's ashes from a small stoneware urn around the roots, solemn, no shovels, Sienna does not smile.
 
 ### PANEL 1
 
-EXT. CORVARA TOWNHOUSE GARDEN - AFTERNOON
+EXT. CORVANA TOWNHOUSE GARDEN - AFTERNOON
 
 Beside three young memorial rosebushes (pink, white, and yellow) planted against the courtyard wall, Ellie tips a small stoneware urn to scatter Tommaso's grey ashes over the dark soil around the roots. Clara in white and Sienna in muted brick red stand close on either side of her, each with a hand on a sister's shoulder or holding hands. All three sisters wear black velvet mourning chokers with lockets. All three faces are solemn and still; Sienna is not smiling. No grave, no headstone, no shovels.
 
 ### PANEL 2
 
-INT. CORVARA TOWNHOUSE - DUSK
+INT. CORVANA TOWNHOUSE - DUSK
 
 On the table beside the folded notarial surety lie Haden's research notebooks. Ellie has reached the very last leaf of the top notebook. She puts her finger on a passage and turns with a sudden eager smile toward the chair beside her.
 
 ### PANEL 3
 
-INT. CORVARA TOWNHOUSE - DUSK
+INT. CORVANA TOWNHOUSE - DUSK
 
 The chair stands empty. Her smile fades. She tears a narrow strip from the edge of her notes and marks the place.
 
@@ -2236,7 +2236,7 @@ COLOR: Ellie gold; Haden sea green; Ansa: translucent pale shimmer, no solid col
 
 CAPTION: TWO DAYS LATER.
 
-Every lamp in the circular library burns bright. Ellie wears a black velvet mourning choker with a locket. Her riding cloak hangs drying. She sits across from Haden at the broad map table, sleeves rolled up. A surety drawn up by the Corvara notary lies beside her charcoal. On a slate, Haden has drawn two separate circles on opposite sides of a thick line marking the boundary wall. Three little roses mark the outer circle.
+Every lamp in the circular library burns bright. Ellie wears a black velvet mourning choker with a locket. Her riding cloak hangs drying. She sits across from Haden at the broad map table, sleeves rolled up. A surety drawn up by the Corvana notary lies beside her charcoal. On a slate, Haden has drawn two separate circles on opposite sides of a thick line marking the boundary wall. Three little roses mark the outer circle.
 
 HADEN<br />The crack gives us a way into the binding. I'll hold the anchor from inside and release it when you're ready.
 
@@ -2403,7 +2403,7 @@ HADEN<br />(a faint, wry smile)<br />Enough to see one more child all the way fr
 
 INT. LIGHTHOUSE LIBRARY - NIGHT
 
-Haden has got as far as the door. He comes back and opens his research notebook at the slip of paper Ellie put there in Corvara.
+Haden has got as far as the door. He comes back and opens his research notebook at the slip of paper Ellie put there in Corvana.
 
 HADEN<br />Ellie. There's something I'd sooner you didn't see.
 
@@ -2537,7 +2537,7 @@ Haden looks out toward the grey winter sea where dark clouds are stacking along 
 
 HADEN<br />Low tide at dawn tomorrow. That's when the water draws back far enough to expose the cracks under those roots.
 
-HADEN<br />I've sent for horses. If we're to reach Corvara before the guild bell rings, we have to break it then.
+HADEN<br />I've sent for horses. If we're to reach Corvana before the guild bell rings, we have to break it then.
 
 # ACT THREE
 
@@ -2799,7 +2799,7 @@ Haden steps cleanly over the boundary stones onto the open coastal road. Nothing
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22 in soaked gold cloak, clay-streaked and with scratched frost-burned hands. Haden 32 clean-shaven, fully human, same sea-green cloak and visible residual scars. She rises before throwing her arms around his neck; he lifts her safely with both feet clear, then sets her down before kissing her knuckles. Keep hand injuries consistent. Corvara is a full day's ride/two days' walk away and out of sight; no city or villas from the lighthouse. The return through the arch is unimpeded, with exactly two saddled mounts for them and the courier's separate horse waiting. No new caption.
+**Continuity and composition:** Ellie 22 in soaked gold cloak, clay-streaked and with scratched frost-burned hands. Haden 32 clean-shaven, fully human, same sea-green cloak and visible residual scars. She rises before throwing her arms around his neck; he lifts her safely with both feet clear, then sets her down before kissing her knuckles. Keep hand injuries consistent. Corvana is a full day's ride/two days' walk away and out of sight; no city or villas from the lighthouse. The return through the arch is unimpeded, with exactly two saddled mounts for them and the courier's separate horse waiting. No new caption.
 
 ### PANEL 1
 
@@ -2841,11 +2841,11 @@ Hand in hand, Haden and Ellie walk back through the stone archway toward the ope
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** The same day as the release, at the end of the ride. Ellie 22, dark waves, yellow wool under gold cloak, hands freshly bandaged. Haden 32, clean-shaven, sea green, fine scars on human hands and jaw. Both mounted on the horses from 40. The road above Corvara is empty. No lighthouse visible. Keep this conversation private. The settlement is tomorrow. Keep Ellie's connection to the spirit realm private.
+**Continuity and composition:** The same day as the release, at the end of the ride. Ellie 22, dark waves, yellow wool under gold cloak, hands freshly bandaged. Haden 32, clean-shaven, sea green, fine scars on human hands and jaw. Both mounted on the horses from 40. The road above Corvana is empty. No lighthouse visible. Keep this conversation private. The settlement is tomorrow. Keep Ellie's connection to the spirit realm private.
 
 ### PANEL 1
 
-EXT. ROAD ABOVE CORVARA - DUSK
+EXT. ROAD ABOVE CORVANA - DUSK
 
 Below them the last light catches the temple roof above the harbor. Ellie reins in. Haden draws alongside.
 
@@ -2853,17 +2853,17 @@ ELLIE<br />Haden. Before we go down there.
 
 ### PANEL 2
 
-EXT. ROAD ABOVE CORVARA - DUSK
+EXT. ROAD ABOVE CORVANA - DUSK
 
 She looks from the temple to the Warden's seal at his belt.
 
 ELLIE<br />Once you stand up for us in the guildhall, the whole city will know you're free.
 
-HADEN<br />Including the Antistes of Corvara.
+HADEN<br />Including the Antistes of Corvana.
 
 ### PANEL 3
 
-EXT. ROAD ABOVE CORVARA - DUSK
+EXT. ROAD ABOVE CORVANA - DUSK
 
 She turns in the saddle to face him.
 
@@ -2875,7 +2875,7 @@ ELLIE<br />She can wait. I won't ask you to make an enemy of the temple for us.
 
 ### PANEL 4
 
-EXT. ROAD ABOVE CORVARA - DUSK
+EXT. ROAD ABOVE CORVANA - DUSK
 
 Haden flexes the fingers of his left hand around the reins.
 
@@ -2885,7 +2885,7 @@ HADEN<br />I've spent seven years behind that gate, Ellie. I won't keep it shut 
 
 ### PANEL 5
 
-EXT. ROAD ABOVE CORVARA - DUSK
+EXT. ROAD ABOVE CORVANA - DUSK
 
 He turns his horse toward the lights below. He waits for her to draw level before they ride on together.
 
@@ -2901,13 +2901,13 @@ ELLIE<br />At the morning bell.
 
 ### PANEL 1
 
-INT. CORVARA GUILDHALL - MORNING
+INT. CORVANA GUILDHALL - MORNING
 
 COLOR: Ellie gold; Clara white; Sienna muted brick red; Haden sea green; others in muted work clothes.
 
 CAPTION: THE FOLLOWING MORNING. WINTER SETTLEMENT.
 
-The crowded timber-beamed guildhall of Corvara. MASTER BELLINI stands behind the syndics' bench with a brass gavel raised over the firm's silk ledgers. Clara and Sienna sit together on a side bench, holding hands.
+The crowded timber-beamed guildhall of Corvana. MASTER BELLINI stands behind the syndics' bench with a brass gavel raised over the firm's silk ledgers. Clara and Sienna sit together on a side bench, holding hands.
 
 BELLINI<br />No resident patron has yet stood surety for Tommaso's three unmarried daughters.
 
@@ -2915,7 +2915,7 @@ BELLINI<br />Under the guild statute, I move that the court appoint a trustee to
 
 ### PANEL 2
 
-INT. CORVARA GUILDHALL - MORNING
+INT. CORVANA GUILDHALL - MORNING
 
 The heavy oak doors of the guildhall bang wide. HADEN strides down the center aisle in a tailored dark sea-green wool doublet, clean-shaven and completely human, the Lord Warden's seal hanging from his belt. ELLIE walks beside him in a yellow wool dress, her hands neatly bandaged.
 
@@ -2925,7 +2925,7 @@ HADEN<br />Put my gavel down, Bellini.
 
 ### PANEL 3
 
-INT. CORVARA GUILDHALL - MORNING
+INT. CORVANA GUILDHALL - MORNING
 
 Haden lays his signed surety and the Warden's seal on the syndics' table. Bellini lowers the gavel. The clerk dips his pen. Clara and Sienna have reached Ellie and thrown their arms around her.
 
@@ -2939,7 +2939,7 @@ HADEN<br />Now, I'm going to the harbor office. You're welcome to accompany me, 
 
 ### PANEL 4
 
-EXT. CORVARA GUILDHALL - MORNING
+EXT. CORVANA GUILDHALL - MORNING
 
 In the press of merchants on the steps, Ellie turns to Haden. Her sisters wait a little way down. He has his hat in his hands.
 
@@ -2949,7 +2949,7 @@ HADEN<br />You've done your share, Ellie. Sleep as late as you like.
 
 ### PANEL 5
 
-EXT. CORVARA GUILDHALL - MORNING
+EXT. CORVANA GUILDHALL - MORNING
 
 Ellie looks back from the foot of the guildhall steps as the syndics and harbor officers crowd around Haden. Far across the square, well out of Ellie's earshot and too distant for her to hear a word, a temple clerk watches Haden go and sends a runner up the street toward the same temple roof seen on 40A. Keep the temple clerk and runner small in the distance, clearly separated from Ellie by the width of the square. Keep the words out of Haden's hearing too. No one points at Ellie.
 
@@ -2959,7 +2959,7 @@ TEMPLE CLERK<br />Tell the Antistes the Warden's back. I saw him myself.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:**  Corvara in late winter. Ellie 22, gold, black velvet mourning choker with a locket, healed hands. Clara 19, blonde, white with gold ribbon. Haden 32, human, scars on face and hands, dark sea green. No lighthouse in town.
+**Continuity and composition:**  Corvana in late winter. Ellie 22, gold, black velvet mourning choker with a locket, healed hands. Clara 19, blonde, white with gold ribbon. Haden 32, human, scars on face and hands, dark sea green. No lighthouse in town.
 
 ### PANEL 1
 
@@ -3007,7 +3007,7 @@ CLARA<br />Good. Slip this in with your reply, would you?
 
 ### PANEL 5
 
-EXT. WARDEN'S HOUSE, CORVARA NORTH GATE - NIGHT
+EXT. WARDEN'S HOUSE, CORVANA NORTH GATE - NIGHT
 
 CAPTION: THE WARDEN'S HOUSE, BY THE NORTH GATE.
 
@@ -3019,11 +3019,11 @@ Haden has unfolded the invitation tucked inside Ellie's letter. Beside him a ted
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Clara has arranged this assembly. Signor Ferri in the approved wedding likeness. No Haden yet. The matrons (the older women Ellie sits among) are distinct individuals, not identical: vary their ages from middle-aged to elderly, their builds from slight to stout, their hairstyles (grey bun, white braided crown, dark hair under a lace cap, short grey curls), and their muted outfits (dove grey, brown, dull plum, charcoal), with different faces and expressions.
+**Continuity and composition:** Corvana assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Clara has arranged this assembly. Signor Ferri in the approved wedding likeness. No Haden yet. The matrons (the older women Ellie sits among) are distinct individuals, not identical: vary their ages from middle-aged to elderly, their builds from slight to stout, their hairstyles (grey bun, white braided crown, dark hair under a lace cap, short grey curls), and their muted outfits (dove grey, brown, dull plum, charcoal), with different faces and expressions.
 
 ### PANEL 1
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 CAPTION: THE FULL MOON.
 
@@ -3033,7 +3033,7 @@ CLARA<br />Play the long one first, please.
 
 ### PANEL 2
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She takes both cups from Ferri and deposits them on a passing tray.
 
@@ -3043,13 +3043,13 @@ FERRI<br />I can hear you, Clara.
 
 ### PANEL 3
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 He offers both hands. She takes them. Behind them Ellie sits among the matrons, laughing. The matrons are distinct individuals, not identical: a stout grey-haired woman with her hair in a bun and a dove-grey gown; a slight, very elderly woman with a white braided crown and a brown shawl; a middle-aged woman with dark hair under a lace cap and a dull plum dress; and a tall, spare older woman with short grey curls and a charcoal jacket. Give each her own face, age, build and expression.
 
 ### PANEL 4
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Vedast bows before Ellie. Their easy smiles speak of years of acquaintance.
 
@@ -3059,7 +3059,7 @@ ELLIE<br />They take a great deal of watching.
 
 ### PANEL 5
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 He offers his hand.
 
@@ -3071,11 +3071,11 @@ ELLIE<br />Just once.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Vedast and Ellie move beautifully together. Show his easy affection. Haden enters only in the last panel.
+**Continuity and composition:** Corvana assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Vedast and Ellie move beautifully together. Show his easy affection. Haden enters only in the last panel.
 
 ### PANEL 1
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Vedast leads Ellie into a familiar turn. She completes it without looking down.
 
@@ -3083,7 +3083,7 @@ ELLIE<br />I owe you a new pair of boots. Sienna told me what yours looked like 
 
 ### PANEL 2
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 As they pass shoulder to shoulder he grins.
 
@@ -3091,13 +3091,13 @@ VEDAST<br />Your father offered me his. Three times. I finally had to show him t
 
 ### PANEL 3
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 The broad smile catches her by surprise. Her eyes fill. Several dancers glance their way.
 
 ### PANEL 4
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Vedast smoothly steers them into a deep courtly bow, shielding her from the curious faces.
 
@@ -3105,7 +3105,7 @@ VEDAST<br />Take your time. I've always had a very fine view of my shoes.
 
 ### PANEL 5
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She laughs against his shoulder as they rise. Across the room Haden stands in the open door, his hat still on. This is his first sight of her tonight.
 
@@ -3113,11 +3113,11 @@ She laughs against his shoulder as they rise. Across the room Haden stands in th
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. The music ends. Ellie and Vedast have privacy in the window recess. Haden stays across the room out of earshot.
+**Continuity and composition:** Corvana assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. The music ends. Ellie and Vedast have privacy in the window recess. Haden stays across the room out of earshot.
 
 ### PANEL 1
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 A hush ripples outward from the door. Haden belatedly removes his hat. A row of merchants bows. Ellie starts forward, then checks herself when Vedast speaks.
 
@@ -3125,7 +3125,7 @@ VEDAST<br />Ellie, may I ask you something?
 
 ### PANEL 2
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 At the window they face each other.
 
@@ -3135,7 +3135,7 @@ ELLIE<br />You walked all that way beside his horse. I remember that too.
 
 ### PANEL 3
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 He takes a breath.
 
@@ -3143,7 +3143,7 @@ VEDAST<br />Well, the silk's sold. You've money of your own. May I ask again, ju
 
 ### PANEL 4
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 He looks directly at her.
 
@@ -3151,7 +3151,7 @@ VEDAST<br />Will you marry me, Ellie?
 
 ### PANEL 5
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She looks at the face she knows so well. No glance toward Haden.
 
@@ -3161,11 +3161,11 @@ ELLIE<br />I used to think I would.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Stay with the two childhood friends long enough for the refusal to cost them both. Keep Vedast composed but hurt.
+**Continuity and composition:** Corvana assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Stay with the two childhood friends long enough for the refusal to cost them both. Keep Vedast composed but hurt.
 
 ### PANEL 1
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Ellie gently returns his hand.
 
@@ -3173,7 +3173,7 @@ ELLIE<br />No, Vedast. I'm sorry. I'm in love with somebody else.
 
 ### PANEL 2
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 He turns toward the window. In the glass he can see Haden politely enduring a ring of elderly merchants.
 
@@ -3181,7 +3181,7 @@ VEDAST<br />I wondered, that day at the gate.
 
 ### PANEL 3
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She looks at him in surprise. He needs a moment before he can go on.
 
@@ -3189,7 +3189,7 @@ VEDAST<br />I asked you to come home. You looked past me at him. I told myself y
 
 ### PANEL 4
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She sets her hand on his sleeve.
 
@@ -3197,7 +3197,7 @@ ELLIE<br />I did want to come home. I wanted him to come with me.
 
 ### PANEL 5
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Vedast looks at her then. Beyond them Haden has taken one step toward the recess and stopped.
 
@@ -3207,7 +3207,7 @@ VEDAST<br />I think I'll go out for a little air.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Outside the hall, Vedast in royal blue, alone on a low loggia over the quay. Speak only to the boatman. A plain working boat at the town quay below the loggia. No new love interest.
+**Continuity and composition:** Corvana assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Outside the hall, Vedast in royal blue, alone on a low loggia over the quay. Speak only to the boatman. A plain working boat at the town quay below the loggia. No new love interest.
 
 ### PANEL 1
 
@@ -3251,11 +3251,11 @@ VEDAST<br />I'll take a share and the helm. Let's find you two more.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Back inside. Let Haden feel out of practice. Ellie has watched him cross the room. Clara and Ferri start another dance.
+**Continuity and composition:** Corvana assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. Back inside. Let Haden feel out of practice. Ellie has watched him cross the room. Clara and Ferri start another dance.
 
 ### PANEL 1
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Haden reaches Ellie and bows as formally as if presenting a petition.
 
@@ -3263,7 +3263,7 @@ HADEN<br />Signorina. May I have the honor of the next dance?
 
 ### PANEL 2
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She gives him her hand.
 
@@ -3273,7 +3273,7 @@ HADEN<br />I thought we might be about to.
 
 ### PANEL 3
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 They take their places opposite one another. He glances toward the loggia.
 
@@ -3283,7 +3283,7 @@ ELLIE<br />Since I was twelve. Why?
 
 ### PANEL 4
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 The line moves. Haden goes the wrong way. She catches him by the cuff before he collides with Ferri.
 
@@ -3291,7 +3291,7 @@ HADEN<br />I've spent the last quarter of an hour wishing him on the far side of
 
 ### PANEL 5
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She guides him into the turn.
 
@@ -3303,11 +3303,11 @@ HADEN<br />I know. I've been trying to make do with the far side of the harbor.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. One continuous dance, no cutaway. Follow a single turn, apart and back. Hold the last panel wide.
+**Continuity and composition:** Corvana assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. One continuous dance, no cutaway. Follow a single turn, apart and back. Hold the last panel wide.
 
 ### PANEL 1
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 They join right hands. Ellie studies the fine seams across his knuckles.
 
@@ -3317,7 +3317,7 @@ HADEN<br />I wrote.
 
 ### PANEL 2
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 They circle, faces close.
 
@@ -3325,13 +3325,13 @@ ELLIE<br />I know a good deal about the nesting habits of cormorants now.
 
 ### PANEL 3
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 They move apart to the ends of the figure. Each looks back along the line of dancers at the other. Silent.
 
 ### PANEL 4
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Coming together again, he offers his left hand. All five fingers open easily.
 
@@ -3339,7 +3339,7 @@ HADEN<br />I used to think if I could get through that gate I'd walk straight to
 
 ### PANEL 5
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Her fingers settle between his.
 
@@ -3351,11 +3351,11 @@ HADEN<br />I couldn't think of a single thing you still needed me for.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Corvara assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. The last figure. Let their feet come to a stop while the other couples finish. Keep the private exchange between them.
+**Continuity and composition:** Corvana assembly, amber lamplight, musicians on a low dais, no lighthouse visible. Ellie 22, dark waves, gold silk with a black velvet mourning choker with a locket. Haden 32, clean-shaven, scarred face and hands, dark sea green, no stone. Vedast broad-shouldered, dark curls, royal blue. Clara 19, blonde, white with gold ribbon. Draw only named participants and background guests. The last figure. Let their feet come to a stop while the other couples finish. Keep the private exchange between them.
 
 ### PANEL 1
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Ellie draws him a little nearer.
 
@@ -3365,7 +3365,7 @@ HADEN<br />I remember being very hungry.
 
 ### PANEL 2
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She raises an eyebrow. His mouth gives him away.
 
@@ -3373,7 +3373,7 @@ HADEN<br />I'd been on the stairs half an hour.
 
 ### PANEL 3
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 Her face softens.
 
@@ -3381,7 +3381,7 @@ ELLIE<br />I was listening for you.
 
 ### PANEL 4
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 The dancers sweep past. Neither moves.
 
@@ -3389,7 +3389,7 @@ HADEN<br />I love you, Ellie. I wanted to come to supper every night of my life 
 
 ### PANEL 5
 
-INT. CORVARA ASSEMBLY ROOM - NIGHT
+INT. CORVANA ASSEMBLY ROOM - NIGHT
 
 She cups his scarred cheek as she once did in the garden, but lifts her chin with a teasing, sidelong look, playing a little hard to get.
 
@@ -3403,7 +3403,7 @@ ELLIE<br />Come tomorrow and prove it.
 
 ### PANEL 1
 
-INT. CORVARA TOWNHOUSE - SUPPER
+INT. CORVANA TOWNHOUSE - SUPPER
 
 CAPTION: THE NEXT EVENING.
 
@@ -3415,7 +3415,7 @@ HADEN<br />Only the wick. I've brought a book.
 
 ### PANEL 2
 
-INT. CORVARA TOWNHOUSE - SUPPER
+INT. CORVANA TOWNHOUSE - SUPPER
 
 CAPTION: BY THE LAST DARK MOON OF WINTER...
 
@@ -3425,7 +3425,7 @@ ELLIE<br />If I marry you, where shall we live?
 
 ### PANEL 3
 
-INT. CORVARA TOWNHOUSE - SUPPER
+INT. CORVANA TOWNHOUSE - SUPPER
 
 He loses his place in the book. He looks up at her, startled.
 
@@ -3435,7 +3435,7 @@ ELLIE<br />No. It's getting quite late.
 
 ### PANEL 4
 
-INT. CORVARA TOWNHOUSE - SUPPER
+INT. CORVANA TOWNHOUSE - SUPPER
 
 Haden, on the right, turns to her in earnest. His proposal balloon sits on his side of the panel, its tail pointing to him.
 
@@ -3445,7 +3445,7 @@ ELLIE<br />Yes. Where shall we live?
 
 ### PANEL 5
 
-INT. CORVARA TOWNHOUSE - SUPPER
+INT. CORVANA TOWNHOUSE - SUPPER
 
 He takes her hand, his scarred fingers curled round hers.
 
@@ -3457,7 +3457,7 @@ HADEN<br />The evening of the settlement I went home and opened every one of the
 
 ### PANEL 6
 
-INT. CORVARA TOWNHOUSE - SUPPER
+INT. CORVANA TOWNHOUSE - SUPPER
 
 They kiss. In the foreground, a generous pool of wax has collected safely in the tray.
 
@@ -3469,7 +3469,7 @@ They kiss. In the foreground, a generous pool of wax has collected safely in the
 
 ### PANEL 1
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 CAPTION: LATER THAT NIGHT.
 
@@ -3479,7 +3479,7 @@ ELLIE<br />We'll have to go to the temple to be married.
 
 ### PANEL 2
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Haden's smile fades. He looks toward the shuttered window.
 
@@ -3487,7 +3487,7 @@ HADEN<br />Yes. The Antistes keeps the marriage register.
 
 ### PANEL 3
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Ellie turns to him, troubled, and touches the faint scars on the back of his hand.
 
@@ -3495,7 +3495,7 @@ ELLIE<br />We can't marry. The temple... you're a mage.
 
 ### PANEL 4
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Haden looks at his scarred hands.
 
@@ -3505,7 +3505,7 @@ HADEN<br />The temple won't bless that.
 
 ### PANEL 5
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Ellie lifts her chin, determined, and closes her hand over his.
 
@@ -3521,7 +3521,7 @@ HADEN<br />Together. In the morning.
 
 ### PANEL 1
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 The Antistes has set his pen down across the blank line in the marriage register.
 
@@ -3533,7 +3533,7 @@ ANTISTES<br />Who was it?
 
 ### PANEL 2
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Haden starts to speak. Ellie lays a hand on his.
 
@@ -3543,7 +3543,7 @@ ANTISTES<br />When did you first notice your connection to the spirit realm, sig
 
 ### PANEL 3
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 She meets his eyes.
 
@@ -3553,7 +3553,7 @@ ELLIE<br />When Boots died, the spirit went with him. After that I could still s
 
 ### PANEL 4
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 The Antistes looks to Haden.
 
@@ -3563,7 +3563,7 @@ HADEN<br />Ansa lent her the strength to work it. She held the bridge between us
 
 ### PANEL 5
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 He shuts the book.
 
@@ -3579,7 +3579,7 @@ HADEN<br />I can give Ansa up once she's taken another child into her care. Woul
 
 ### PANEL 1
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 All three at one table: the grey-haired Antistes in russet on one side, Ellie and Haden side by side opposite him. The Antistes studies the Warden's scarred hands.
 
@@ -3589,7 +3589,7 @@ HADEN<br />Yes.
 
 ### PANEL 2
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Haden, seated beside Ellie across from the Antistes, lays his hands flat.
 
@@ -3601,7 +3601,7 @@ HADEN<br />Yes.
 
 ### PANEL 3
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 The Antistes draws a separate sheet of parchment toward him. Ellie and Haden remain seated beside each other across the same table.
 
@@ -3611,7 +3611,7 @@ ELLIE<br />What about them?
 
 ### PANEL 4
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 The Antistes looks directly at Ellie across the table. He believes the odds are the same as for any other marriage and expects the nursery to stay empty.
 
@@ -3623,7 +3623,7 @@ ANTISTES<br />All of them. But you needn't expect it, signorina. Children don't 
 
 ### PANEL 5
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 All three still seated at the same table in the same places. Ellie turns to Haden, who is looking at the blank parchment. The Antistes sits opposite them.
 
@@ -3633,11 +3633,11 @@ ELLIE<br />Come away, Haden.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, dark waves and gold. Haden 32, clean-shaven, sea green, human with fine scars on face and hands. Same late-winter evening in the Corvara townhouse supper room. Brass candlestick on broad tray, untouched supper. No children present. Vary angles and expressions; neither character is giving the other an ultimatum.
+**Continuity and composition:** Ellie 22, dark waves and gold. Haden 32, clean-shaven, sea green, human with fine scars on face and hands. Same late-winter evening in the Corvana townhouse supper room. Brass candlestick on broad tray, untouched supper. No children present. Vary angles and expressions; neither character is giving the other an ultimatum.
 
 ### PANEL 1
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Ellie turns a spoon over in her fingers.
 
@@ -3647,7 +3647,7 @@ HADEN<br />I wish I believed him.
 
 ### PANEL 2
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 She puts the spoon down.
 
@@ -3657,7 +3657,7 @@ HADEN<br />Our children would still have to go to the temple if they could see s
 
 ### PANEL 3
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 He looks at his hands.
 
@@ -3667,7 +3667,7 @@ ELLIE<br />You and I have enough money.
 
 ### PANEL 4
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Haden looks up at Ellie, plainly hurt by the memory rather than angry with her.
 
@@ -3677,7 +3677,7 @@ HADEN<br />I don't want our children to have to explain why their parents never 
 
 ### PANEL 5
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Ellie threads her fingers through his.
 
@@ -3689,11 +3689,11 @@ ELLIE<br />But we could marry somewhere else.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, dark waves and gold. Haden 32, clean-shaven, sea green, human with fine scars on face and hands. Same late-winter evening in the Corvara townhouse supper room. Brass candlestick on broad tray, untouched supper. No children present. Vary angles and expressions; neither character is giving the other an ultimatum. Later in the same conversation, the candle burns down to a stub. Ansa is invisible; only the single slate sentence in the last panel is hers.
+**Continuity and composition:** Ellie 22, dark waves and gold. Haden 32, clean-shaven, sea green, human with fine scars on face and hands. Same late-winter evening in the Corvana townhouse supper room. Brass candlestick on broad tray, untouched supper. No children present. Vary angles and expressions; neither character is giving the other an ultimatum. Later in the same conversation, the candle burns down to a stub. Ansa is invisible; only the single slate sentence in the last panel is hers.
 
 ### PANEL 1
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Ellie draws the coastal chart toward them from the sideboard. It shows open sea and the coast, not a map that names every foreign destination.
 
@@ -3701,7 +3701,7 @@ ELLIE<br />Papa had friends in half the ports on the sea. Clara and Sienna have 
 
 ### PANEL 2
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Haden considers the chart.
 
@@ -3711,7 +3711,7 @@ ELLIE<br />Would you want to?
 
 ### PANEL 3
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 He folds the chart, not shutting down the discussion.
 
@@ -3721,7 +3721,7 @@ HADEN<br />But I'd sooner go than lose our children.
 
 ### PANEL 4
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Across the room the candle has burned to a stub. Ellie leans against him on the settle.
 
@@ -3731,7 +3731,7 @@ HADEN<br />How did you know?
 
 ### PANEL 5
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 She wipes her cheek with her sleeve.
 
@@ -3739,7 +3739,7 @@ ELLIE<br />I used to lie awake for him.
 
 ### PANEL 6
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 A stick of chalk taps softly against the slate on the table. A single sentence has appeared. They both turn.
 
@@ -3753,7 +3753,7 @@ SLATE: If they take a child, I could go too.
 
 ### PANEL 1
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Haden has taken the slate onto his knees.
 
@@ -3761,7 +3761,7 @@ HADEN<br />You could choose any child, Ansa. You've nearly ninety years of servi
 
 ### PANEL 2
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 An unseen hand wipes the slate with a cloth. The chalk rises and writes again. He watches the point move.
 
@@ -3769,7 +3769,7 @@ SLATE: I'll wait for one of yours.
 
 ### PANEL 3
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Ellie kneels beside him.
 
@@ -3779,7 +3779,7 @@ SLATE: Who do you think stayed with him?
 
 ### PANEL 4
 
-INT. CORVARA TOWNHOUSE - NIGHT
+INT. CORVANA TOWNHOUSE - NIGHT
 
 Haden covers his eyes with one hand. Ellie reads the freshly wiped slate as the chalk finishes.
 
@@ -3787,7 +3787,7 @@ SLATE: I promise you both. I will watch over your child from cradle to grave.
 
 ### PANEL 5
 
-INT. CORVARA TOWNHOUSE - DAWN
+INT. CORVANA TOWNHOUSE - DAWN
 
 Dawn at the shutters. They sit hand in hand. The chalk rests on the table.
 
@@ -3797,7 +3797,7 @@ ELLIE<br />I know.
 
 ### PANEL 6
 
-INT. CORVARA TOWNHOUSE - DAWN
+INT. CORVANA TOWNHOUSE - DAWN
 
 He turns to face her. She is crying again.
 
@@ -3805,7 +3805,7 @@ ELLIE<br />She can only go with one of them.
 
 HADEN<br />I know.
 
-ELLIE<br />My grandmother's in the convent near town. Do you suppose they'd let her raise a child for the temple?
+ELLIE<br />My grandmother's in the forest convent. Do you suppose they'd let her raise a child for the temple?
 
 HADEN<br />Would she want to?
 
@@ -3815,7 +3815,7 @@ ELLIE<br />Let me ask her.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22, dark waves and gold. Haden 32, clean-shaven, sea green, human with fine scars on face and hands. Ellie’s maternal grandmother, widowed before the story and retired to a convent near Corvara; the baby later will be her great-grandchild. Older woman with grey hair under a plain undyed veil, kind lined face and active hands; no magical ability implied. This first appearance establishes her visual reference for 43A–B. Plain convent visitor's room, not the lighthouse. A later day before the Feast of St. Bragend. Ellie goes herself. Keep Grandma's veil, face and clothes consistent; her superior's permission is conditional, not the Antistes's consent. The temple's claim is fosterage of a child old enough to show a connection to the spirit realm, like fostering or apprenticing a child out; no wet nurse and no taking of newborns. The emotional sting is that there would be no grandbabies at the hearth.
+**Continuity and composition:** Ellie 22, dark waves and gold. Haden 32, clean-shaven, sea green, human with fine scars on face and hands. Ellie’s maternal grandmother, widowed before the story and retired to the forest convent at least six hours on horseback from Corvana. Ellie stays overnight for this visit. The baby later will be her great-grandchild. Older woman with grey hair under a plain undyed veil, kind lined face and active hands; no magical ability implied. This first appearance establishes her visual reference for 43A–B. Plain convent visitor's room, not the lighthouse. A later day before the Feast of St. Bragend. Ellie goes herself. Keep Grandma's veil, face and clothes consistent; her superior's permission is conditional, not the Antistes's consent. The temple's claim is fosterage of a child old enough to show a connection to the spirit realm, like fostering or apprenticing a child out; no wet nurse and no taking of newborns. The emotional sting is that there would be no grandbabies at the hearth.
 
 ### PANEL 1
 
@@ -3855,7 +3855,7 @@ GRANDMOTHER<br />I'll speak to our superior. There is room for a nursery here, i
 
 ### PANEL 5
 
-INT. CORVARA TOWNHOUSE - EVENING
+INT. CORVANA TOWNHOUSE - EVENING
 
 Ellie shows Haden a folded letter bearing the convent superior's seal. The writing remains too small to read.
 
@@ -3873,7 +3873,7 @@ ELLIE<br />Then we'll write to Papa's friends abroad.
 
 ### PANEL 1
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Ellie lays the convent superior's letter beside the Antistes's register. Haden sits beside her, and the Antistes sits across the table from them.
 
@@ -3883,7 +3883,7 @@ ANTISTES<br />And who will teach the child?
 
 ### PANEL 2
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Haden sits beside Ellie, the Antistes across the table from them. His open hands rest on the table.
 
@@ -3893,17 +3893,17 @@ ELLIE<br />We want to be able to visit.
 
 ### PANEL 3
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 The Antistes, across the table, reads the letter. He looks from one to the other.
 
-ANTISTES<br />You'd leave Corvara rather than bring a child here?
+ANTISTES<br />You'd leave Corvana rather than bring a child here?
 
 HADEN<br />If we can't agree, yes.
 
 ### PANEL 4
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 The Antistes draws the agreement closer and writes, still seated across from them. Give Ellie room to read it.
 
@@ -3915,7 +3915,7 @@ ANTISTES<br />You may visit your children, even if they have to move elsewhere.
 
 ### PANEL 5
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Ellie studies the written terms, then looks up at the Antistes across the table.
 
@@ -3933,7 +3933,7 @@ ELLIE<br />For life.
 
 ### PANEL 1
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 The Antistes holds his pen over the page.
 
@@ -3943,7 +3943,7 @@ HADEN<br />No. I'll release her as soon as she takes another child into her care
 
 ### PANEL 2
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 The Antistes adds the final line and turns the parchment toward them.
 
@@ -3951,7 +3951,7 @@ ANTISTES<br />If any of your children show a connection, you will bring them to 
 
 ### PANEL 3
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Ellie reads the entire agreement. Haden waits. Before they sign, she looks up at the Antistes.
 
@@ -3961,7 +3961,7 @@ ANTISTES<br />I have no authority to change that rule.
 
 ### PANEL 4
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Haden takes Ellie's hand. He is ready to leave if she chooses.
 
@@ -3973,7 +3973,7 @@ ELLIE<br />I'd rather try to make a life for them here.
 
 ### PANEL 5
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Ellie signs. Haden signs beneath her. The Antistes presses his bronze seal into the wax below their names. The separate marriage register lies open beside it.
 
@@ -3987,7 +3987,7 @@ ANTISTES<br />I'll marry you. But only because your magic will lie dormant once 
 
 ### PANEL 1
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 CAPTION: AT THE FEAST OF ST. BRAGEND, ELLIE MARRIED HADEN.
 
@@ -3995,13 +3995,13 @@ Wide across the flower-decked temple. Ellie and Haden face one another before th
 
 ### PANEL 2
 
-INT. CORVARA TEMPLE - MORNING
+INT. CORVANA TEMPLE - MORNING
 
 Close on Ellie slipping a plain gold band onto the finger of Haden's once rigid left hand. He curls those fingers round hers.
 
 ### PANEL 3
 
-EXT. CORVARA TEMPLE STEPS - MORNING
+EXT. CORVANA TEMPLE STEPS - MORNING
 
 They emerge into the sun hand in hand. A breeze lifts Ellie's veil clear of both their faces as they kiss. Clara, holding the train, is laughing.
 

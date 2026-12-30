@@ -1,4 +1,4 @@
-# The Lighthouse Rose · Behind the story
+# Lighthouse Rose · Behind the story
 
 **Editorial plan, not finished essays.** Every published comic sheet should eventually have a companion note, which can be read independently without spoiling later pages. Author suggestions are marked confirmed; other topics are provisional. No article copy or art is approved by this plan.
 
@@ -39,13 +39,13 @@ Optional front matter `published_at` or `date` sets the item `<pubDate>`. Accept
 | Reader now | Stable script sheet | Topic / working title | Status | Research/draft brief |
 | --- | --- | --- | --- | --- |
 | 1 | 1 | What did a merchant's household look like? | Provisional | Books, music/dance, horsemanship, domestic education in an affluent maritime household; actual historical examples, avoid treating every city alike. |
-| 2 | 2 | The white mineral that made silk fortunes | Eleanor-confirmed | Real alum: mineral and processing, mordants and dyers, extraction and trade, sources such as Tolfa and Mediterranean networks; distinguish fictional Corvara’s route from documented trade. |
+| 2 | 2 | The white mineral that made silk fortunes | Eleanor-confirmed | Real alum: mineral and processing, mordants and dyers, extraction and trade, sources such as Tolfa and Mediterranean networks; distinguish fictional Corvana’s route from documented trade. |
 | 3 | 3 | Dismasted at sea | Eleanor-confirmed | Author's personal family rescue story, details to be supplied/approved by author before publication. Research sail-rig failure and rescue context only as useful to the narrative; do not invent dates, conditions, dialogue or vessel identity. |
-| 4 | 4.1-3 | When a bill comes due on a feast day | Eleanor-confirmed | Historic liturgical and civil reckoning, feast-day deadlines, lunar/solar cycles and intercalation. Explain why Corvara’s temple-declared Longest Night is fictional but inspired by real calendar reconciliation. |
+| 4 | 4.1-3 | When a bill comes due on a feast day | Eleanor-confirmed | Historic liturgical and civil reckoning, feast-day deadlines, lunar/solar cycles and intercalation. Explain why Corvana’s temple-declared Longest Night is fictional but inspired by real calendar reconciliation. |
 | 5 | 4.4-5 | Marriage and merchant fortunes | Provisional | Marriage alliances, dowries and their commercial uses; no reduction of people to transactions. Historical regional differences. |
 | 6 | 5 | Shipwreck, salvage and marine insurance | Provisional | Explain hull versus cargo, proof of loss, salvage value and lighterage; historical marine-insurance records from Genoa and other maritime cities. |
 | 7 | 6 | Can sleeping on wet planks give you a cold? | Eleanor-confirmed | Distinguish cold exposure, hypothermia, respiratory infection and the historical language of “chills”; reliable medical/scientific sources. Explain what cold and wetness can do and what they cannot directly cause. No plot spoilers. |
-| 8 | 7 | Who ran the business while the merchant was at sea? | Provisional (strong recommendation) | Proxies, procuration, partners’ authority, death/estate arrangements, real versus fictional guild rules. Sources: [merchant agents](https://www.cambridge.org/core/journals/urban-history/article/merchants-agents-and-the-process-of-bottomup-harmonization-between-european-towns-fourteenth-to-sixteenth-centuries/0F8F7701FA80AD3083F65C0AD92E5D53), [Florentine guild offices](https://sepoltuario.iath.virginia.edu/individuals/539), [Venetian merchant estate administration](https://www.tandfonline.com/doi/full/10.1080/14780038.2022.2089077). The actual Corvara bond requirement is fictional. |
+| 8 | 7 | Who ran the business while the merchant was at sea? | Provisional (strong recommendation) | Proxies, procuration, partners’ authority, death/estate arrangements, real versus fictional guild rules. Sources: [merchant agents](https://www.cambridge.org/core/journals/urban-history/article/merchants-agents-and-the-process-of-bottomup-harmonization-between-european-towns-fourteenth-to-sixteenth-centuries/0F8F7701FA80AD3083F65C0AD92E5D53), [Florentine guild offices](https://sepoltuario.iath.virginia.edu/individuals/539), [Venetian merchant estate administration](https://www.tandfonline.com/doi/full/10.1080/14780038.2022.2089077). The actual Corvana bond requirement is fictional. |
 | 9 | 8 | Reading a coastal chart before setting out | Provisional | Historical portolans, coastlines and landmarks vs modern navigation, walking routes and maps; use a dated public-domain exemplar with provenance. |
 
 ## Workflow

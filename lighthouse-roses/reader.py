@@ -323,7 +323,7 @@ def companion_markup(number, essay, preview=False):
 def page_section(number, source, name, version, w, h, load, essay=None, preview=False):
     figure = (
         f'<figure class="comic-page"><img src="assets/{name}?v={version}" '
-        f'alt="The Lighthouse Rose — page {number}" width="{w}" height="{h}" {load} /></figure>'
+        f'alt="Lighthouse Rose — page {number}" width="{w}" height="{h}" {load} /></figure>'
     )
     heading = f'<h3 class="page-heading">Page {number}</h3>'
     if not essay:
@@ -420,7 +420,7 @@ def render_feed(pages, root=None, site_url=SITE_URL):
         title = f'Page {page["number"]}: {essay["title"]}'
         description = essay['teaser'] or essay['title']
         content = (
-            f'<p><img src="{xml_escape(page_url)}" alt="The Lighthouse Rose — page {page["number"]}" /></p>\n'
+            f'<p><img src="{xml_escape(page_url)}" alt="Lighthouse Rose — page {page["number"]}" /></p>\n'
             f'{essay["html"]}'
         )
         items.append(f'''    <item>
@@ -440,9 +440,9 @@ def render_feed(pages, root=None, site_url=SITE_URL):
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
-    <title>The Lighthouse Rose</title>
+    <title>Lighthouse Rose</title>
     <link>{xml_escape(site_url)}</link>
-    <description>Behind the story companions for The Lighthouse Rose by Eleanor Konik.</description>
+    <description>Behind the story companions for Lighthouse Rose by Eleanor Konik, Book I of Roses of Corvana.</description>
     <language>en</language>
     <atom:link href="{xml_escape(site_url + FEED_NAME)}" rel="self" type="application/rss+xml" />
 {body}  </channel>

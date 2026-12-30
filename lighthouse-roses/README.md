@@ -1,4 +1,6 @@
-# The Lighthouse Rose
+# Lighthouse Rose
+
+*Roses of Corvana · Book I* · [Forest Rose](../forest-rose/outline.md)
 
 [Read on GitHub Pages](https://eleanorkonik.github.io/manuscriptions-comics/lighthouse-roses/) · [Claim work on issue 1](https://github.com/eleanorkonik/manuscriptions-comics/issues/1) · [Script](script.md) · [Continuity](continuity.md) · [Original audit](art-audit-87ccbd4.md)
 
@@ -22,7 +24,7 @@ Use the **script heading** in claims and draft names. The numbered script runs 1
 
 ## For contributors
 
-The lighthouse is **two days on foot from Ellie's home in Corvara**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
+The lighthouse is **two days on foot from Ellie's home in Corvana**. Check every window and background before accepting art. No tower, beacon or lighthouse silhouette is visible from the house or along the first day's walk. The green cord can disappear around a corner. A chart may show the destination. Ellie camps overnight and first sees the tower on the second morning (script 10, panel 1).
 
 1. Check current claims and pull requests. Comment on issue 1 with the script page, commit and expected handoff. Release the claim when done.
 2. Read the adjacent pages. Use the canonical page/sheet from script.md on main, never a timestamped export or a separate prompt collection. Preserve exact dialogue and readable inscriptions; flag conflicts before drawing.
