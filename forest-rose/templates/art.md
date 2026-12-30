@@ -1,7 +1,7 @@
 # Subject or sheet
 
 - Issue and source revision
-- Reference links and filenames
+- Reference links and filenames, including the current [watercolor art bible](../art/README.md)
 - Proposed choices and uncertainties
 - Review image and editable source if available
 - Checks performed against the script, adjoining shots and shared QA checklist
