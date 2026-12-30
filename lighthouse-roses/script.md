@@ -6,13 +6,13 @@
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** A wide port tableau over three distinct character introductions. Ellie is an adult of 22, tallest of the sisters, with long dark wavy hair and a plain gold wool dress; Clara is 19, blonde, white with a gold ribbon; Bianca is 17, shortest, brown-haired, with pink accents on her dark riding habit. Ellie reads an ordinary storybook, with no magical notes or diagrams. The horse must have believable footing. Do not foreshadow the prophecy or show the distant lighthouse.
+**Continuity and composition:** A wide port tableau over three distinct character introductions. Ellie is an adult of 22, tallest of the sisters, with long dark wavy hair and a plain gold wool dress; Clara is 19, blonde, white with a gold ribbon; Sienna is 17, shortest, brown-haired, with red accents on her dark riding habit. Ellie reads an ordinary storybook, with no magical notes or diagrams. The horse must have believable footing. Do not foreshadow the prophecy or show the distant lighthouse.
 
 ### PANEL 1
 
 EXT. CORVARA HARBOR - MORNING
 
-COLOR: Ellie gold; Clara white; Bianca pink; others in muted work clothes.
+COLOR: Ellie gold; Clara white; Sienna red; others in muted work clothes.
 
 Wide establishing shot of Corvara, a terraced stone port city built between white-dusted alum hills and a steep bay. Barges piled with pale alum ore pole out toward waiting merchant vessels while dye-works chimneys send thin smoke inland.
 
@@ -38,7 +38,7 @@ CAPTION: the middlest never tired of dancing,
 
 EXT. CORVARA RIDING YARD - MORNING
 
-BIANCA (17, the shortest of the three sisters, sharp-featured, in a dark riding habit with a pink waistcoat and matching hat ribbon) vaults easily onto a dappled bay mare, grinning as the horse sidesteps in the gravel.
+SIENNA (17, the shortest of the three sisters, sharp-featured, in a dark riding habit with a red waistcoat and matching hat ribbon) vaults easily onto a dappled bay mare, grinning as the horse sidesteps in the gravel.
 
 CAPTION: and the youngest loved horses.
 
@@ -46,13 +46,13 @@ CAPTION: and the youngest loved horses.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Keep the sisters' established ages, heights and colors (Ellie 22, tall, dark waves and gold; Clara 19, blonde and white; Bianca 17, shortest, brown ponytail and pink). Tommaso is weathered, 45, clean-shaven in an emerald coat. His battered tin whistle is visible in his breast pocket before departure. Make the tiny departing brig the final beat; do not add a prophecy or a lighthouse to the Corvara skyline.
+**Continuity and composition:** Keep the sisters' established ages, heights and colors (Ellie 22, tall, dark waves and gold; Clara 19, blonde and white; Sienna 17, shortest, brown ponytail and red). Tommaso is weathered, 45, clean-shaven in an emerald coat. His battered tin whistle is visible in his breast pocket before departure. Make the tiny departing brig the final beat; do not add a prophecy or a lighthouse to the Corvara skyline.
 
 ### PANEL 1
 
 EXT. CORVARA QUAY - LATE MORNING
 
-COLOR: Ellie gold; Clara white; Bianca pink; Tommaso emerald green.
+COLOR: Ellie gold; Clara white; Sienna red; Tommaso emerald green.
 
 TOMMASO (45, lean, clean-shaven, weathered, in a well-cut emerald-green merchant's coat) stands beside a two-masted brig loading casks of pale alum. His three daughters stand with him on the pier, Ellie the tallest.
 
@@ -62,9 +62,9 @@ TOMMASO<br />The alum's fetching a good price at our first port. I'll put the pr
 
 EXT. CORVARA QUAY - LATE MORNING
 
-Bianca adjusts her gloves, smiling easily. Clara loops her arm through Tommaso's.
+Sienna adjusts her gloves, smiling easily. Clara loops her arm through Tommaso's.
 
-BIANCA<br />Bring me a pair of tooled curb-reins if you see good leather, Papa.
+SIENNA<br />Bring me a pair of tooled curb-reins if you see good leather, Papa.
 
 CLARA<br />And a pair of silk slippers for dancing, if you see any, Papa.
 
@@ -96,17 +96,17 @@ Beyond the stone breakwater, the merchant brig is already a small spread of undy
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie gold, Clara white and Bianca pink, in descending height; adult faces. Moretti is gaunt, weathered, bearded and bandaged after the storm. Make each turn of the conversation readable: Bianca asks where Papa is, then Moretti delivers the oath and his account, then Ellie questions him. Do not add the later prophecy or show the wreck as a proved event. If the ship is glimpsed in the report, only the mainmast is broken; foremast intact. No lighthouse visible from the townhouse.
+**Continuity and composition:** Ellie gold, Clara white and Sienna red, in descending height; adult faces. Moretti is gaunt, weathered, bearded and bandaged after the storm. Make each turn of the conversation readable: Sienna asks where Papa is, then Moretti delivers the oath and his account, then Ellie questions him. Do not add the later prophecy or show the wreck as a proved event. If the ship is glimpsed in the report, only the mainmast is broken; foremast intact. No lighthouse visible from the townhouse.
 
 ### PANEL 1
 
 INT. TOWNHOUSE PARLOR - EVENING
 
-COLOR: Ellie gold; Clara white; Bianca pink; others in muted work clothes.
+COLOR: Ellie gold; Clara white; Sienna red; others in muted work clothes.
 
 CAPTION: SIX WEEKS LATER.
 
-Rain lashes the shuttered windows. CAPTAIN MORETTI, soaked, gaunt, and wearing a fresh bandage across his brow, stands inside the parlor holding his wool cap in both hands. Bianca, Clara, and Ellie face him across the hearth.
+Rain lashes the shuttered windows. CAPTAIN MORETTI, soaked, gaunt, and wearing a fresh bandage across his brow, stands inside the parlor holding his wool cap in both hands. Sienna, Clara, and Ellie face him across the hearth.
 
 MORETTI<br />We'd bought the silk and put out again when the gale caught us, signorine. The mainmast snapped halfway up. We couldn't repair her at sea.
 
@@ -116,9 +116,9 @@ MORETTI<br />A passing carrack came alongside to take us off. She brought us str
 
 INT. TOWNHOUSE PARLOR - EVENING
 
-Clara clutches Bianca's arm, pale with dread. Ellie stands rigid beside the table, knuckles white against the wood.
+Clara clutches Sienna's arm, pale with dread. Ellie stands rigid beside the table, knuckles white against the wood.
 
-BIANCA<br />Then where is my father?
+SIENNA<br />Then where is my father?
 
 MORETTI<br />I told him, ‘I swear to you, sir, this ship will sink.’ He gave me leave to abandon her and ordered every man onto the carrack.
 
@@ -138,7 +138,7 @@ MORETTI<br />He wouldn't say. By dawn we'd lost sight of her in the squall. I am
 
 INT. TOWNHOUSE PARLOR - NIGHT
 
-Later. Moretti is gone. Bianca sits motionless by the cold hearth. Clara weeps quietly into her handkerchief. On the table lie the firm's fitting-out account and the lease on its warehouse sheds.
+Later. Moretti is gone. Sienna sits motionless by the cold hearth. Clara weeps quietly into her handkerchief. On the table lie the firm's fitting-out account and the lease on its warehouse sheds.
 
 CLARA<br />Papa has no sons. Who'll protect our share of the firm if he's dead?
 
@@ -234,13 +234,13 @@ CAPTION: Ellie liked Vedast. She thought rather less of his father's business se
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Tommaso (45, clean-shaven, emerald coat) is now wan, bruised, visibly dirty and exhausted, never triumphant; Ellie gold, Clara white, Bianca pink with adult ages and correct heights. Creak before reveal. Exactly three healing thorn scratches on the back of his right hand, including in the embrace. The single luminous yellow-green illness cord starts at his ribs, not his clothes, and leaves along the road; no actual lighthouse is visible. Only the coastal chart may show the cove/tower. Show the coastline opening onto navigable ocean waters, not an enclosed lake. Use the same two merchant partners as page 7.
+**Continuity and composition:** Tommaso (45, clean-shaven, emerald coat) is now wan, bruised, visibly dirty and exhausted, never triumphant; Ellie gold, Clara white, Sienna red with adult ages and correct heights. Creak before reveal. Exactly three healing thorn scratches on the back of his right hand, including in the embrace. The single luminous yellow-green illness cord starts at his ribs, not his clothes, and leaves along the road; no actual lighthouse is visible. Only the coastal chart may show the cove/tower. Show the coastline opening onto navigable ocean waters, not an enclosed lake. Use the same two merchant partners as page 7.
 
 ### PANEL 1
 
 EXT. TOWNHOUSE COURTYARD - LATE AFTERNOON
 
-COLOR: Ellie gold; Clara white; Bianca pink; Tommaso emerald green; others in muted work clothes.
+COLOR: Ellie gold; Clara white; Sienna red; Tommaso emerald green; others in muted work clothes.
 
 CAPTION: FOUR WEEKS AFTER CAPTAIN MORETTI'S VISIT.
 
@@ -258,11 +258,11 @@ TOMMASO stands in the gateway, gaunt, wan, bruised, dirty and clean-shaven, his 
 
 EXT. TOWNHOUSE COURTYARD - LATE AFTERNOON
 
-Ellie drops her sewing and bolts down the steps straight into him. Bianca and Clara burst out of the front door behind her. The green illness cord shows at his ribs as she hugs him, and runs off from him into the distance.
+Ellie drops her sewing and bolts down the steps straight into him. Sienna and Clara burst out of the front door behind her. The green illness cord shows at his ribs as she hugs him, and runs off from him into the distance.
 
 ELLIE<br />Papa!
 
-BIANCA<br />Thank the spirits great and small! Captain Moretti was sure you'd drowned off the headland!
+SIENNA<br />Thank the spirits great and small! Captain Moretti was sure you'd drowned off the headland!
 
 ### PANEL 4
 
@@ -288,19 +288,19 @@ TOMMASO<br />Have ox-teams waiting on our quay to haul the rest of the silk to t
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Ellie 22 in gold, Clara 19 in white, Bianca 17 in pink; Tommaso 45, clean-shaven, emerald, thinner and grey around the eyes. Separate Bianca's and Clara's first balloons; Tommaso looks at Clara for the dowries. Keep the soup, cup and seating stable. Exactly three thorn scars on the back of his right hand and two heartbeat marks in the silent discovery; the cord remains an independent luminous line at his ribs. Let Ellie's startled question follow the visible discovery.
+**Continuity and composition:** Ellie 22 in gold, Clara 19 in white, Sienna 17 in red; Tommaso 45, clean-shaven, emerald, thinner and grey around the eyes. Separate Sienna's and Clara's first balloons; Tommaso looks at Clara for the dowries. Keep the soup, cup and seating stable. Exactly three thorn scars on the back of his right hand and two heartbeat marks in the silent discovery; the cord remains an independent luminous line at his ribs. Let Ellie's startled question follow the visible discovery.
 
 ### PANEL 1
 
 INT. TOWNHOUSE DINING ROOM - EVENING
 
-COLOR: Ellie gold; Clara white; Bianca pink; Tommaso emerald green.
+COLOR: Ellie gold; Clara white; Sienna red; Tommaso emerald green.
 
 CAPTION: THREE WEEKS AFTER TOMMASO CAME HOME.
 
-Dinner around the polished oak table. Bianca and Clara eat while discussing a letter sealed in gold wax. Tommaso sits at the head of the table, noticeably thinner, grey around the eyes, pushing bread around his plate. Ellie watches him closely from the far side. The yellow-green illness cord shines clearly at his ribs.
+Dinner around the polished oak table. Sienna and Clara eat while discussing a letter sealed in gold wax. Tommaso sits at the head of the table, noticeably thinner, grey around the eyes, pushing bread around his plate. Ellie watches him closely from the far side. The yellow-green illness cord shines clearly at his ribs.
 
-BIANCA<br />Signor Ferri's uncle checked the silk weights at the exchange today. Signor Ferri wants to call on Clara at the full moon. Look, he's written to ask.
+SIENNA<br />Signor Ferri's uncle checked the silk weights at the exchange today. Signor Ferri wants to call on Clara at the full moon. Look, he's written to ask.
 
 CLARA<br />The full moon! That’s the night of the assembly. Do you suppose I can persuade him to stay for the dancing?
 
@@ -314,7 +314,7 @@ TOMMASO<br />Clara, if he's any sense he'll ask you for the first dance. And if 
 
 TOMMASO<br />The underwriters paid for the hull, less salvage. We've paid the chandler and the rent.
 
-TOMMASO<br />Once we sell the silk and pay the lightermen, you and Bianca will have your dowries.
+TOMMASO<br />Once we sell the silk and pay the lightermen, you and Sienna will have your dowries.
 
 ELLIE<br />Papa, you haven't touched your soup. You're shivering even by the fire.
 
@@ -1666,7 +1666,7 @@ COLOR: Ellie gold; Haden sea green; Tommaso emerald green.
 
 Ellie spins on him, lantern shaking slightly in her hand, anger and hurt cutting clean through the warmth of the past week.
 
-ELLIE<br />One pink, one white, one yellow. One for Bianca, one for Clara, and one for me.
+ELLIE<br />One pink, one white, one yellow. One for Sienna, one for Clara, and one for me.
 
 ELLIE<br />Papa picked them. That's how he scratched his hand.
 
@@ -1802,7 +1802,7 @@ Ellie looks down at the three cut roses floating in the rainwater, then back at 
 
 ELLIE<br />If there's nothing in your books that can save him, I'm going home at first light.
 
-ELLIE<br />I want to be with him when he dies. And Bianca and Clara ought to know it isn't a winter fever.
+ELLIE<br />I want to be with him when he dies. And Sienna and Clara ought to know it isn't a winter fever.
 
 ### PANEL 3
 
@@ -1992,7 +1992,7 @@ Back to the present. Tommaso reaches weakly toward Haden, a faint shadow of his 
 
 TOMMASO<br />You didn't force my hand onto those roses. It was freely done, and I have no regrets. I love my daughters.
 
-TOMMASO<br />The sale of the silk will provide Bianca's and Clara's dowries. Will you watch over them?
+TOMMASO<br />The sale of the silk will provide Sienna's and Clara's dowries. Will you watch over them?
 
 TOMMASO<br />And look after Ellie for me. She never did have any sense about staying out of trouble.
 
@@ -2190,13 +2190,13 @@ HADEN<br />Bring your charcoal and a pruning knife.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:**  Cut between Corvara and the lighthouse, two days apart on foot. Ellie 22, dark waves, gold dress. Haden 32, sea green, stone and bark on jaw and arms. No tower visible from town. No spoken words. Panel 1: an ash-scattering ceremony at the three memorial rosebushes (pink, white, and yellow) in the townhouse garden; the three sisters scatter Tommaso's ashes from a small stoneware urn around the roots, solemn, no shovels, Bianca does not smile.
+**Continuity and composition:**  Cut between Corvara and the lighthouse, two days apart on foot. Ellie 22, dark waves, gold dress. Haden 32, sea green, stone and bark on jaw and arms. No tower visible from town. No spoken words. Panel 1: an ash-scattering ceremony at the three memorial rosebushes (pink, white, and yellow) in the townhouse garden; the three sisters scatter Tommaso's ashes from a small stoneware urn around the roots, solemn, no shovels, Sienna does not smile.
 
 ### PANEL 1
 
 EXT. CORVARA TOWNHOUSE GARDEN - AFTERNOON
 
-Beside three young memorial rosebushes (pink, white, and yellow) planted against the courtyard wall, Ellie tips a small stoneware urn to scatter Tommaso's grey ashes over the dark soil around the roots. Clara in white and Bianca in pink stand close on either side of her, each with a hand on a sister's shoulder or holding hands. All three sisters wear black velvet mourning chokers with lockets. All three faces are solemn and still; Bianca is not smiling. No grave, no headstone, no shovels.
+Beside three young memorial rosebushes (pink, white, and yellow) planted against the courtyard wall, Ellie tips a small stoneware urn to scatter Tommaso's grey ashes over the dark soil around the roots. Clara in white and Sienna in red stand close on either side of her, each with a hand on a sister's shoulder or holding hands. All three sisters wear black velvet mourning chokers with lockets. All three faces are solemn and still; Sienna is not smiling. No grave, no headstone, no shovels.
 
 ### PANEL 2
 
@@ -2897,17 +2897,17 @@ ELLIE<br />At the morning bell.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:** Next morning (day fourteen after notice), after a mounted journey from the lighthouse. Ellie gold wool with neatly bandaged hands; Haden clean-shaven human, tailored dark sea-green wool doublet, Warden seal and residual face/hand scars. Clara 19 white, blonde/gold ribbon; Bianca 17 pink, shortest, brown-haired. Bellini's gavel, surety and register distinct; keep his interruption and the clerk's acceptance in order. The surety is secured on Haden's district lands; no sale of silk or seizure at this meeting. The trusteeship is a court administration of the estate for the daughters, never a seizure. Haden heads straight to the harbor office unannounced (returning-king energy, leaving the syndics scrambling). Keep the original opening three panels. Below them, show the parting outside the hall. No lighthouse visible.
+**Continuity and composition:** Next morning (day fourteen after notice), after a mounted journey from the lighthouse. Ellie gold wool with neatly bandaged hands; Haden clean-shaven human, tailored dark sea-green wool doublet, Warden seal and residual face/hand scars. Clara 19 white, blonde/gold ribbon; Sienna 17 red, shortest, brown-haired. Bellini's gavel, surety and register distinct; keep his interruption and the clerk's acceptance in order. The surety is secured on Haden's district lands; no sale of silk or seizure at this meeting. The trusteeship is a court administration of the estate for the daughters, never a seizure. Haden heads straight to the harbor office unannounced (returning-king energy, leaving the syndics scrambling). Keep the original opening three panels. Below them, show the parting outside the hall. No lighthouse visible.
 
 ### PANEL 1
 
 INT. CORVARA GUILDHALL - MORNING
 
-COLOR: Ellie gold; Clara white; Bianca pink; Haden sea green; others in muted work clothes.
+COLOR: Ellie gold; Clara white; Sienna red; Haden sea green; others in muted work clothes.
 
 CAPTION: THE FOLLOWING MORNING. WINTER SETTLEMENT.
 
-The crowded timber-beamed guildhall of Corvara. MASTER BELLINI stands behind the syndics' bench with a brass gavel raised over the firm's silk ledgers. Clara and Bianca sit together on a side bench, holding hands.
+The crowded timber-beamed guildhall of Corvara. MASTER BELLINI stands behind the syndics' bench with a brass gavel raised over the firm's silk ledgers. Clara and Sienna sit together on a side bench, holding hands.
 
 BELLINI<br />No resident patron has yet stood surety for Tommaso's three unmarried daughters.
 
@@ -2927,7 +2927,7 @@ HADEN<br />Put my gavel down, Bellini.
 
 INT. CORVARA GUILDHALL - MORNING
 
-Haden lays his signed surety and the Warden's seal on the syndics' table. Bellini lowers the gavel. The clerk dips his pen. Clara and Bianca have reached Ellie and thrown their arms around her.
+Haden lays his signed surety and the Warden's seal on the syndics' table. Bellini lowers the gavel. The clerk dips his pen. Clara and Sienna have reached Ellie and thrown their arms around her.
 
 HADEN<br />I stand surety in person for all three daughters, secured on my lands in this district.
 
@@ -3079,7 +3079,7 @@ INT. CORVARA ASSEMBLY ROOM - NIGHT
 
 Vedast leads Ellie into a familiar turn. She completes it without looking down.
 
-ELLIE<br />I owe you a new pair of boots. Bianca told me what yours looked like when you got home.
+ELLIE<br />I owe you a new pair of boots. Sienna told me what yours looked like when you got home.
 
 ### PANEL 2
 
@@ -3399,7 +3399,7 @@ ELLIE<br />Come tomorrow and prove it.
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:**  Ellie 22 in gold with a black velvet mourning choker with a locket, dark waves. Haden 32 in sea green with fine scars on face and hands, no stone. Use the family supper room from page 6. Clara and Bianca have tactfully withdrawn. No lighthouse in view. Keep Ellie seated on the left and Haden on the right in every panel. Speaker attribution must be unambiguous: in panel 3 "HAVE I ASKED YOU?" is Haden's, and its single tail points to Haden's head, not Ellie's; in panel 4 "ELLIE, WILL YOU MARRY ME?" is Haden's, placed on Haden's side with its single tail pointing to Haden's head, and "YES. WHERE SHALL WE LIVE?" is Ellie's, with its tail pointing to Ellie.
+**Continuity and composition:**  Ellie 22 in gold with a black velvet mourning choker with a locket, dark waves. Haden 32 in sea green with fine scars on face and hands, no stone. Use the family supper room from page 6. Clara and Sienna have tactfully withdrawn. No lighthouse in view. Keep Ellie seated on the left and Haden on the right in every panel. Speaker attribution must be unambiguous: in panel 3 "HAVE I ASKED YOU?" is Haden's, and its single tail points to Haden's head, not Ellie's; in panel 4 "ELLIE, WILL YOU MARRY ME?" is Haden's, placed on Haden's side with its single tail pointing to Haden's head, and "YES. WHERE SHALL WE LIVE?" is Ellie's, with its tail pointing to Ellie.
 
 ### PANEL 1
 
@@ -3697,7 +3697,7 @@ INT. CORVARA TOWNHOUSE - NIGHT
 
 Ellie draws the coastal chart toward them from the sideboard. It shows open sea and the coast, not a map that names every foreign destination.
 
-ELLIE<br />Papa had friends in half the ports on the sea. Clara and Bianca have their dowries. We can afford to go.
+ELLIE<br />Papa had friends in half the ports on the sea. Clara and Sienna have their dowries. We can afford to go.
 
 ### PANEL 2
 
@@ -3983,7 +3983,7 @@ ANTISTES<br />I'll marry you. But only because your magic will lie dormant once 
 
 **Art direction:** Portrait 3:4 comic sheet; fine ink, muted gouache, period Mediterranean detail. Match attached style/cast references, not their composition or dialogue. Expressive, age-appropriate faces. Fully tiled panels, slim white gutters, narrow black uppercase lettering. Letter scripted speech, captions, effects and readable inscriptions verbatim; one tail to each speaking head (or indicated off-panel source), in reading order. Place commentary captions after the action, except time/location establishing captions. Do not print directions, headings or extra words. Date by feasts, moon, tides or sun, never modern months, weekdays or numeric civil dates.
 
-**Continuity and composition:**  Three wedding panels above the courtyard reception panels 4–5 — all one celebration, Ellie and Haden's wedding at the Feast of St. Bragend. Ellie 22, dark waves, bridal gold, Haden 32, human and scarred in sea green. Clara 19 blonde white and gold, Bianca 17 shorter brown hair in pink. Match Ferri and the courtyard to the approved art. No lighthouse visible.
+**Continuity and composition:**  Three wedding panels above the courtyard reception panels 4–5 — all one celebration, Ellie and Haden's wedding at the Feast of St. Bragend. Ellie 22, dark waves, bridal gold, Haden 32, human and scarred in sea green. Clara 19 blonde white and gold, Sienna 17 shorter brown hair in red. Match Ferri and the courtyard to the approved art. No lighthouse visible.
 
 ### PANEL 1
 
@@ -4009,7 +4009,7 @@ They emerge into the sun hand in hand. A breeze lifts Ellie's veil clear of both
 
 EXT. TOWNHOUSE COURTYARD - AFTERNOON
 
-Ellie and Haden's wedding reception in the townhouse courtyard. Garlands of white and pink blossoms hang between the courtyard arches. Musicians play fiddle and lute. CLARA, laughing, dances with her suitor SIGNOR FERRI on the flagstones. At the open gate BIANCA sits astride her dappled bay mare, showing off the new tooled-leather reins.
+Ellie and Haden's wedding reception in the townhouse courtyard. Garlands of white and pink blossoms hang between the courtyard arches. Musicians play fiddle and lute. CLARA, laughing, dances with her suitor SIGNOR FERRI on the flagstones. At the open gate SIENNA sits astride her dappled bay mare, showing off the new tooled-leather reins.
 
 Bottom of the panel, below the dancing couple.
 
