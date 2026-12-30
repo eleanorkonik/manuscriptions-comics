@@ -13,6 +13,10 @@ Every unfinished production task must have an open issue in this repository. Thi
 
 Use **Lighthouse Rose** for Book I and **Forest Rose** for Book II. Keep the existing Book I reader paths. See [Forest Rose continuity](forest-rose/continuity.md) for shared travel and spirit rules.
 
+## Forest Rose
+
+Use [Book II instructions](forest-rose/AGENTS.md) and [board #104](https://github.com/eleanorkonik/manuscriptions-comics/issues/104). Book I page and deployment rules below apply to Lighthouse Rose. The shared QA checklist applies to both.
+
 ## Lighthouse Rose
 
 **The script is the prompt.** Use [canonical script.md](lighthouse-roses/script.md) on main for all human and AI illustration work, including LXR contributors. Each page (or designated split-sheet section) is independently usable with the approved visual references. Copy the entire section, not an older export or separate prompts; edit the canonical script first when the story, lettering, staging or continuity changes. Never maintain a redundant prompt collection. Pin the script commit in claims and compare against current main before accepting output. Use supporting continuity/style references for validation, not alternate instructions. Do not invent missing character details or change dialogue to fit art; flag substantive conflicts in the relevant issue.
