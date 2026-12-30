@@ -2,6 +2,8 @@
 
 **Reference development in progress.** Choose one study on [the production board](https://github.com/eleanorkonik/manuscriptions-comics/issues/104). Check its current comments and linked PRs before claiming. Use the [art template](../templates/art.md), [continuity](../continuity.md) and [shared QA rules](../../AGENTS.md#comic-page-qa-checklist).
 
+**Medium: watercolor (author direction, December 30).** Develop Book II as transparent watercolor over restrained ink linework on warm-white paper. Preserve the character identities, costume colors, expressive staging and physical continuity of Book I, not its opaque gouache finish. Use paper for highlights, layered washes and natural pigment texture; avoid glossy digital shading. Exact palette, line weight and treatment are study decisions for coordinator review in [#128](https://github.com/eleanorkonik/manuscriptions-comics/issues/128) and [#129](https://github.com/eleanorkonik/manuscriptions-comics/issues/129).
+
 | Study | Directory under references/ | Approved revision |
 | --- | --- | --- |
 | [Sienna at twenty-one](https://github.com/eleanorkonik/manuscriptions-comics/issues/123) | `sienna/` | Pending |
