@@ -1,5 +1,7 @@
 # Blurb title
 
+Length — about one page of the comic. Every claim sourced in the table below. Humanizer pass before the blurb counts as drafted. Information dense: no filler sentences.
+
 Attaches to — scene or page, and the moment it belongs with.
 
 Hook — one line a reader meets first.

@@ -10,6 +10,10 @@ A blurb is a byproduct, not a project. When script, art, or research work turns 
 
 Name the file for its subject, for example `behind-the-name-isabella.md`.
 
+## The standard
+
+A blurb runs about the same size as one page of the comic — no longer, and not a stub with a reading list. Every claim in it is sourced, with the source and its page or passage saved in the blurb's research table; if a claim has no source, it does not run. Before a blurb counts as drafted, it gets a humanizer pass. It must be information dense: every sentence carries a fact, a name, a date, or a turn in the story. No filler — no throat-clearing, no restating the hook, no closing lines of the "that is what matters" kind. If a sentence could be cut without losing information, cut it.
+
 ## The shape
 
 Every blurb carries: what it attaches to (scene or page, and the moment), a one-line hook, the blurb or its saved notes in running order, the saved research behind it with source locations and limits, and a status.
