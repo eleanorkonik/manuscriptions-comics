@@ -1,0 +1,1114 @@
+# The Wolf and the Warden
+
+*Book II of Lighthouse Roses*
+
+I would give this one a little more room to breathe than *Lighthouse Roses*. There's a courtship, a hunting mystery, a diplomatic conspiracy, and a centuries-old supernatural family feud to unravel. Probably 65–75 comic pages.
+
+The underlying romantic premise is that **Ilvalis has organized his entire life around accommodating a monster. Sienna is the first person who looks at that life and sees the beginnings of a very attractive business proposition.**
+
+Meanwhile, the monster would quite like his wife back.
+
+---
+
+# ACT I — Little Red Riding Hood
+
+## 1. A thoroughly unsuitable bride
+
+We open several years after Ellie's wedding.
+
+Sienna, now twenty-one, is riding a spirited young horse along the outskirts of Corvana. She's testing it for a prospective purchase, much to the distress of the gentleman who had hoped to spend the afternoon courting her.
+
+She returns considerably muddier than she left.
+
+Her suitor suggests that, once married, she will surely have less occasion to ride.
+
+Sienna politely declines his subsequent invitation to dinner.
+
+At home, we catch up with the family.
+
+- Ellie and Aden are happily married.
+- Their first child has demonstrated a connection to the spirit realm and is being raised at Grandma's convent.
+- Ansa has accompanied the child.
+- Clara is navigating her own social prospects.
+- Sienna has her dowry and the independent income Aden settled on her.
+
+Sienna has been investigating the cost of establishing a horse-breeding enterprise. Unfortunately, good pasture convenient to Corvana is expensive, and she hasn't found a suitable property.
+
+Ellie is sympathetic, although somewhat exasperated by her sister's dwindling enthusiasm for marriage.
+
+> **ELLIE:** There must be something you'd like in a husband.
+>
+> **SIENNA:** Land.
+>
+> **ELLIE:** Besides land.
+>
+> **SIENNA:** Good drainage.
+
+We establish that Sienna regularly visits Grandma and her little niece or nephew at the convent.
+
+This time she's bringing preserves, several lengths of cloth, a parcel from Ellie, and a little carved wooden horse.
+
+She puts on her red hooded riding cloak.
+
+Off into the woods.
+
+## 2. What big eyes you have
+
+The Dark Forest is beautiful, old, and surprisingly well populated. Charcoal burners, swineherds, timber cutters, pilgrims, royal hunting lodges.
+
+Sienna knows the main road well.
+
+On this particular journey, she encounters a frightened young deer standing in the middle of the road.
+
+Her mare balks.
+
+Something enormous moves between the trees.
+
+A white hound emerges, followed by another. They're extraordinarily beautiful animals, quite unlike the heavier local hunting dogs.
+
+Then comes the sound of something much larger moving through the undergrowth.
+
+The mare bolts.
+
+Sienna is an excellent rider, but a low branch catches her shoulder and knocks her from the saddle. She lands hard, with the wind knocked out of her.
+
+One of the hounds approaches.
+
+A hatchet strikes the tree beside its head.
+
+The hound retreats.
+
+A large man in a weather-beaten green coat steps between Sienna and the animals, carrying an axe.
+
+Our Woodsman.
+
+He retrieves her horse, examines its legs, checks Sienna for broken bones, and insists upon escorting her the rest of the way.
+
+## 3. An unfortunate assumption
+
+Ilvalis is under the impression that Sienna is being sent to the convent permanently.
+
+She's young, expensively dressed, traveling without a proper escort, and carrying a considerable quantity of household goods.
+
+He assumes she's the illegitimate daughter of some prosperous gentleman whose legitimate family has finally prevailed upon him to make discreet arrangements.
+
+He attempts to be extremely kind about it.
+
+> **ILVALIS:** The sisters are good women. I've never heard of them treating a girl poorly on account of her birth.
+>
+> **SIENNA:** That's reassuring.
+>
+> **ILVALIS:** And there's no shame in it, whatever you've been told.
+>
+> **SIENNA:** I shall certainly mention that to my sister.
+>
+> **ILVALIS:** Is she there already?
+>
+> **SIENNA:** No, she's married to the Warden of Corvana.
+
+A long silence.
+
+He is mortified.
+
+She finds him considerably more interesting than her recent suitors.
+
+They discuss the strange hounds. Ilvalis recognizes the breed from illustrations but has never seen one in the forest before.
+
+He intends to investigate.
+
+## 4. Grandmother's house
+
+They arrive at the convent.
+
+Ilvalis stops well short of the gate.
+
+Sienna invites him inside for refreshments. He firmly declines.
+
+An enormous growl comes from somewhere beyond the wall.
+
+The horses become restless.
+
+Ilvalis leaves rather abruptly.
+
+Inside, Sienna finds Grandma, the baby, Ansa, and an unusually agitated collection of sisters.
+
+Something has been frightening the dogs. Two have disappeared.
+
+Grandma is more concerned about Mother's behavior.
+
+Sienna goes looking for her.
+
+She finds what appears to be Grandma asleep in Grandma's bed.
+
+> **SIENNA:** Grandma, what enormous ears you have.
+>
+> **GRANDMA, FROM THE DOOR:** Oh, for goodness' sake. Get down.
+
+The illusion dissolves.
+
+An immense she-wolf occupies practically the entire bed, her nose buried in Grandma's pillow.
+
+Sienna has known her since childhood.
+
+Mother is sulking.
+
+---
+
+# ACT II — The King's Forest
+
+## 5. The mother of the kingdom
+
+Over the course of Sienna's visit, we learn about the wolf.
+
+Centuries ago, during a period of civil war, the she-wolf suckled an abandoned infant who would grow up to unite the kingdom.
+
+The first religious community here developed around the children she protected.
+
+Generations of sisters have gradually socialized her.
+
+She remains an ancient, formidable spirit capable of confusing travelers, concealing entire buildings, and assuming familiar appearances.
+
+She particularly loves babies.
+
+The Temple's relationship with her is both religious and political. Traditionally, the royal heir is brought to the convent to receive her acknowledgment.
+
+An heir whom the Mother refuses would face considerable difficulty establishing their legitimacy.
+
+Grandma mentions that Mother has recently begun sleeping across the nursery threshold.
+
+She's also stopped hunting alone.
+
+Something is wrong.
+
+## 6. The foreign delegation
+
+Back in Corvana, a diplomatic delegation has arrived from across the sea.
+
+A wealthy foreign prince, distantly descended from the royal family, is negotiating preferential access to the city's alum trade.
+
+Aden is involved in the commercial negotiations.
+
+The prince has brought extravagant gifts, including breeding horses, several exotic animals, and a celebrated company of huntsmen.
+
+He's been granted permission to hunt in the royal forest.
+
+Sienna attends a reception at Ellie's invitation.
+
+She recognizes the white hounds immediately.
+
+And discovers that the muddy fellow who rescued her is actually **Ilvalis, hereditary Warden of the King's Forest**, a senior royal magistrate with considerably greater social standing than most of the men who have been courting her.
+
+He cleans up remarkably well.
+
+He is equally surprised to discover that the young woman he mistook for an inconvenient bastard is a wealthy merchant's daughter with a substantial dowry.
+
+The prince's master of horse shows Sienna their breeding stock.
+
+She is captivated.
+
+Ilvalis is a little disappointed by just how captivated.
+
+## 7. An invitation to hunt
+
+The prince proposes a formal hunt.
+
+Ilvalis is obliged to organize it. Sienna secures an invitation through her connections.
+
+This is our first substantial romantic set piece.
+
+Sienna rides exceptionally well. Ilvalis discovers that she knows when to conserve a horse, when to give it its head, and how to recognize dangerous ground.
+
+They spend much of the day riding together.
+
+When another rider's horse is injured, Sienna helps organize its return while Ilvalis deals with the rider, who is considerably less sensible than his mount.
+
+They make an excellent team.
+
+During the hunt, several white hounds abandon the quarry and turn toward Ilvalis.
+
+One lunges at him.
+
+He catches it by the collar with startling speed and strength.
+
+For an instant, Sienna sees something strange in his expression.
+
+The foreign huntsman sees it too.
+
+That evening, Ilvalis dances with her.
+
+He asks whether she intends to attend another hunt.
+
+She says she does, provided he's going.
+
+He spends the rest of the evening looking extremely pleased with himself.
+
+## 8. A magistrate at work
+
+Sienna finds an excuse to visit one of his forest courts.
+
+She's investigating a parcel of land advertised as suitable for horses and wants to understand the grazing rights attached to it.
+
+She gets to watch Ilvalis work.
+
+He adjudicates a dispute between a charcoal burner and a timber merchant. He knows the customary rights, remembers the particular boundary trees, and catches the merchant attempting to exploit an ambiguity in an old agreement.
+
+He's patient with an elderly woman who interrupts proceedings three times.
+
+He's devastatingly precise with a gentleman who assumes their respective social positions entitle him to favorable treatment.
+
+Sienna likes him considerably more by the end of the morning.
+
+Afterward, he takes her to inspect the pasture.
+
+It floods.
+
+He knows because he spent an extremely unpleasant night rescuing pigs from it several winters ago.
+
+He offers to show her better land on his next circuit.
+
+She accepts.
+
+---
+
+# ACT III — A Man Without a Home
+
+## 9. The Warden's circuit
+
+We get several weeks of increasingly companionable travel.
+
+Sienna accompanies Ilvalis on portions of his rounds, sometimes with a groom or one of his deputies, sometimes meeting him at established stopping places.
+
+She discovers an extraordinary arrangement.
+
+He owns or maintains a succession of small houses, hunting lodges, rooms above inns, and cottages scattered throughout the forest.
+
+Each contains remarkably similar possessions.
+
+A good bed. A writing desk. A particular kind of tea. Spare boots. Several books.
+
+He has a favorite chair in practically every parish.
+
+He never stays anywhere more than two nights.
+
+Sienna initially assumes this is a professional obligation.
+
+She's also increasingly interested in the economics of his operation.
+
+His horses are expensive to maintain. His deputies are continually short of reliable remounts. There are stretches of road where travelers would pay handsomely for decent accommodations.
+
+She begins taking notes.
+
+Meanwhile, Ilvalis starts arranging his circuits around places where he knows she'll be.
+
+## 10. What happens on the third day
+
+A severe storm washes out a bridge.
+
+Sienna and Ilvalis are stranded at one of his lodges with an elderly housekeeper, a deputy, and several travelers.
+
+Ilvalis had already spent the previous night there.
+
+He's increasingly anxious about leaving.
+
+Sienna thinks he's being ridiculous. The river is dangerous, his horses are exhausted, and there's plenty of food.
+
+By the following afternoon, he's pacing.
+
+He can hear things nobody else hears.
+
+He becomes intensely sensitive to the smell of wet wool, cooking meat, and the people crowded into the room.
+
+He asks his deputy to get everyone away from the doors.
+
+The deputy obeys immediately.
+
+Ilvalis takes up his axe.
+
+And demolishes the back door.
+
+Sienna sees, for a moment, the enormous shadow of a wolf moving with him.
+
+He disappears into the storm.
+
+His deputy calmly retrieves a hammer, several boards, and a canvas sheet.
+
+They've done this before.
+
+## 11. The morning after
+
+Sienna finds Ilvalis the following morning, soaked, exhausted, and attempting to repair a fence.
+
+He's deeply embarrassed.
+
+He explains the family history.
+
+His ancestor killed the great male wolf that once terrorized these forests. The dying spirit seized upon the man's bloodline and has inhabited his descendants ever since.
+
+Only one member of the family carries the full possession at a time.
+
+The male wolf tolerates human habitation for a little while. Eventually the confinement becomes unbearable, and he takes control long enough to escape.
+
+The office of Forest Warden developed around the family's peculiar condition.
+
+The arrangement has served the Crown very well.
+
+Ilvalis explains that the presence of the she-wolf makes everything dramatically worse. He can feel his passenger straining toward her whenever he approaches the convent.
+
+The last time a Warden crossed its threshold, several buildings had to be rebuilt.
+
+> **SIENNA:** Did he hurt anyone?
+>
+> **ILVALIS:** My grandfather broke his brother's arm when he tried to stop him.
+>
+> **SIENNA:** Have you?
+>
+> **ILVALIS:** Once. I was sixteen.
+
+He doesn't minimize the danger.
+
+Later she finds him painstakingly fitting together the pieces of a carved wooden chair he damaged during the previous afternoon.
+
+His mother gave it to him.
+
+He knows how to mend practically everything in a house.
+
+He has had a great deal of practice.
+
+This is the first time Sienna understands just how much he would like to be able to stay somewhere.
+
+She helps him glue the chair.
+
+He kisses her.
+
+## 12. An extremely disappointing withdrawal
+
+After the kiss, Ilvalis becomes painfully polite.
+
+No more private invitations. No more unnecessary detours. No more suggestions that she might like to accompany him on his rounds.
+
+Sienna is bewildered and then furious.
+
+Eventually she corners him.
+
+He admits that he should never have encouraged her.
+
+His mother spent much of her marriage alone. His father was absent through illnesses, births, and ordinary family occasions. When his father died, Ilvalis inherited the wolf while still a boy.
+
+He likes Sienna far too much to ask her to accept such a life.
+
+Sienna asks whether he'd considered consulting her.
+
+He says that there are things a man ought to be able to offer his wife.
+
+A settled household. Security. A home.
+
+She asks him how many houses he owns.
+
+He fails to appreciate the question.
+
+They part unhappily.
+
+---
+
+# ACT IV — The White Hunt
+
+## 13. The horses are wrong
+
+Sienna attempts to distract herself by pursuing her business plans.
+
+She's been corresponding with the foreign delegation's master of horse about purchasing a mare.
+
+During her visits to their stables, she notices something peculiar.
+
+The horses are working much harder than their public hunting schedule would account for.
+
+Several have fresh saddle sores. The farrier is replacing shoes at an extraordinary rate. The delegation has purchased additional fodder from three different villages.
+
+She compares the purchases against the distances involved.
+
+Someone is riding those horses at night.
+
+She brings the information to Ilvalis.
+
+Their personal disagreement will have to wait.
+
+## 14. Something eats dogs
+
+The missing dogs have become a serious problem.
+
+Ilvalis and Sienna investigate together.
+
+They discover the remains of a large hunting dog, partially eaten and concealed under leaves and brush.
+
+Ilvalis finds enormous round paw prints.
+
+No claw marks.
+
+Neither of them recognizes the animal.
+
+Then Sienna remembers the striped cat among the foreign prince's collection.
+
+They return to Corvana.
+
+The tiger is peacefully asleep in its enclosure.
+
+Its keeper insists it has never escaped.
+
+Aden, consulted discreetly, points out that an animal and a spirit resembling that animal are perfectly capable of existing independently.
+
+The physical tiger could be an entirely innocent diplomatic gift.
+
+Or it could have been brought along to provide a familiar shape for something much older.
+
+## 15. The second hunt
+
+Sienna and Ilvalis follow the foreign party after dark.
+
+They see the white hounds released.
+
+The dogs spread out across the forest in disciplined formation, driving something unseen ahead of them.
+
+Then the tiger appears.
+
+Immense. Striped. Almost invisible whenever it passes through shadow.
+
+They watch it spring upon a lesser forest spirit.
+
+The foreign mage intervenes before it can kill its quarry, binding the struggling spirit.
+
+Now they understand the foreign hunting tradition.
+
+The hounds locate and flush spirits.
+
+The tiger holds them.
+
+The mage binds them.
+
+The captured spirit is examined, found unsuitable, and released badly injured.
+
+Ilvalis recognizes where the hunt is headed.
+
+The convent.
+
+Unfortunately, the hounds have also scented him.
+
+## 16. The second wolf
+
+A frantic night ride through the forest.
+
+Sienna knows the capabilities of the foreign horses. She chooses a route that favors their smaller, surer-footed local mounts.
+
+Ilvalis knows the ground.
+
+Together they escape the mounted hunters.
+
+The tiger nearly catches them.
+
+At the last moment, something inside Ilvalis surges to the surface.
+
+He turns in the saddle and snarls.
+
+For an instant, the head of an enormous male wolf appears over his shoulder.
+
+The tiger checks its advance.
+
+They get away.
+
+The foreign huntsman has now confirmed his suspicion.
+
+There are two great wolves in the King's Forest, and one of them is already attached to a human bloodline.
+
+His employer would be extremely interested in acquiring either.
+
+## 17. What the prince wants
+
+Back in Corvana, Aden calls a private meeting with the Antistes.
+
+We finally learn the full political stakes.
+
+The foreign prince's grandmother was a daughter of the royal house. His family has maintained a claim to the throne for generations.
+
+The present king is aging. There are competing interests at court.
+
+If the prince could present himself accompanied by the very spirit who suckled the founding king, he would possess an extraordinary argument for his legitimacy.
+
+The ability to compel her acknowledgment would be even more valuable.
+
+The Antistes is horrified.
+
+The Temple has spent centuries maintaining its relationship with the wolf, and the proposed expansion of the convent nursery has made its security especially important.
+
+Ellie immediately wants to retrieve her child.
+
+The Antistes objects that moving magically connected children during an active spirit hunt could expose them to greater danger.
+
+Both have a point.
+
+Aden begins working through the diplomatic implications. Ilvalis has grounds to arrest the huntsmen for violating the terms of their hunting privileges, but the prince is an accredited guest of the Crown.
+
+Then a rider arrives from the forest.
+
+The she-wolf has been attacked.
+
+---
+
+# ACT V — Grandmother's House
+
+## 18. The wounded wolf
+
+The hunters have ambushed Mother on one of her habitual excursions.
+
+She escaped the tiger, but the mage managed to fasten part of a binding around her.
+
+She's retreated to the convent.
+
+The sisters have taken her inside and barred the doors.
+
+Mother is in considerable pain. Her illusions are running wild. The convent appears to move through the forest. Paths double back on themselves. Travelers encounter relatives who have been dead for years.
+
+The hunters have established themselves around the grounds.
+
+The remaining sisters outside the convent cannot find their way home.
+
+Neither can the King's men.
+
+Sienna realizes that Mother will recognize her mare.
+
+She's been visiting on that horse for years. Mother has a particular fondness for stealing apples from its saddlebags.
+
+Ilvalis can feel the male wolf pulling toward his mate.
+
+Between his supernatural sense of direction and the mare's familiarity with the wolf, they manage to locate the convent.
+
+They reach the outer gatehouse.
+
+And there they stop.
+
+## 19. The last safe place
+
+Here's how I'd arrange the convent geographically.
+
+There's a little gatehouse and guest lodging outside the enclosed religious community. Male visitors, tradesmen, and pilgrims are accommodated there.
+
+Beyond it lies a walled courtyard, the orchard, and the great oak doors into the convent proper.
+
+Ilvalis can occupy the gatehouse with considerable discomfort. Crossing the inner threshold is another matter entirely.
+
+He establishes a temporary command post there with his deputies.
+
+Sienna goes inside.
+
+She finds Grandma organizing the evacuation of the infirmary, Ansa guarding the nursery, and the superior attempting to keep Mother calm.
+
+The wolf is enormous, bleeding spiritual light from a wound in her flank.
+
+There is a shining loop around her throat.
+
+Every few hours, it tightens.
+
+The mage is completing the binding from outside.
+
+Mother has concealed the convent so effectively that the hunters cannot easily approach her, but the effort is exhausting her.
+
+Eventually she'll have to let the illusion go.
+
+## 20. The first night
+
+Sienna returns to the gatehouse.
+
+They need help from Aden and the Temple's trained mages. Ilvalis sends his most reliable deputy to guide them through the forest using a trail of marked trees and ropes.
+
+They cannot be certain when relief will arrive.
+
+Ilvalis is already more restless than usual.
+
+The male wolf can smell his injured mate.
+
+Sienna stays with him through most of the night, helping organize supplies and tending the horses.
+
+Eventually they sit together beside the fire.
+
+She produces a folded collection of figures.
+
+He's incredulous.
+
+> **ILVALIS:** Is this really the time?
+>
+> **SIENNA:** I've been trying to get you alone for a fortnight.
+
+She shows him her proposed business.
+
+Three posting houses to begin with. Two breeding pastures. Contracts to supply remounts to his office. Accommodation for merchants traveling between Corvana and the inland towns.
+
+She has calculated the cost of buying mares, paying grooms, repairing the existing stables, and acquiring winter fodder.
+
+His contribution would be the use of several properties and a very great deal of local knowledge.
+
+> **ILVALIS:** You've included the north meadow.
+>
+> **SIENNA:** Yes.
+>
+> **ILVALIS:** It needs draining.
+>
+> **SIENNA:** That's on the next sheet.
+
+He reads the next sheet.
+
+Then the one after that.
+
+He begins making suggestions.
+
+For the first time, he's allowing himself to imagine an actual future with her.
+
+## 21. The second day
+
+The hunters close in.
+
+A deputy is injured. Several of the white hounds breach the orchard wall. The tiger prowls outside the nursery windows, visible to some of the sisters and entirely invisible to others.
+
+The superior orders the great doors barred from within.
+
+The foreign mage offers terms.
+
+Release the wolf, and the convent will be left unharmed.
+
+Grandma has some very uncharitable things to say about that proposal.
+
+Ilvalis attempts to draw the hunters away by revealing himself.
+
+It nearly works. Several hounds pursue him, but the huntsman recognizes the diversion and calls them back.
+
+The mage has already invested considerable effort in binding the female.
+
+He intends to finish.
+
+Ilvalis returns to the gatehouse.
+
+He has now spent nearly two days in the same place, within smelling distance of the most distressed spirit in the forest.
+
+His deputy urges him to leave.
+
+He prepares to do so.
+
+Then Sienna comes running.
+
+## 22. The truth about the wolves
+
+Sienna has been talking to Grandma.
+
+The sisters have preserved accounts of the encounters between Mother and generations of Forest Wardens.
+
+Sienna has discovered a peculiar pattern.
+
+Whenever a Warden has approached, Mother has attempted to reach him.
+
+She has demolished walls, torn through doors, and injured people who stood in her way.
+
+But there is no recorded instance of her deliberately biting a Warden.
+
+The sisters have always assumed she wanted revenge for the killing of her mate.
+
+Grandma has a different suspicion.
+
+> **GRANDMA:** My dear, I was married for forty-three years. I know what a woman looks like when she's trying to get at her husband.
+
+Mother has spent centuries trying to reach him.
+
+Meanwhile, the male wolf has spent centuries attempting to return to her.
+
+Their encounters have always ended in disaster because the humans involved have quite reasonably attempted to separate two enormous, agitated supernatural predators.
+
+Sienna wonders what would happen if they didn't.
+
+Ilvalis points out that his ancestor killed the male wolf for excellent reasons.
+
+He ate people.
+
+Sienna admits this is a significant objection.
+
+But the convent is full of children Mother considers her own.
+
+And something is hunting them.
+
+---
+
+# ACT VI — The Woodsman Breaks Down the Door
+
+## 23. The decision
+
+Ilvalis has a choice.
+
+He can leave before the possession takes hold, retain control of himself, and attempt to bring reinforcements.
+
+Or he can stay.
+
+If he stays, the male wolf will eventually emerge. They have no guarantee of controlling him, no guarantee that Mother will welcome him, and no guarantee that Ilvalis himself will survive an encounter with the tiger.
+
+The alternatives are disappearing rapidly.
+
+Mother's illusions are weakening.
+
+The hunters are beginning to see the actual convent.
+
+The mage's binding is almost complete.
+
+Sienna and Ilvalis work out a plan with Grandma and the superior.
+
+- The children and vulnerable sisters will be moved into the stone undercroft beneath the chapel.
+- Ansa will remain with them.
+- The sisters will clear the route between the great doors and Mother's chamber.
+- The deputies will occupy the human hunters outside.
+- Sienna will ensure the male wolf can follow Mother's scent.
+
+They will give him a clear path to his mate.
+
+Ilvalis asks Sienna to leave with the children.
+
+She refuses.
+
+They have a rather fierce argument about it.
+
+He finally admits that he is desperately afraid of hurting her.
+
+She agrees to stay out of his immediate reach once the possession begins.
+
+Then, because they may not have another opportunity, he asks her to marry him.
+
+> **ILVALIS:** Assuming we survive this, would you still be willing to put your money into those posting houses?
+>
+> **SIENNA:** That depends.
+>
+> **ILVALIS:** On what?
+>
+> **SIENNA:** Whether you're asking me to be your business partner or your wife.
+>
+> **ILVALIS:** I was rather hoping for both.
+>
+> **SIENNA:** Good.
+
+They kiss.
+
+## 24. The third day
+
+This should be one of the great visual sequences of the book.
+
+The morning begins quietly.
+
+Ilvalis removes his magistrate's chain and gives it to his deputy.
+
+He takes off his good coat.
+
+He checks the haft of his axe.
+
+He sits down in the gatehouse and waits.
+
+Outside, the white hounds begin howling.
+
+Inside the convent, Mother's binding tightens.
+
+The forest illusion collapses.
+
+The foreign huntsmen advance.
+
+The tiger springs over the orchard wall.
+
+The sisters retreat into the undercroft.
+
+Then the foreign mage completes the first part of his working.
+
+Mother rises against her will.
+
+The mage commands her to open the convent to him.
+
+She obeys by tearing apart a section of the outer defenses. The hunters enter the courtyard, bringing the tiger with them.
+
+The sisters inside have already barred the great oak doors.
+
+The tiger begins forcing its way in through the infirmary windows.
+
+Grandma is trapped upstairs with Mother.
+
+Sienna reaches the gatehouse.
+
+Ilvalis is standing with his back to her.
+
+His axe is in his hand.
+
+> **SIENNA:** Ilvalis?
+
+He turns.
+
+His eyes are entirely wrong.
+
+## 25. Here comes the Woodsman
+
+He bursts out of the gatehouse.
+
+The white hounds converge on him.
+
+For the first time, we see the male wolf fully manifested around his human host. Vast, dark, scarred, considerably more savage-looking than Mother.
+
+He scatters the hounds.
+
+The foreign mage realizes what is happening and attempts to redirect the tiger.
+
+Too late.
+
+Ilvalis crosses the courtyard.
+
+He reaches the great oak doors.
+
+On the other side, Mother is howling.
+
+He swings the axe.
+
+Once.
+
+Twice.
+
+The panels splinter.
+
+The bar cracks.
+
+**The Woodsman breaks down Grandmother's door.**
+
+And this time, when the wolf enters the house, everyone is counting on him.
+
+## 26. The reunion
+
+Mother is being held by the binding, halfway between attacking her enemies and obeying them.
+
+The tiger turns on Ilvalis.
+
+The male wolf meets it head-on.
+
+A single wolf would be badly outmatched. He's already wounded within moments.
+
+The foreign mage begins a second binding.
+
+He recognizes the hereditary possession as something extraordinarily valuable.
+
+He wants both wolves alive.
+
+Mother sees her mate being pulled down by the tiger.
+
+Grandma, who has spent decades teaching Mother to exercise restraint, makes a very deliberate decision.
+
+> **GRANDMA:** Oh, go on, then. Bite him.
+
+Mother throws herself against the binding.
+
+The mage is forced to divide his attention between the two wolves.
+
+And Sienna identifies the opportunity.
+
+## 27. Sienna's part
+
+Throughout the book, we've established that the foreign huntsmen control their animals using a complicated system of horn calls.
+
+Sienna has paid attention because she admires their training.
+
+She knows the recall.
+
+She also knows where the master huntsman keeps his horn, because he's been showing it off to her for weeks.
+
+She takes it.
+
+She sounds the recall from outside the convent.
+
+The surviving white hounds disengage and come racing back toward their handlers, overturning the orderly formation protecting the mage.
+
+Ilvalis's deputies seize the opportunity.
+
+Sienna mounts her mare, rides through the confusion, and pulls down the portable apparatus anchoring the mage's binding — perhaps using a length of rope and the same technique she demonstrated earlier when moving a fallen tree from a road.
+
+The binding fails.
+
+Mother is free.
+
+The tiger now faces two ancient wolf spirits defending their den.
+
+It decides that it has fulfilled quite enough of its contractual obligations.
+
+The mage loses control of it.
+
+The foreign hunters surrender or flee.
+
+And Sienna discovers that she has one remaining problem.
+
+## 28. The Big Bad Wolf
+
+The male wolf is still possessing Ilvalis.
+
+His enemy is gone.
+
+He's hurt, frightened, and surrounded by unfamiliar humans.
+
+He's standing over Grandma.
+
+Sienna approaches carefully.
+
+Grandma tells her to stay where she is.
+
+Mother walks over.
+
+She sniffs him.
+
+He growls.
+
+She growls back.
+
+Then she catches him firmly by the scruff of his neck and pushes him down.
+
+An enormous, ancient, terrifying supernatural predator is being made to lie down by his wife.
+
+Grandma retrieves a blanket.
+
+> **GRANDMA:** Well. He's going to need considerably more work than she did.
+
+---
+
+# ACT VII — Establishing a Household
+
+## 29. The political consequences
+
+Aden and the Temple's reinforcements arrive to find the convent standing, although in desperate need of a carpenter.
+
+The foreign prince disclaims all knowledge of his huntsman's activities.
+
+Unfortunately for him, Sienna has accumulated a considerable body of evidence concerning purchases, movements, correspondence, and the deployment of horses belonging directly to his household.
+
+Aden has the commercial records to corroborate her findings.
+
+Ilvalis has surviving witnesses and the legal authority to prosecute violations of forest law.
+
+The Crown quietly withdraws the prince's hunting privileges and suspends negotiations over the most favorable trade concessions.
+
+The official explanation concerns unlawful hunting and damage to royal property.
+
+Everyone important understands what actually happened.
+
+The Temple has learned several uncomfortable things.
+
+- Its most politically significant guardian can be hunted and bound.
+- Foreign practitioners possess techniques its own mages poorly understand.
+- A hereditary spirit possession exists outside its control.
+- The family responsible for freeing the Warden of Corvana has now also protected the spiritual foundation of the monarchy.
+
+The Antistes is grateful.
+
+He is also beginning to find Ellie's family rather alarming.
+
+## 30. Is the wolf gone?
+
+Absolutely not.
+
+Ilvalis wakes up in the infirmary.
+
+Mother is asleep across his feet.
+
+He is horrified.
+
+Grandma explains that the two wolves appear to have reached an understanding.
+
+The male wolf remains attached to his bloodline. He still becomes restless after prolonged confinement. Ilvalis will still need to travel.
+
+But they now have an opportunity to do something nobody has seriously attempted before.
+
+Teach him manners.
+
+Mother was once a dangerous wild spirit herself. It took generations of sisters to make her a reasonably reliable resident of a religious household.
+
+Grandma is willing to begin.
+
+Ilvalis is considerably less enthusiastic when he discovers that Mother has been appointed to assist.
+
+## 31. The marriage settlement
+
+Sienna and Ilvalis sit down with Ellie, Aden, and a legal clerk to negotiate the settlement.
+
+We get a wonderfully practical discussion of dowries, land use, ownership of breeding stock, inheritance, and which revenues belong to the office of Forest Warden rather than Ilvalis personally.
+
+Ellie catches an unfavorable clause.
+
+Aden points out that Sienna is significantly underestimating the cost of bridge repairs.
+
+Ilvalis has already arranged to have the north meadow drained.
+
+Sienna is delighted.
+
+Later, alone, Ilvalis raises the question of children.
+
+> **ILVALIS:** You understand that one of our children may someday inherit him.
+>
+> **SIENNA:** Yes.
+>
+> **ILVALIS:** And that doesn't trouble you?
+>
+> **SIENNA:** Of course it troubles me. Are you sorry you were born?
+>
+> **ILVALIS:** No.
+>
+> **SIENNA:** Then we'll have to see to it that they aren't, either.
+
+I'd leave that conversation very short.
+
+They've already spent the better part of the book demonstrating precisely how they intend to accomplish it.
+
+## 32. Happily ever after
+
+They marry at the convent.
+
+Ilvalis has to arrive the morning of the wedding because Grandma would prefer to get through the ceremony without any structural damage.
+
+Mother attends.
+
+The white hounds confiscated from the foreign hunters have been distributed among appropriate households. Sienna has acquired two.
+
+Clara catches the wedding flowers, to her considerable embarrassment.
+
+Aden dances with his wife.
+
+Grandma brings their child out to see them.
+
+For a moment, we get the whole family together.
+
+Then an epilogue, several years later.
+
+A prosperous posting house on the edge of the Dark Forest.
+
+Horses in the north meadow. A new stable. A traveling magistrate's court being held beneath an enormous oak.
+
+Sienna is inspecting a foal with a small child perched on the fence beside her.
+
+Ilvalis rides into the yard.
+
+The child runs to meet him.
+
+He's brought something home.
+
+It's a very large, very dead deer.
+
+> **SIENNA:** Ilvalis.
+>
+> **ILVALIS:** Before you say anything, I had absolutely nothing to do with this.
+
+Behind him, an enormous dark wolf looks extremely pleased with himself.
+
+**END.**
+
+---
+
+## What I particularly like about this structure
+
+The two romances have distinct shapes.
+
+Ellie and Aden are a **Beauty and the Beast** story about discovering the humanity of an isolated man and freeing him from a terrible curse.
+
+Sienna and Ilvalis are a **Little Red Riding Hood** story about learning to live with the wolf.
+
+And there's a lovely parallel between the sisters.
+
+Ellie falls in love with a man who cannot leave his home.
+
+Sienna falls in love with a man who cannot stay in his.
