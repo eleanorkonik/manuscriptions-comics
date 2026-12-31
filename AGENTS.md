@@ -11,7 +11,7 @@ Every unfinished production task must have an open issue in this repository. Thi
 
 ## Roses of Corvana
 
-Use **Lighthouse Rose** for Book I and **Forest Rose** for Book II. Keep the existing Book I reader paths. See [Forest Rose continuity](forest-rose/continuity.md) for shared travel and spirit rules.
+Use **Lighthouse Rose** for Book I and **Forest Rose** for Book II. Keep the existing Book I reader paths. See the Fixed continuity section of the [Forest Rose outline](forest-rose/outline.md) for shared travel and spirit rules.
 
 ## Forest Rose
 
