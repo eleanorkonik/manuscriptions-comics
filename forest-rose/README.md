@@ -15,6 +15,7 @@ Pick one open issue. Each contribution has its own file or directory. The issue 
 | Illustrated sheet | `art/drafts/04-a/<variant>/` | Approved script sheet and [art brief](templates/art.md) |
 | Background research | `research/06-isabella.md` | [Research brief](templates/research.md) |
 | Independent checks | `reviews/<scope>.md` | Beat, evidence, impact, smallest fix |
+| Behind-the-scenes blurb | `behind-the-scenes/<subject>.md` | [Blurb template](templates/behind-the-scenes.md) and the [pipeline](behind-the-scenes/README.md) |
 
 ## Reading order
 

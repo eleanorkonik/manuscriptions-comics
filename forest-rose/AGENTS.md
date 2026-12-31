@@ -13,4 +13,6 @@ Script, design studies and research can start independently. Each script sheet i
 
 For finished page art wait for a coordinator issue naming the approved sheet revision, approved art bible revision and relevant character and location references. A merged study alone does not establish canon. Inspect the full-size output with the [shared checklist](../AGENTS.md#comic-page-qa-checklist). Use a separate variant directory for a competing take. Coordinator handles reader order, publication and live verification.
 
+Behind-the-scenes blurbs are byproducts: when your work turns up a blurb-worthy bit — a name's origin, a historical practice, a source passage — file it in [behind-the-scenes](behind-the-scenes/README.md) from the blurb template in the same pass. Do not open a research project for a blurb.
+
 Sienna cannot see spirits. Separate what readers see from what she can observe. Count at least six hours each way from Corvana to the convent and allow an overnight stay. Use the setting’s feast and moon calendar.

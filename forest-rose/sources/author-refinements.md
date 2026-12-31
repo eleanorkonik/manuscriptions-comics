@@ -22,7 +22,7 @@ The combination in the next request was living white wolfhounds, a hunting tiger
 
 > We are NOT calling that she-wolf Mother, btw. Altogether too confusing. Let's go with Isabella (after the she-wolf of france/Spain or wherever, I can't remember. And do an explanatory note plan for behind the name; she-wolf as a epitaph in medieval england)
 
-The [companion plan](../continuity.md#behind-the-name--who-called-isabella-a-she-wolf) distinguishes the medieval queen from the later literary epithet.
+The [companion plan](../behind-the-scenes/behind-the-name-isabella.md) distinguishes the medieval queen from the later literary epithet.
 
 > We aren't doing a thrown axe into the tree either; give the man a hunting bow along with his axe. And I do think the wolf spirit should be inhabiting the axe ; actually possessing the warden should be harder
 
