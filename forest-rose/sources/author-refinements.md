@@ -71,3 +71,7 @@ Book I costume and wedding corrections, excerpted for the reference artists.
 > Create a transcript of your original plot outline and my refinements, like the character rename and other caveats.
 >
 > Then make minimal edits necessary to keep the original intent with JUST the changes I asked for.
+
+## Later opening revision
+
+> Ok can we keep sienna with the horse and the dismayed suitor at the beginning??

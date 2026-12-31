@@ -16,13 +16,39 @@ Meanwhile, the monster would quite like his wife back.
 
 We open several years after Ellie's wedding.
 
-Sienna, now twenty-one, is riding alone along the road through the Dark Forest in her red hooded riding cloak.
+Sienna, now twenty-one, is riding a spirited young horse along the outskirts of Corvana. She's testing it for a prospective purchase, much to the distress of the gentleman who had hoped to spend the afternoon courting her.
+
+She returns considerably muddier than she left.
+
+Her suitor suggests that, once married, she will surely have less occasion to ride.
+
+Sienna politely declines his subsequent invitation to dinner.
+
+At home, we catch up with the family.
+
+- Ellie and Haden are happily married.
+- Clara is navigating her own social prospects.
+- Sienna has her dowry and the independent income Haden settled on her.
+
+Sienna has been investigating the cost of establishing a horse-breeding enterprise. Unfortunately, good pasture convenient to Corvana is expensive, and she hasn't found a suitable property.
+
+Ellie is sympathetic, although somewhat exasperated by her sister's dwindling enthusiasm for marriage.
+
+> **ELLIE:** There must be something you'd like in a husband.
+>
+> **SIENNA:** Land.
+>
+> **ELLIE:** Besides land.
+>
+> **SIENNA:** Good drainage.
+
+## 2. What big eyes you have
+
+Later, in her red hooded riding cloak, Sienna rides her own mare alone through the Dark Forest.
 
 Grandma's convent is at least six hours on horseback from Corvana. She's packed for an overnight visit.
 
 This time she's bringing preserves, several lengths of cloth, a parcel from Ellie, and a little carved wooden horse.
-
-## 2. What big eyes you have
 
 The Dark Forest is beautiful, old, and surprisingly well populated. Charcoal burners, swineherds, timber cutters, pilgrims, royal hunting lodges.
 
@@ -82,35 +108,7 @@ He is mortified.
 
 She finds him considerably more interesting than her recent suitors.
 
-A brief look back at the last one.
-
-Sienna is riding a spirited young horse along the outskirts of Corvana. She's testing it for a prospective purchase, much to the distress of the gentleman who had hoped to spend the afternoon courting her.
-
-She returns considerably muddier than she left.
-
-Her suitor suggests that, once married, she will surely have less occasion to ride.
-
-Sienna politely declines his subsequent invitation to dinner.
-
-At home, we catch up with the family.
-
-- Ellie and Haden are happily married.
-- Clara is navigating her own social prospects.
-- Sienna has her dowry and the independent income Haden settled on her.
-
-Sienna has been investigating the cost of establishing a horse-breeding enterprise. Unfortunately, good pasture convenient to Corvana is expensive, and she hasn't found a suitable property.
-
-Ellie is sympathetic, although somewhat exasperated by her sister's dwindling enthusiasm for marriage.
-
-> **ELLIE:** There must be something you'd like in a husband.
->
-> **SIENNA:** Land.
->
-> **ELLIE:** Besides land.
->
-> **SIENNA:** Good drainage.
-
-Back on the forest road, Sienna explains why she's actually going to the convent. Ellie's pregnant again. Sienna is going to check on her little niece for her.
+Sienna explains why she's actually going to the convent. Ellie's pregnant again. Sienna is going to check on her little niece for her.
 
 Only now do we see the handoff in flashback. After the baby was weaned, a Temple spirit came to check on her and declared her a mage. Ellie and Haden took their daughter to the convent. The Antistes witnessed the handoff. Grandma took over her daily care. Ansa stayed with the baby.
 
