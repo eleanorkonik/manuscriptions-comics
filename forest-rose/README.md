@@ -18,15 +18,18 @@ Pick one open issue. Each contribution has its own file or directory. The issue 
 
 ## Reading order
 
-Script files follow the numbered [outline](outline.md). Each beat can contain several portrait sheets. Use **15a** for “Before the next court” between 15 and 16 so the reconciliation and proposal stay in sequence.
+Use the [working outline](outline.md) for story order. Compare the [original seven-act transcript](sources/original-outline.md) and [author refinements](sources/author-refinements.md) for editorial context. The transcript preserves the original names, including Aden for Book I’s Haden.
 
-| Beats | Story |
+| Scenes | Act |
 | --- | --- |
-| 01–06 | Opens on the forest road (beat 04); the handoff shown in flashback, and Grandma |
-| 07–11 | First moon and first circuit |
-| 12–15 | Second moon, storm and estrangement |
-| 15a, 16–20 | Reconciliation, night hunt and dispatches |
-| 21–29 | Convent breach and rescue |
-| 30–32 | Aftermath and home |
+| 1–4 | Little Red Riding Hood |
+| 5–8 | The King's Forest |
+| 9–12 | A Man Without a Home |
+| 13–17 | The White Hunt |
+| 18–22 | Grandmother's House |
+| 23–28 | The Woodsman Breaks Down the Door |
+| 29–32 | Establishing a Household |
+
+Existing assignment numbers identify files. Read script 04 (#121) first, covering scenes 1–2. Insert script 01 (#120) in scene 3 when Sienna explains her errand. Script 13 (#122) covers scene 10. Keep the assigned paths and label new assignments with their outline scene.
 
 The [Book I reader](https://eleanorkonik.github.io/manuscriptions-comics/lighthouse-roses/) remains separate. Forest Rose is in development.

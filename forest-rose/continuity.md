@@ -6,7 +6,7 @@
 
 Sienna has no connection to the spirit realm and never sees spirits or their illusions. She sees their effects on ordinary things. A moving quilt, displaced flour and marks in oak are good evidence. Give her no secret magical awakening. Keep spirit-realm views distinct from her point of view.
 
-Ellie and Haden's daughter was declared a mage by a temple spirit that came by to check on her after she was weaned. Her parents never set out to prove she could see Ansa. The reader does not learn any of this until Sienna, explaining to Ilvalis why she is really going to the convent — to check on her niece on her pregnant-again sister Ellie's behalf — reaches it in flashback at beat 5.
+Ellie and Haden's daughter was declared a mage by a temple spirit that came by to check on her after she was weaned. Her parents never set out to prove she could see Ansa. The reader does not learn any of this until Sienna, explaining to Ilvalis why she is really going to the convent — to check on her niece on her pregnant-again sister Ellie's behalf — reaches it in flashback in scene 3.
 
 The convent is at least six hours on horseback from Corvana in each direction. Visitors stay overnight. Travel with a small child takes longer. The town cannot send and receive an answer in the course of an afternoon.
 
@@ -30,7 +30,7 @@ Leave it there. Sienna enjoys a good hunt. Ilvalis still has to wonder whether s
 
 The male wolf inhabits the iron head of the axe that killed him. The family has replaced the haft many times. The bond passes to one living blood relative when the bearer dies, independently of who owns the axe or holds the royal office. Anyone else can carry it safely. The binding survives distance. Leaving it behind cannot free the heir.
 
-The hereditary danger is common knowledge here. Ilvalis explains it himself on the first ride when he declines supper. A child raised near the forest could tell you the rule about two nights. Sienna has never needed to know how the family manages it in practice.
+The hereditary danger is common knowledge here. Ilvalis explains it himself at the reception when Sienna learns his office. A child raised near the forest could tell you the rule about two nights. Sienna has never needed to know how the family manages it in practice.
 
 The third day in one place brings restlessness and disturbed sleep. Ilvalis can walk out of a house. A change of rooms, a turn around the yard or a token ride home again will not settle the wolf. He normally moves on to the next stop before the third day. His deputies carry on sittings in his absence.
 
