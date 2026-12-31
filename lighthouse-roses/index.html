@@ -178,44 +178,56 @@
         border: 1px solid var(--rule);
         background: var(--sheet);
       }
+      .companion { scroll-margin-top: 4rem; }
       .companion-summary {
-        display: grid;
-        grid-template-columns: auto minmax(0, 1fr);
-        grid-template-areas:
-          "kicker teaser"
-          "title title";
-        gap: 0.15rem 0.65rem;
+        display: flex;
         align-items: baseline;
-        padding: 0.65rem 0.8rem;
+        gap: 0.65rem;
         cursor: pointer;
         list-style: none;
-        text-align: left;
       }
       .companion-summary::-webkit-details-marker { display: none; }
-      .companion-summary::marker { content: ""; }
-      .companion-kicker {
-        grid-area: kicker;
-        font-size: 0.78rem;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: var(--ochre-dark);
-        white-space: nowrap;
-      }
-      .companion-title {
-        grid-area: title;
-        font-size: 1.02rem;
-        text-align: left;
-      }
+      .companion-title, .companion-kicker { display: none; }
       .companion-teaser-line {
-        grid-area: teaser;
+        flex: 1;
         min-width: 0;
+        white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
-        white-space: nowrap;
-        color: var(--ink-soft);
-        font-size: 0.95rem;
       }
+      .companion-summary::after { content: "Read more"; }
+      .companion-panel[open] .companion-summary::after { content: "Show less"; }
       .companion-panel[open] .companion-teaser-line { display: none; }
+      .companion-summary, .companion > .companion-article {
+        padding: 0.65rem 0.8rem;
+        font-size: 1rem;
+        line-height: 1.55;
+      }
+      .essay-toggle, .companion-summary::after {
+        color: var(--ochre-dark);
+        text-decoration: underline;
+        white-space: nowrap;
+      }
+      .essay-toggle {
+        float: right;
+        width: 5.6em;
+        margin-left: 0.65rem;
+        padding: 0;
+        border: none;
+        background: transparent;
+        font: inherit;
+        text-align: right;
+        cursor: pointer;
+      }
+      .companion-article .essay-toggle + p { margin: 0; }
+      .essay-toggle[aria-expanded="false"] + p {
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        cursor: pointer;
+      }
+      .essay-toggle[aria-expanded="false"] + p ~ * { display: none; }
+      .essay-toggle[aria-expanded="false"] + p a { pointer-events: none; }
       .companion-article {
         padding: 0 0.9rem 1rem;
         font-size: 1rem;
@@ -243,9 +255,7 @@
         outline-offset: 2px;
       }
 
-      @media (max-width: 959px), print {
-        .essay-toggle { display: none; }
-      }
+
       @media screen and (min-width: 960px) {
         body.has-companion-pages { max-width: 1240px; }
         body.has-companion-pages .page:not(.has-companion) {
@@ -264,26 +274,6 @@
           min-width: 0;
           overflow-wrap: anywhere;
         }
-        .companion-panel:not(.reading-full) .essay-rest { display: none; }
-        .essay-toggle {
-          margin: 0 0.9rem 1rem;
-          padding: 0;
-          border: none;
-          background: transparent;
-          font: inherit;
-          color: var(--ochre-dark);
-          text-decoration: underline;
-          cursor: pointer;
-        }
-        .page.has-companion .companion-summary {
-          cursor: default;
-          grid-template-columns: 1fr;
-          grid-template-areas:
-            "kicker"
-            "title";
-        }
-        .page.has-companion .companion-teaser-line { display: none; }
-        .page.has-companion .companion-title { font-size: 1.18rem; }
       }
 
       /* Click-to-zoom overlay: the page image large in a full-screen
@@ -406,29 +396,6 @@
       }
       .site-footer a { display: inline-block; padding: 0.35rem 0.2rem; }
 
-      @media (max-width: 959px) {
-        .companion-summary {
-          grid-template-columns: minmax(0, 1fr) auto;
-          grid-template-areas: "kicker toggle" "title title" "teaser teaser";
-          padding-inline: 0.9rem;
-        }
-        .companion-summary::after {
-          content: "+";
-          grid-area: toggle;
-          color: var(--ochre-dark);
-        }
-        .companion-panel[open] .companion-summary::after { content: "−"; }
-        .companion-teaser-line {
-          color: inherit;
-          font-size: 1rem;
-          line-height: 1.55;
-        }
-        .companion-panel[open] .companion-summary {
-          grid-template-areas: "kicker toggle" "title title";
-          padding-bottom: 0.15rem;
-        }
-        .companion-article > p:first-child { margin-top: 0; }
-      }
       @media (max-width: 560px) {
         body { padding: 1.2rem 0.5rem 2rem; font-size: 16px; }
         .comic-title { font-size: 1.9rem; }
@@ -2620,106 +2587,49 @@
     </div>
 
     <script>
-      /* Companion essays: desktop keeps the article open beside the
-         comic; mobile starts collapsed and opens from the teaser bar
-         or a #behind-<sheet> link. */
+      // Clip the actual lead in place. Keep native details as a no-script fallback.
       (function () {
         "use strict";
-        var desktop = window.matchMedia("(min-width: 960px)");
-        function panels() {
-          return document.querySelectorAll("details.companion-panel");
-        }
-        function syncDesktop() {
-          Array.prototype.forEach.call(panels(), function (panel) {
-            if (desktop.matches) panel.open = true;
-          });
-        }
-        // Measure the actual type and assigned image ratio, including lazy pages.
-        // Read all geometry together so each paragraph doesn't force a reflow.
-        var entries = Array.from(panels(), function (panel) {
+        document.querySelectorAll("details.companion-panel").forEach(function (panel) {
+          var aside = panel.parentElement;
           var article = panel.querySelector("article");
+          var lead = article.firstElementChild;
+          if (!lead || !lead.matches("p:not(.companion-draft-flag)")) return;
+          var title = panel.querySelector(".companion-title");
+          aside.removeAttribute("aria-labelledby");
+          aside.setAttribute("aria-label", title.textContent);
+          article.classList.add("companion-panel");
           var button = document.createElement("button");
           button.type = "button";
           button.className = "essay-toggle";
-          button.hidden = true;
-          article.id = panel.parentNode.id + "-text";
-          button.setAttribute("aria-controls", article.id);
-          panel.appendChild(button);
-          function expand(full) {
-            panel.classList.toggle("reading-full", full);
-            button.textContent = full ? "Show less" : "Read full essay";
-            button.setAttribute("aria-expanded", String(full));
-          }
-          expand(false);
-          button.addEventListener("click", function () {
-            var full = !panel.classList.contains("reading-full");
-            expand(full);
-            var target = full ? article.querySelector(".essay-rest") : panel.querySelector("summary");
-            if (target) {
-              target.tabIndex = -1;
-              target.focus({preventScroll: true});
-              target.scrollIntoView({block: "nearest"});
-              target.removeAttribute("tabindex");
-            }
-          });
-          return {panel: panel, article: article, button: button, expand: expand,
-            image: panel.closest(".page-spread").querySelector(".comic-page img"),
-            blocks: Array.from(article.children)};
-        });
-        function fitEssays() {
-          if (!desktop.matches) return;
-          entries.forEach(function (e) {
-            e.button.hidden = false;
-            e.blocks.forEach(function (block) { block.classList.remove("essay-rest"); });
-          });
-          var cuts = entries.map(function (e) {
-            var img = e.image;
-            var height = (img.offsetWidth - 2) * img.getAttribute("height") / img.getAttribute("width") + 2;
-            var box = e.panel.getBoundingClientRect();
-            var last = e.article.lastElementChild;
-            if (!last || box.height - e.button.offsetHeight <= height) return -1;
-            var limit = box.top + height - (box.bottom - last.getBoundingClientRect().bottom) - 2;
-            return e.blocks.findIndex(function (block, i) {
-              return i > 0 && block.getBoundingClientRect().bottom > limit;
+          function expand(open) {
+            button.textContent = open ? "Show less" : "Read more";
+            button.setAttribute("aria-expanded", String(open));
+            lead.querySelectorAll("a").forEach(function (link) {
+              if (open) link.removeAttribute("tabindex");
+              else link.tabIndex = -1;
             });
-          });
-          entries.forEach(function (e, i) {
-            e.button.hidden = cuts[i] < 0;
-            if (!e.button.hidden) {
-              e.blocks.slice(cuts[i]).forEach(function (block) { block.classList.add("essay-rest"); });
-            }
-          });
-        }
-        function openFromHash() {
-          var hash = window.location.hash || "";
-          if (hash.indexOf("#behind-") !== 0) return;
-          var target = document.getElementById(hash.slice(1));
-          if (!target) return;
-          var panel = target.querySelector("details.companion-panel");
-          if (panel) {
-            panel.open = true;
-            var entry = entries.find(function (e) { return e.panel === panel; });
-            if (entry) entry.expand(true);
           }
+          expand(panel.open);
+          button.addEventListener("click", function () {
+            expand(button.getAttribute("aria-expanded") !== "true");
+          });
+          lead.addEventListener("click", function () {
+            if (button.getAttribute("aria-expanded") === "false") expand(true);
+          });
+          article.prepend(button);
+          panel.replaceWith(article);
+        });
+        function openFromHash() {
+          if (!location.hash.startsWith("#behind-")) return;
+          var target = document.getElementById(location.hash.slice(1));
+          if (!target) return;
+          var button = target.querySelector('.essay-toggle[aria-expanded="false"]');
+          if (button) button.click();
           target.scrollIntoView();
         }
-        syncDesktop();
-        fitEssays();
         openFromHash();
-        var frame;
-        window.addEventListener("resize", function () {
-          cancelAnimationFrame(frame);
-          frame = requestAnimationFrame(fitEssays);
-        });
-        if (document.fonts) document.fonts.ready.then(fitEssays);
-        if (desktop.addEventListener) desktop.addEventListener("change", syncDesktop);
-        else if (desktop.addListener) desktop.addListener(syncDesktop);
         window.addEventListener("hashchange", openFromHash);
-        Array.prototype.forEach.call(panels(), function (panel) {
-          panel.addEventListener("toggle", function () {
-            if (desktop.matches && !panel.open) panel.open = true;
-          });
-        });
       })();
     </script>
 
