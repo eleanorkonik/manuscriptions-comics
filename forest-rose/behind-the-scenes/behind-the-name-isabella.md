@@ -6,7 +6,7 @@ Hook: Two writers called a queen of England a she-wolf, 166 years apart, and the
 
 ## Blurb
 
-Grandma is trying to get a wolf off her quilt. The wolf's name comes from Isabella of France (1295–1358), daughter of Philip IV, who married Edward II of England in 1308, landed in Suffolk with Roger Mortimer and an army in September 1326, and had her husband deposed by Parliament the next January. Her son was crowned Edward III on February 1, 1327, aged fourteen. Edward II died at Berkeley Castle that September, a prisoner.
+Grandma is trying to get a wolf off her quilt. The wolf's name comes from Isabella of France (1295–1358), the queen later writers saddled with the name she-wolf of France. She was a daughter of Philip IV, and she married Edward II of England in 1308, landed in Suffolk with Roger Mortimer and an army in September 1326, and had her husband deposed by Parliament the next January. Her son was crowned Edward III on February 1, 1327, aged fourteen. Edward II died at Berkeley Castle that September, a prisoner.
 
 Shakespeare reaches the insult first and aims it at the other French queen. In *Henry VI, Part 3*, written about 1591, Richard, Duke of York stands captured after Wakefield, wearing a paper crown, holding a cloth dipped in the blood of his son Rutland. He turns on Margaret of Anjou, Henry VI's queen, and gives her the line: "She-wolf of France, but worse than wolves of France, whose tongue more poisons than the adder's tooth." Margaret and Clifford stab him before the scene ends. The she-wolf of the stage was Margaret.
 
