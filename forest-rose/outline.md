@@ -54,27 +54,21 @@ The Dark Forest is beautiful, old, and surprisingly well populated. Charcoal bur
 
 Sienna knows the main road well.
 
-On this particular journey, she encounters a frightened young deer standing in the middle of the road.
+On this particular journey, something enormous moves between the trees.
 
-Her mare balks.
+A hunt has flushed a boar, and it breaks cover across the road ahead of her, with the hounds behind it. The white hounds are extraordinarily beautiful animals, quite unlike the heavier local hunting dogs. One of them has a single black spot on its ear.
 
-Something enormous moves between the trees.
-
-A white hound cuts across the mare's path, startling her. Another follows. They're extraordinarily beautiful animals, quite unlike the heavier local hunting dogs.
-
-Then comes the sound of something much larger moving through the undergrowth.
-
-The mare bolts.
+Her mare spooks at the boar and bolts.
 
 Sienna is an excellent rider, but a low branch catches her shoulder and knocks her from the saddle. She lands hard, with the wind knocked out of her.
 
-One of the hounds approaches.
+The boar, at bay and looking for a way out, turns down its escape line — and Sienna is lying in it.
 
-From the bank, with earth behind the hound, an archer shoots across the road. The arrow grazes the shoulder of the hound with one black spot on its ear.
+From the bank, an archer shoots across the road. The arrow turns the boar, which crashes away through the undergrowth.
 
-A distant horn sounds the recall. The hounds retreat.
+A distant horn sounds the recall. The hounds retreat after it.
 
-A large man in a weather-beaten green coat steps between Sienna and the animals. He keeps a second arrow nocked on his hunting bow until the last dog disappears. His axe is still at his belt.
+A large man in a weather-beaten green coat steps between Sienna and the road. He keeps a second arrow nocked on his hunting bow until the boar is gone and the last dog has disappeared. His axe is still at his belt.
 
 Our Woodsman.
 
@@ -198,7 +192,7 @@ He's been granted permission to hunt in the royal forest.
 
 Sienna attends a reception at Ellie's invitation.
 
-She recognizes the white hounds immediately. The one with the black spot on its ear has a fresh dressing on its shoulder.
+She recognizes the white hounds immediately, and picks out the one with the single black spot on its ear.
 
 And discovers that the muddy fellow who rescued her is actually **Ilvalis, hereditary Warden of the King's Forest**, a senior royal magistrate with considerably greater social standing than most of the men who have been courting her.
 

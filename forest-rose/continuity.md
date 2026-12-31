@@ -12,7 +12,7 @@ The convent is at least six hours on horseback from Corvana in each direction. V
 
 The convent wolf is **Isabella**. Grandma, the sisters and the narrator use her name, even in the nursery. She once suckled the founding king. His successors still seek her acknowledgment.
 
-Ilvalis carries a hunting bow and the family axe. On the forest road, Sienna hits the ground. A white hound turns toward her. From the bank Ilvalis has a clear shot across the road with earth behind the hound. His arrow grazes its shoulder. The pack breaks at the huntsman's distant recall. He keeps the second arrow nocked until the last dog disappears. When he kneels beside Sienna she sees the axe still hanging at his belt. Later, at the prince’s kennels, she recognizes the white hound by the fresh dressing.
+Ilvalis carries a hunting bow and the family axe. On the forest road, a hunt has flushed a boar across the road; Sienna's mare spooks at the boar, bolts, and Sienna hits the ground. The boar turns down its escape line, where Sienna is lying, and Ilvalis's arrow from the bank turns it away. He keeps the second arrow nocked until the boar is gone and the pack has broken at the huntsman's distant recall. When he kneels beside Sienna she sees the axe still hanging at his belt. The white hounds do not attack her and none of them is wounded. Later, at the prince’s kennels, she recognizes the one white hound by the single black spot on its ear.
 
 ### After the first hunt
 
