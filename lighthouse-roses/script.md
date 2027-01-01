@@ -224,7 +224,7 @@ ELLIE<br />You are kind, Vedast, and I like you, but I won't marry without my fa
 
 VEDAST<br />And if the harbor master's right?
 
-ELLIE<br />Then ask me again. Not before.
+ELLIE<br />Then ask me then. Not before.
 
 Last box at lower right, below Ellie's final reply.
 
