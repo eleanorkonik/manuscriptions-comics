@@ -224,6 +224,8 @@ ELLIE<br />You are kind, Vedast, and I like you, but I won't marry without my fa
 
 VEDAST<br />And if the harbor master's right?
 
+In the final close-up, Ellie reacts to the possibility of her father's death. The fond expression in the previous shot falls away; her chin draws in slightly, her brow tightens and her lips part as she answers with quiet resolve. Keep her gaze on Vedast, but change the head angle naturally and show a distinct expression, not the earlier portrait repeated. Preserve her signature half-up twisted crown and facial identity. She is neither angry nor melodramatic.
+
 ELLIE<br />Then ask me then. Not before.
 
 Last box at lower right, below Ellie's final reply.
