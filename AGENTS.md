@@ -9,6 +9,10 @@ Every unfinished production task must have an open issue in this repository. Thi
 - Before ending a work session, file any newly discovered tasks and update the active ticket with results, commit or PR links, verification, deployment status where applicable, and the next action. After two failed attempts at a blocker, record both attempts and leave the issue open for handoff.
 - Close a ticket only after verifying its acceptance criteria. If publication is required, verify the live result first.
 
+## Lighthouse Rose print work
+
+Follow the [paired print guide](lighthouse-roses/print/README.md) and #102 for Book I. Each claim delivers color and outline fronts with identical third-grade nonfiction backs. This supersedes older watercolor briefs. Keep the web reader intact.
+
 ## Roses of Corvana
 
 Use **Lighthouse Rose** for Book I and **Forest Rose** for Book II. Keep the existing Book I reader paths. See the Fixed continuity section of the [Forest Rose outline](forest-rose/outline.md) for shared travel and spirit rules.

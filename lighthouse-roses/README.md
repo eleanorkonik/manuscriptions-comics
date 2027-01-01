@@ -10,7 +10,7 @@ Eleanor approved the 52 interior sheets in [PR #51](https://github.com/eleanorko
 
 ## The script is the prompt
 
-[script.md](script.md) is the only canonical illustrator script, for humans and image models. Use the current main revision and attach the approved cast/style references (use the [watercolor brief](https://github.com/eleanorkonik/manuscriptions-comics/issues/102) and the accepted [pilot](https://github.com/eleanorkonik/manuscriptions-comics/issues/106) once available; asset 01 records the previous edition). Copy the complete `## PAGE` section for an ordinary page, or one `### SHEET` section for a split page. Each copy unit contains its own format, lettering, continuity and panel instructions; do not assemble another prompt or add unapproved text. The continuity guide is a supporting check, not a second script. Any change to a page's dialogue or staging belongs in script.md first.
+[script.md](script.md) is the only canonical illustrator script, for humans and image models. Use the current main revision and attach the approved cast/style references (use the [paired print guide and proofs](print/README.md)). Copy the complete `## PAGE` section for an ordinary page, or one `### SHEET` section for a split page. Each copy unit contains its own format, lettering, continuity and panel instructions; do not assemble another prompt or add unapproved text. The continuity guide is a supporting check, not a second script. Any change to a page's dialogue or staging belongs in script.md first.
 
 ## Behind the story
 
@@ -28,7 +28,7 @@ The lighthouse is **two days on foot from Ellie's home in Corvana**. Check every
 
 1. Check current claims and pull requests. Comment on issue 1 with the script page, commit and expected handoff. Release the claim when done.
 2. Read the adjacent pages. Use the canonical page/sheet from script.md on main, never a timestamped export or a separate prompt collection. Preserve exact dialogue and readable inscriptions; flag conflicts before drawing.
-3. Draw the complete portrait page or designated sheet, using the provided visual references and its self-contained art direction. Preserve the published story beats and framing where consistent with the script. Draw the entire sheet in transparent watercolor with fine broken ink lines. Plan balloons at a consistent size in Patrick Hand SC Regular (400) before painting. No patches or pasted lettering. For the #102 batch, hold final rendering of subsequent sheets until the coordinator links the accepted pilot.
+3. Follow the [paired print guide](print/README.md). Render both editions from the same full drawing and lettering layout.
 4. Check at full resolution. Read balloons in visual order, then trace each single tail back to the speaking head. Leave space between speakers. Show the action before the box that comments on it. Check ages, expressions, wardrobe, finger counts, right-hand scars, props, sightlines and the green cord against the sheet before and after.
 5. Submit a draft under pages-drafts with a unique name such as `page-14A.webp`. Include the script revision, try count, audit results and any exceptions. Contributors leave the live assets and reader to the coordinator.
 
