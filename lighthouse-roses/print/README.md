@@ -8,6 +8,7 @@ Eleanor’s January 1 direction supersedes the watercolor queue for Book I. [Fin
 |---|---|---|---|
 | 1 | [Opening](Lighthouse-Rose-01-Color.pdf) | [Opening](Lighthouse-Rose-01-Coloring.pdf) | Two Ground Floors |
 | 2 | [Farewell](Lighthouse-Rose-02-Color.pdf) | [Farewell](Lighthouse-Rose-02-Coloring.pdf) | The Price of Alum |
+| 3 | [Moretti](Lighthouse-Rose-03-Color.pdf) | [Moretti](Lighthouse-Rose-03-Coloring.pdf) | When a Tanker Rescued My Dad |
 
 Use page 1 for the sisters and palette. Page 2 shows Papa, the lettering and the first silent departure. The final panel stays quiet. Preserve story order and the turn of each joke. Information belongs on the reverse after its scene.
 
@@ -27,6 +28,6 @@ Use the matching [background essay](../background/) and verify its sources. Star
 
 ## Hand off one pair
 
-Submit two separate two-page US Letter PDFs in this directory, named Lighthouse-Rose-NN-Color.pdf and Lighthouse-Rose-NN-Coloring.pdf using the two-digit reader number. Portrait, long-edge duplex, half-inch safe margins, art 7.5 × 10 inches. Match the reverse with Lora Bold title and Nunito body about 18.5 pt, 25 pt leading. Keep the reader number on the back.
+Submit two separate two-page US Letter PDFs in this directory, named Lighthouse-Rose-NN-Color.pdf and Lighthouse-Rose-NN-Coloring.pdf using the two-digit reader number. Portrait, long-edge duplex, half-inch safe margins, art 7.5 × 10 inches. Print all reverse text and rules in pure black on white, including links. Use EB Garamond Semibold 36 pt for titles and EB Garamond Regular 20 pt with 26 pt leading for prose. Set the series label and page number in Inter Bold (11 and 13 pt) and source line in Inter Regular 11 pt. Embed the fonts. Keep the reader number on the back.
 
 Render both sides, compare the backs, check at full size and at phone width, and compare adjacent sheets. Record script SHA, sources, attempts, exceptions and checks in one PR. After two failed attempts report the blocker on the ticket and release the claim. Only the coordinator merges and verifies Pages. Leave the original reader, assets, other books and other sheets alone.
