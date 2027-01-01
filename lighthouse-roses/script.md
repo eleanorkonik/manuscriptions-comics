@@ -82,7 +82,7 @@ ELLIE<br />Just come home with the ship still under you. You gambled half the ho
 
 EXT. CORVANA QUAY - LATE MORNING
 
-Tommaso laughs, patting his breast pocket where the end of a battered tin whistle peeks out.
+Tommaso smiles warmly, with a quiet, good-humored expression, his head upright and eyes on Ellie. He pats his breast pocket where the end of a battered tin whistle peeks out. His reassurance is affectionate, not uproarious laughter.
 
 TOMMASO<br />I started with a tin whistle and a stray cat, and we did all right. Look after your sisters.
 
